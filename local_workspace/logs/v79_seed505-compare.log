@@ -1,0 +1,102 @@
+attempt 1: first sm_log difference at total step 790
+   windows         V7.8 [(233, 243)]                               V7.9 [(229, 242), (281, 301)]
+   first_win       V7.8 (233, 243)                                 V7.9 (229, 242)
+   first_win_peak  V7.8 0.2630                                     V7.9 0.0326
+   first_pos       V7.8 238                                        V7.9 240
+   first_pos_after V7.8 5                                          V7.9 11
+   a_entry         V7.8 0.3398                                     V7.9 0.1398
+   first_retreat   V7.8 233                                        V7.9 233
+   a_release       V7.8 0.5398                                     V7.9 0.3398
+   release_x       V7.8 0.2615                                     V7.9 0.0184
+   release_v       V7.8 -0.0010                                    V7.9 -0.0142
+   crossings       V7.8 [237, 289]                                 V7.9 [239, 284]
+   peak            V7.8 0.5962                                     V7.9 0.5560
+   peak_at         V7.8 307                                        V7.9 300
+   low_after       V7.8 -0.2234                                    V7.9 -0.2392
+   med             V7.8 -0.1489                                    V7.9 -0.1703
+   rng             V7.8 0.1860                                     V7.9 0.1800
+   settle          V7.8 (280, 306, 340, 340)                       V7.9 (304, 304, 335, 335)
+   capped          V7.8 []                                         V7.9 []
+   steps           V7.8 1038                                       V7.9 1033
+   drift1          V7.8 -0.0038                                    V7.9 -0.0027
+   rev             V7.8 5                                          V7.9 11
+   a_tv            V7.8 1.8427                                     V7.9 1.5284
+   cups            V7.8 2.7443                                     V7.9 2.7440
+   final           V7.8 (-3.7000000000002586, 3.4000000000000696)  V7.9 (-3.7000000000002586, 3.4000000000000696)
+   nfail           V7.8 0                                          V7.9 0
+   over            V7.8 0                                          V7.9 0
+   inf             V7.8 0                                          V7.9 0
+   guard           V7.8 None                                       V7.9 {'first_H': 6, 'windows': 2, 'first_window': {'start': 229, 'end': 242, 'H': 6}}
+   reject          V7.8 ['overshoot phase 1: ref 0.0 mm, hand 0.103 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.5962 mm'] V7.9 ['overshoot phase 1: ref 0.0 mm, hand 0.103 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.556 mm']
+   fixed window 228-252 (post-step x) peak: V7.8 0.2625  V7.9 0.0325
+   V7.9 first hold: step 229 H 6 s 1.5901 v 0.2729 s-4v 0.4986 s-6v -0.0471 (first_decel)
+   V7.7-B: peak 0.263, med -0.6681, rng 0.3923, changeover 280
+   V7.9 trace 223:-3.15 228:-1.59 233:-0.53 238:-0.03 243:-0.01 248:-0.25 253:-0.57 258:-0.84 263:-0.98 268:-0.91 273:-0.68 278:-0.36 283:-0.01 288:+0.26 293:+0.45 298:+0.54 303:+0.55 308:+0.50 313:+0.38 318:+0.21 323:+0.03 328:-0.12 333:-0.22
+attempt 2: first sm_log difference at total step 725
+   windows         V7.8 [(184, 195), (227, 246)]                   V7.9 [(181, 194), (223, 245)]
+   first_win       V7.8 (184, 195)                                 V7.9 (181, 194)
+   first_win_peak  V7.8 0.3386                                     V7.9 0.1480
+   first_pos       V7.8 189                                        V7.9 190
+   first_pos_after V7.8 5                                          V7.9 9
+   a_entry         V7.8 0.2355                                     V7.9 0.0933
+   first_retreat   V7.8 184                                        V7.9 184
+   a_release       V7.8 0.4355                                     V7.9 0.2933
+   release_x       V7.8 0.3334                                     V7.9 0.1360
+   release_v       V7.8 -0.0058                                    V7.9 -0.0121
+   crossings       V7.8 [188, 230]                                 V7.9 [189, 226]
+   peak            V7.8 0.3386                                     V7.9 0.6952
+   peak_at         V7.8 194                                        V7.9 244
+   low_after       V7.8 -0.4417                                    V7.9 0.0617
+   med             V7.8 0.3222                                     V7.9 0.1353
+   rng             V7.8 0.0468                                     V7.9 0.1782
+   settle          V7.8 (252, 252, 252, 252)                       V7.9 (257, 275, 275, 275)
+   capped          V7.8 []                                         V7.9 []
+   steps           V7.8 935                                        V7.9 958
+   drift1          V7.8 -0.0108                                    V7.9 -0.0136
+   rev             V7.8 4                                          V7.9 2
+   a_tv            V7.8 1.1988                                     V7.9 1.3862
+   cups            V7.8 2.2727                                     V7.9 2.2603
+   final           V7.8 (-1.5000000000000568, 1.7999999999993577)  V7.9 (-4.20000000000087, 4.5999999999999375)
+   nfail           V7.8 0                                          V7.9 0
+   over            V7.8 0                                          V7.9 0
+   inf             V7.8 0                                          V7.9 0
+   guard           V7.8 None                                       V7.9 {'first_H': 6, 'windows': 2, 'first_window': {'start': 181, 'end': 194, 'H': 6}}
+   reject          V7.8 ['overshoot phase 1: ref 0.0 mm, hand 0.1364 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.3386 mm'] V7.9 ['overshoot phase 1: ref 0.0 mm, hand 0.1364 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.6952 mm']
+   fixed window 179-203 (post-step x) peak: V7.8 0.3392  V7.9 0.1481
+   V7.9 first hold: step 181 H 6 s 1.4702 v 0.2658 s-4v 0.4069 s-6v -0.1248 (first_decel)
+   V7.7-B: peak 0.5294, med 0.5160, rng 0.0894, changeover 255
+   V7.9 trace 174:-3.32 179:-1.74 184:-0.59 189:+0.02 194:+0.14 199:-0.08 204:-0.37 209:-0.56 214:-0.57 219:-0.39 224:-0.07 229:+0.25 234:+0.50 239:+0.65 244:+0.70 249:+0.66 254:+0.56 259:+0.43 264:+0.29 269:+0.17 274:+0.08
+attempt 3: first sm_log difference at total step 799
+   windows         V7.8 [(220, 228)]                               V7.9 [(215, 224)]
+   first_win       V7.8 (220, 228)                                 V7.9 (215, 224)
+   first_win_peak  V7.8 0.0172                                     V7.9 -0.1438
+   first_pos       V7.8 227                                        V7.9 None
+   first_pos_after V7.8 7                                          V7.9 None
+   a_entry         V7.8 0.0183                                     V7.9 0.0000
+   first_retreat   V7.8 220                                        V7.9 221
+   a_release       V7.8 0.1537                                     V7.9 0.0170
+   release_x       V7.8 0.0133                                     V7.9 -0.1254
+   release_v       V7.8 -0.0036                                    V7.9 0.0183
+   crossings       V7.8 [226]                                      V7.9 []
+   peak            V7.8 0.0172                                     V7.9 -0.1151
+   peak_at         V7.8 227                                        V7.9 225
+   low_after       V7.8 -0.7369                                    V7.9 -0.7162
+   med             V7.8 -0.7255                                    V7.9 -0.7084
+   rng             V7.8 0.0782                                     V7.9 0.0377
+   settle          V7.8 (256, 256, 256, 256)                       V7.9 (257, 257, 257, 257)
+   capped          V7.8 []                                         V7.9 []
+   steps           V7.8 978                                        V7.9 980
+   drift1          V7.8 0.0062                                     V7.9 0.0116
+   rev             V7.8 8                                          V7.9 6
+   a_tv            V7.8 0.4083                                     V7.9 0.1902
+   cups            V7.8 2.5417                                     V7.9 2.5211
+   final           V7.8 (-5.599999999999383, 4.8000000000003595)   V7.9 (-4.5999999999999375, 3.0999999999998806)
+   nfail           V7.8 0                                          V7.9 0
+   over            V7.8 0                                          V7.9 0
+   inf             V7.8 0                                          V7.9 0
+   guard           V7.8 None                                       V7.9 {'first_H': 6, 'windows': 1, 'first_window': {'start': 215, 'end': 224, 'H': 6}}
+   reject          V7.8 ['overshoot phase 1: ref 0.0 mm, hand 0.2975 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.0172 mm'] V7.9 ['overshoot phase 1: ref 0.0 mm, hand 0.2975 mm']
+   fixed window 215-239 (post-step x) peak: V7.8 0.0169  V7.9 -0.1151
+   V7.9 first hold: step 215 H 6 s 0.9399 v 0.1604 s-4v 0.2983 s-6v -0.0224 (first_decel)
+   V7.7-B: peak 0.0172, med -0.7228, rng 0.0786, changeover 256
+   V7.9 trace 210:-1.66 215:-0.80 220:-0.28 225:-0.12 230:-0.20 235:-0.38 240:-0.56 245:-0.67 250:-0.72 255:-0.70

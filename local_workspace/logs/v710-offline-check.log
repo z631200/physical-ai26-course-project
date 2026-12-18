@@ -1,0 +1,23 @@
+A. phase 1 table from the V7.8-C2 records (handoff 2.4.37 section 1)
+   attempt 1: nominal arrival 258 / changeover 266, first over 266, peak step 267, peak 0.1030 mm; last 3 along speeds +0.1182, +0.1050, +0.0951 mm/step; phase 2 first-step drift +0.1042 mm; at the first crossing hand +0.1050 / blue +0.0073 mm/step; hand - blue at the peak reading +0.1053 mm; phase 2 max along vs last phase 1 goal 2.4728 mm at descent step 19; holds 14, length 370.656 mm
+   attempt 2: nominal arrival 243 / changeover 249, first over 249, peak step 250, peak 0.1364 mm; last 3 along speeds +0.1437, +0.1279, +0.1126 mm/step; phase 2 first-step drift +0.1188 mm; at the first crossing hand +0.1279 / blue -0.0104 mm/step; hand - blue at the peak reading +0.1224 mm; phase 2 max along vs last phase 1 goal 2.5146 mm at descent step 19; holds 15, length 342.48 mm
+   attempt 3: nominal arrival 274 / changeover 285, first over 283, peak step 286, peak 0.2975 mm; last 3 along speeds +0.1081, +0.0977, +0.0852 mm/step; phase 2 first-step drift +0.0962 mm; at the first crossing hand +0.1185 / blue +0.0152 mm/step; hand - blue at the peak reading +0.3175 mm; phase 2 max along vs last phase 1 goal 2.5739 mm at descent step 20; holds 15, length 398.469 mm
+B. nominal phase 1 steps, decel 45 -> 90 (recorded lengths, no holds / waiting)
+   attempt 1: length 370.656 mm: 244 -> 266 steps (+22)
+   attempt 2: length 342.480 mm: 228 -> 251 steps (+23)
+   attempt 3: length 398.469 mm: 259 -> 282 steps (+23)
+   decel time at 60 Hz 0.75 -> 1.50 s; full-shape length 45: 67.5 mm, 90: 108.0 mm
+C. SCurveMove with n_dec = 90
+   long 370 mm diagonal 3-D: steps 266, decel used 90 (45 -> 45), max step 1.7974 mm, last two steps 0.00002 / 0.00000 mm
+   short 30 mm: steps 63, decel used 47 (45 -> 30), max step 0.9524 mm, last two steps 0.00009 / 0.00000 mm
+   very short 3 mm: steps 20, decel used 15 (45 -> 10), max step 0.3000 mm, last two steps 0.00080 / 0.00000 mm
+   moving goal (10 um/step wobble): ends on the latest goal, max commanded step 1.8000 mm
+   guard hold in the 90-step decel keeps k, released at speed 0
+   vertical move: no horizontal direction (drift fallback, as before)
+D. state machine (stub env): V7.8-C2 vs V7.8-C2 + p1_dec 90
+   float64 carry +x: config differs only in above_blue.dec (+ variant custom); phase 1 planned 224 -> 246, changeover 240 -> 260, holds 14 -> 12, phase 1 past goal 0.1706 -> 0.0294 mm; carry past goal -0.0015 -> -0.0015 mm; steps 868 -> 888 (stub, not the robot)
+   float64 carry -x +y: config differs only in above_blue.dec (+ variant custom); phase 1 planned 210 -> 232, changeover 226 -> 246, holds 14 -> 12, phase 1 past goal 0.1199 -> 0.0207 mm; carry past goal -2.2101 -> -2.2101 mm; steps 821 -> 841 (stub, not the robot)
+   float32 carry +x: config differs only in above_blue.dec (+ variant custom); phase 1 planned 224 -> 246, changeover 240 -> 260, holds 14 -> 12, phase 1 past goal 0.1706 -> 0.0296 mm; carry past goal -0.0029 -> -0.0029 mm; steps 866 -> 886 (stub, not the robot)
+   float32 carry -x +y: config differs only in above_blue.dec (+ variant custom); phase 1 planned 210 -> 232, changeover 226 -> 246, holds 14 -> 12, phase 1 past goal 0.1198 -> 0.0201 mm; carry past goal -2.2099 -> -2.2099 mm; steps 820 -> 840 (stub, not the robot)
+   reset keeps p1_dec 90 (configure is kept across resets)
+RESULT PASS

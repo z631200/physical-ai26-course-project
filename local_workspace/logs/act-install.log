@@ -1,0 +1,144 @@
+Using CPython 3.11.18
+Creating virtual environment at: .venv
+   Building data-verification @ file:///home/cheng/%E6%A1%8C%E9%9D%A2/phyai_team/physical-ai26-course-project/packages/data_verification
+Downloading torch (825.1MiB)
+Downloading nvidia-nccl-cu12 (192.0MiB)
+Downloading nvidia-cublas-cu12 (374.9MiB)
+Downloading nvidia-cusparse-cu12 (206.5MiB)
+Downloading nvidia-cudnn-cu12 (544.5MiB)
+Downloading flash-attn (244.4MiB)
+ Downloaded flash-attn
+Downloading nvidia-cufft-cu12 (190.9MiB)
+ Downloaded nvidia-nccl-cu12
+Downloading nvidia-cusolver-cu12 (150.9MiB)
+ Downloaded nvidia-cusparse-cu12
+Downloading nvidia-cusparselt-cu12 (149.5MiB)
+ Downloaded nvidia-cusolver-cu12
+Downloading triton (149.3MiB)
+ Downloaded nvidia-cusparselt-cu12
+Downloading rerun-sdk (94.2MiB)
+ Downloaded nvidia-cufft-cu12
+Downloading nvidia-curand-cu12 (53.7MiB)
+ Downloaded nvidia-cublas-cu12
+Downloading opencv-python-headless (47.7MiB)
+ Downloaded nvidia-curand-cu12
+Downloading pyarrow (46.6MiB)
+ Downloaded opencv-python-headless
+Downloading av (37.7MiB)
+ Downloaded rerun-sdk
+Downloading cmake (28.3MiB)
+ Downloaded av
+Downloading imageio-ffmpeg (28.1MiB)
+ Downloaded pyarrow
+Downloading nvidia-cuda-nvrtc-cu12 (22.6MiB)
+ Downloaded cmake
+Downloading wandb (22.0MiB)
+ Downloaded nvidia-cuda-nvrtc-cu12
+ Downloaded triton
+ Downloaded imageio-ffmpeg
+Downloading nvidia-nvjitlink-cu12 (18.8MiB)
+Downloading numpy (16.1MiB)
+Downloading decord (13.0MiB)
+ Downloaded wandb
+Downloading transformers (11.4MiB)
+ Downloaded decord
+Downloading ruff (10.8MiB)
+ Downloaded numpy
+Downloading pandas (10.7MiB)
+ Downloaded nvidia-nvjitlink-cu12
+Downloading matplotlib (9.4MiB)
+ Downloaded transformers
+Downloading nvidia-cuda-cupti-cu12 (8.5MiB)
+ Downloaded ruff
+Downloading torchvision (7.1MiB)
+ Downloaded pandas
+Downloading pillow (6.8MiB)
+ Downloaded matplotlib
+Downloading sympy (6.0MiB)
+ Downloaded nvidia-cuda-cupti-cu12
+ Downloaded torchvision
+Downloading fonttools (5.2MiB)
+Downloading hf-xet (4.0MiB)
+ Downloaded pillow
+Downloading diffusers (3.9MiB)
+ Downloaded sympy
+Downloading hf-transfer (3.4MiB)
+ Downloaded hf-xet
+Downloading tokenizers (3.1MiB)
+ Downloaded diffusers
+ Downloaded fonttools
+ Downloaded hf-transfer
+Downloading timm (2.7MiB)
+Downloading pydantic-core (2.0MiB)
+Downloading networkx (2.0MiB)
+ Downloaded tokenizers
+Downloading aiohttp (1.7MiB)
+ Downloaded pydantic-core
+ Downloaded timm
+ Downloaded networkx
+ Downloaded aiohttp
+Downloading kiwisolver (1.4MiB)
+Downloading torchcodec (1.3MiB)
+Downloading pyshacl (1.2MiB)
+Downloading pygments (1.2MiB)
+ Downloaded kiwisolver
+Downloading nvidia-cufile-cu12 (1.1MiB)
+ Downloaded nvidia-cudnn-cu12
+ Downloaded torchcodec
+ Downloaded pyshacl
+ Downloaded pygments
+ Downloaded nvidia-cufile-cu12
+Downloading setuptools (1.0MiB)
+Downloading lerobot (1.0MiB)
+ Downloaded lerobot
+ Downloaded setuptools
+   Building evdev==1.9.3
+   Building docopt==0.6.2
+      Built docopt==0.6.2
+      Built data-verification @ file:///home/cheng/%E6%A1%8C%E9%9D%A2/phyai_team/physical-ai26-course-project/packages/data_verification
+error: Failed to build `evdev==1.9.3`
+  cause: The build backend returned an error
+  cause: Call to `setuptools.build_meta.build_wheel` failed (exit status: 1)
+
+         [stdout]
+         running bdist_wheel
+         running build
+         running build_py
+         creating build/lib.linux-x86_64-cpython-311/evdev
+         copying src/evdev/genecodes_py.py -> build/lib.linux-x86_64-cpython-311/evdev
+         copying src/evdev/ecodes_runtime.py -> build/lib.linux-x86_64-cpython-311/evdev
+         copying src/evdev/util.py -> build/lib.linux-x86_64-cpython-311/evdev
+         copying src/evdev/events.py -> build/lib.linux-x86_64-cpython-311/evdev
+         copying src/evdev/ecodes.py -> build/lib.linux-x86_64-cpython-311/evdev
+         copying src/evdev/evtest.py -> build/lib.linux-x86_64-cpython-311/evdev
+         copying src/evdev/eventio_async.py -> build/lib.linux-x86_64-cpython-311/evdev
+         copying src/evdev/eventio.py -> build/lib.linux-x86_64-cpython-311/evdev
+         copying src/evdev/__init__.py -> build/lib.linux-x86_64-cpython-311/evdev
+         copying src/evdev/ff.py -> build/lib.linux-x86_64-cpython-311/evdev
+         copying src/evdev/genecodes_c.py -> build/lib.linux-x86_64-cpython-311/evdev
+         copying src/evdev/uinput.py -> build/lib.linux-x86_64-cpython-311/evdev
+         copying src/evdev/device.py -> build/lib.linux-x86_64-cpython-311/evdev
+         running egg_info
+         writing src/evdev.egg-info/PKG-INFO
+         writing dependency_links to src/evdev.egg-info/dependency_links.txt
+         writing top-level names to src/evdev.egg-info/top_level.txt
+         reading manifest file 'src/evdev.egg-info/SOURCES.txt'
+         reading manifest template 'MANIFEST.in'
+         adding license file 'LICENSE'
+         writing manifest file 'src/evdev.egg-info/SOURCES.txt'
+         copying src/evdev/input.c -> build/lib.linux-x86_64-cpython-311/evdev
+         copying src/evdev/py.typed -> build/lib.linux-x86_64-cpython-311/evdev
+         copying src/evdev/uinput.c -> build/lib.linux-x86_64-cpython-311/evdev
+         running build_ext
+         running build_ecodes
+         writing /home/cheng/.cache/uv/sdists-v11/pypi/evdev/1.9.3/kgudyb4uskdPn89o/src/src/evdev/ecodes.c (using /usr/include/linux/input.h /usr/include/linux/input-event-codes.h /usr/include/linux/uinput.h)
+         building 'evdev._input' extension
+         cc -pthread -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC -fPIC -I/home/cheng/.cache/uv/builds-v0/.tmpPam5fd/include -I/home/cheng/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/include/python3.11 -c src/evdev/input.c -o build/temp.linux-x86_64-cpython-311/src/evdev/input.o -std=c99 -Wno-error=declaration-after-statement
+
+         [stderr]
+         warning: no previously-included files found matching 'src/evdev/ecodes.c'
+         error: [Errno 2] No such file or directory: 'cc'
+
+hint: `evdev` (v1.9.3) was included because `general` (v0.1.0) depends on `lerobot` (v0.4.4) which depends on `pynput` (v1.8.1) which depends on `evdev`
+
+hint: Build failures usually indicate a problem with the package or the build environment

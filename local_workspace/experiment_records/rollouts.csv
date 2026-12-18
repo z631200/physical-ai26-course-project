@@ -1,0 +1,17 @@
+rollout,label,checkpoint,action_horizon,eval_seed,episode_s,num_envs,episodes,succeeded,diagnostics,terminal_log,note
+20261215-152459,smoke,,,,,,0,0,,smoke-rollout.log,"interrupted, empty log"
+20261215-160020,smoke,outputs/train/cup_smoke/checkpoints/last/pretrained_model,100,42,20,1,2,0,,smoke-rollout-gui.log,100-step smoke model
+20261215-210751,v3_pilot,outputs/train/cup_v3_pilot/checkpoints/last/pretrained_model,100,42,20,1,5,0,,cup_v3_pilot-rollout-h100.log,
+20261215-211315,v3_pilot,outputs/train/cup_v3_pilot/checkpoints/last/pretrained_model,20,42,20,1,5,0,,cup_v3_pilot-rollout-h20.log,
+20261216-005320,v3_eval,outputs/train/cup_v3_eval/checkpoints/last/pretrained_model,100,42,20,1,5,0,,,terminal log overwritten by 012319 run
+20261216-005723,v3_eval,outputs/train/cup_v3_eval/checkpoints/last/pretrained_model,20,42,20,1,5,0,,,terminal log overwritten by 012729 run
+20261216-012319,v3_eval,outputs/train/cup_v3_eval/checkpoints/last/pretrained_model,100,42,20,1,5,0,,cup_v3_eval-rollout-h100.log,repeat of 005320
+20261216-012729,v3_eval,outputs/train/cup_v3_eval/checkpoints/last/pretrained_model,20,42,20,1,5,0,,cup_v3_eval-rollout-h20.log,repeat of 005723
+20261216-013546,v3_eval,outputs/train/cup_v3_eval/checkpoints/last/pretrained_model,100,42,20,1,5,0,diagnostics/cup_v3_eval-rollout-diag-h100.jsonl,cup_v3_eval-diag-h100.log,diagnostic wrapper
+20261216-013951,v3_eval,outputs/train/cup_v3_eval/checkpoints/last/pretrained_model,20,42,20,1,5,0,diagnostics/cup_v3_eval-rollout-diag-h20.jsonl,cup_v3_eval-diag-h20.log,diagnostic wrapper
+20261216-132513,v3_eval@023452,outputs/train/cup_v3_eval/checkpoints/023452/pretrained_model,100,42,20,1,5,0,diagnostics/cup_v3_eval-rollout-diag-023452-h100.jsonl,cup_v3_eval-diag-023452-h100.log,checkpoint swap
+20261216-132935,v3_eval@046904,outputs/train/cup_v3_eval/checkpoints/046904/pretrained_model,100,42,20,1,5,0,diagnostics/cup_v3_eval-rollout-diag-046904-h100.jsonl,cup_v3_eval-diag-046904-h100.log,checkpoint swap
+20261216-162030,v5_eval,outputs/train/cup_v5_eval/checkpoints/last/pretrained_model,100,42,20,1,5,1,diagnostics/cup_v5_eval-rollout-diag-h100.jsonl,cup_v5_eval-diag-h100.log,
+20261216-162454,v5_eval,outputs/train/cup_v5_eval/checkpoints/last/pretrained_model,20,42,20,1,5,0,diagnostics/cup_v5_eval-rollout-diag-h20.jsonl,cup_v5_eval-diag-h20.log,
+20261216-163325,v5_eval,outputs/train/cup_v5_eval/checkpoints/last/pretrained_model,50,42,20,1,5,0,diagnostics/cup_v5_eval-rollout-diag-h50.jsonl,cup_v5_eval-diag-h50.log,
+20261216-163812,v5_eval TE,outputs/train/cup_v5_eval_te/pretrained_model,1,42,20,1,5,1,diagnostics/cup_v5_eval-rollout-diag-te.jsonl,cup_v5_eval-diag-te.log,temporal ensembling coeff 0.01

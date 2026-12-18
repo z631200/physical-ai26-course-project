@@ -1,0 +1,120 @@
+attempt 1: start same True; first sm_log difference at total step 4
+   p1 planned    45: 244                                90: 266
+   p1 arrive     45: 258                                90: 278
+   p1 change     45: 266                                90: 280
+   p1 holds      45: 14                                 90: 12
+   p1 peak_hand  45: 0.1030                             90: 0.2980
+   p1 peak_ref   45: 0.0000                             90: 0.0000
+   p1 first_over 45: 266                                90: 274
+   p1 peak_step  45: 267                                90: 281
+   p1 drift      45: 0.0000                             90: 0.0000
+   p1 v_last3    45: [0.1301, 0.1182, 0.105]            90: [0.0345, 0.027, 0.0209]
+   p1 v_cross    45: (0.10495061999904465, 0.007256370000845891) 90: (0.0714335999996365, -0.15768509999963953)
+   p1 drift1     45: 0.1042                             90: 0.0270
+   p1 dev2       45: (2.4728, 19)                       90: (2.0345, 20)
+   p1 xy2        45: 0.9316                             90: 1.1086
+   p1 xy4        45: 1.4659                             90: 1.5382
+   p1 grip_dz    45: 0.0672                             90: 0.0672
+   p1 min_w      45: 0.0524                             90: 0.0525
+   p1 push       45: 0.0083                             90: 0.0086
+   p1 lift       45: 491                                90: 504
+   p1 lost       45: None                               90: None
+   p1 yaw        45: 0.0984                             90: 0.0984
+   p1 steps      45: 1038                               90: 1052
+   p1 seg0_over  45: 0.1025                             90: 0.2977
+   p5 peak       45: 0.5962                             90: 0.5916
+   p5 cross      45: [237, 289]                         90: [237, 289]
+   p5 settle     45: (280, 306, 340, 340)               90: (280, 306, 340, 340)
+   p5 capped     45: []                                 90: []
+   p5 med        45: -0.1489                            90: -0.1487
+   p5 rng        45: 0.186                              90: 0.1819
+   p5 drift1     45: -0.0038                            90: -0.0038
+   p5 cups       45: 2.744                              90: 2.742
+   p5 final      45: (-3.7, 3.4)                        90: (-2.5, 2.6)
+   p5 start      45: [8.87374, 6.50364, 1.16601]        90: [8.87384, 6.50349, 1.16599]
+   p5 nfail      45: 0                                  90: 0
+   p5 over       45: 0                                  90: 0
+   p5 inf        45: 0                                  90: 0
+   p5 reject     45: ['overshoot phase 1: ref 0.0 mm, hand 0.103 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.5962 mm'] 90: ['overshoot phase 1: ref 0.0 mm, hand 0.298 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.5916 mm']
+   p5 sm         45: True                               90: True
+   p5 ev         45: True                               90: True
+attempt 2: start same True; first sm_log difference at total step 4
+   p1 planned    45: 228                                90: 251
+   p1 arrive     45: 243                                90: 263
+   p1 change     45: 249                                90: 265
+   p1 holds      45: 15                                 90: 12
+   p1 peak_hand  45: 0.1364                             90: 0.1495
+   p1 peak_ref   45: 0.0000                             90: 0.0000
+   p1 first_over 45: 249                                90: 259
+   p1 peak_step  45: 250                                90: 262
+   p1 drift      45: 0.0000                             90: 0.0000
+   p1 v_last3    45: [0.1589, 0.1437, 0.1279]           90: [0.0361, 0.0278, 0.0251]
+   p1 v_cross    45: (0.12787752999975055, -0.010375059999205405) 90: (0.06913491000068461, -0.14449621999938245)
+   p1 drift1     45: 0.1188                             90: 0.0378
+   p1 dev2       45: (2.5146, 19)                       90: (2.204, 20)
+   p1 xy2        45: 0.9202                             90: 0.7831
+   p1 xy4        45: 1.6298                             90: 1.5155
+   p1 grip_dz    45: 0.0672                             90: 0.0672
+   p1 min_w      45: 0.0529                             90: 0.0527
+   p1 push       45: 0.0076                             90: 0.0076
+   p1 lift       45: 473                                90: 489
+   p1 lost       45: None                               90: None
+   p1 yaw        45: 0.0505                             90: 0.0505
+   p1 steps      45: 935                                90: 956
+   p1 seg0_over  45: 0.1371                             90: 0.1483
+   p5 peak       45: 0.3386                             90: 0.5922
+   p5 cross      45: [188, 230]                         90: [184, 221]
+   p5 settle     45: (252, 252, 252, 252)               90: (257, 257, 257, 257)
+   p5 capped     45: []                                 90: []
+   p5 med        45: 0.3222                             90: 0.5373
+   p5 rng        45: 0.0468                             90: 0.0828
+   p5 drift1     45: -0.0108                            90: -0.0095
+   p5 cups       45: 2.273                              90: 2.303
+   p5 final      45: (-1.5, 1.8)                        90: (-0.1, 11.3)
+   p5 start      45: [8.98344, 6.49385, 1.16612]        90: [8.98416, 6.49389, 1.16617]
+   p5 nfail      45: 0                                  90: 0
+   p5 over       45: 0                                  90: 0
+   p5 inf        45: 0                                  90: 0
+   p5 reject     45: ['overshoot phase 1: ref 0.0 mm, hand 0.1364 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.3386 mm'] 90: ['overshoot phase 1: ref 0.0 mm, hand 0.1495 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.5922 mm']
+   p5 sm         45: True                               90: True
+   p5 ev         45: True                               90: True
+attempt 3: start same True; first sm_log difference at total step 8
+   p1 planned    45: 259                                90: 282
+   p1 arrive     45: 274                                90: 294
+   p1 change     45: 285                                90: 296
+   p1 holds      45: 15                                 90: 12
+   p1 peak_hand  45: 0.2975                             90: 0.2007
+   p1 peak_ref   45: 0.0000                             90: 0.0000
+   p1 first_over 45: 283                                90: 293
+   p1 peak_step  45: 286                                90: 297
+   p1 drift      45: 0.0000                             90: 0.0000
+   p1 v_last3    45: [0.1185, 0.1081, 0.0977]           90: [0.0509, 0.0445, 0.0375]
+   p1 v_cross    45: (0.11847068999986732, 0.015214599999580969) 90: (0.06075403000022561, 0.003623970000717236)
+   p1 drift1     45: 0.0962                             90: 0.0431
+   p1 dev2       45: (2.5739, 20)                       90: (2.2564, 21)
+   p1 xy2        45: 0.9356                             90: 0.9534
+   p1 xy4        45: 2.2179                             90: 2.1902
+   p1 grip_dz    45: 0.0671                             90: 0.0671
+   p1 min_w      45: 0.0509                             90: 0.0510
+   p1 push       45: 0.0092                             90: 0.0092
+   p1 lift       45: 513                                90: 524
+   p1 lost       45: None                               90: None
+   p1 yaw        45: -0.1115                            90: -0.1115
+   p1 steps      45: 978                                90: 991
+   p1 seg0_over  45: 0.2969                             90: 0.2009
+   p5 peak       45: 0.0172                             90: 0.0036
+   p5 cross      45: [226]                              90: [227]
+   p5 settle     45: (256, 256, 256, 256)               90: (257, 257, 257, 257)
+   p5 capped     45: []                                 90: []
+   p5 med        45: -0.7255                            90: -0.7398
+   p5 rng        45: 0.0782                             90: 0.0449
+   p5 drift1     45: 0.0062                             90: 0.0057
+   p5 cups       45: 2.542                              90: 2.541
+   p5 final      45: (-5.6, 4.8)                        90: (-4.2, 2.8)
+   p5 start      45: [8.90618, 6.56867, 1.16592]        90: [8.90619, 6.56866, 1.16593]
+   p5 nfail      45: 0                                  90: 0
+   p5 over       45: 0                                  90: 0
+   p5 inf        45: 0                                  90: 0
+   p5 reject     45: ['overshoot phase 1: ref 0.0 mm, hand 0.2975 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.0172 mm'] 90: ['overshoot phase 1: ref 0.0 mm, hand 0.2007 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.0036 mm']
+   p5 sm         45: True                               90: True
+   p5 ev         45: True                               90: True

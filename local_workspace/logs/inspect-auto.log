@@ -1,0 +1,5 @@
+ACT / CUDA 12.8 · 請在此終端機執行 lerobot-train、make test 或 python scripts/store.py。
+local/cup_auto_01 v3.0 1 episodes, 595 frames, 60 fps
+0 front + wrist OK, state/action OK, task: pick up the blue cup and place it on the pink cup.
+297 front + wrist OK, state/action OK, task: pick up the blue cup and place it on the pink cup.
+594 front + wrist OK, state/action OK, task: pick up the blue cup and place it on the pink cup.

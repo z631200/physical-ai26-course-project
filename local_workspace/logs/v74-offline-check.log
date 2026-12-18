@@ -1,0 +1,159 @@
+1. speed plans, V7.0 (accel 30 / decel 45) (mm, mm/step)
+   continuous accel / decel distance 27.0 / 40.5, no-cruise limit 67.5
+   length   steps  peak    first   last  max_accel  max_jerk  past_goal
+     0.000      0  (stays put)
+     0.010      4  0.005  0.0030   0.0    0.0030   0.00500  False
+    10.000     29  0.690  0.0040   0.0    0.1060   0.02600  False
+    50.000     65  1.538  0.0010   0.0    0.1110   0.01300  False
+    67.400     75  1.797  0.0010   0.0    0.1120   0.01100  False
+    67.500     75  1.800  0.0010   0.0    0.1120   0.01100  False
+    67.600     76  1.756  0.0010   0.0    0.1090   0.01100  False
+   150.000    121  1.796  0.0010   0.0    0.1120   0.01100  False
+   300.000    205  1.791  0.0010   0.0    0.1120   0.01100  False
+   417.000    270  1.794  0.0010   0.0    0.1120   0.01100  False
+1b. speed plans, V7.1 carry (accel 30 / decel 150) (mm, mm/step)
+   continuous accel / decel distance 27.0 / 135.0, no-cruise limit 162.0
+   length   steps  peak    first   last  max_accel  max_jerk  past_goal
+     0.000      0  (stays put)
+     0.010      4  0.005  0.0030   0.0    0.0030   0.00500  False
+    10.000     46  0.435  0.0070   0.0    0.0980   0.03700  False
+    50.000    100  1.000  0.0020   0.0    0.1100   0.02000  False
+    67.500    118  1.144  0.0010   0.0    0.1070   0.01600  False
+   150.000    173  1.734  0.0010   0.0    0.1120   0.01200  False
+   161.900    180  1.799  0.0010   0.0    0.1120   0.01100  False
+   162.000    180  1.800  0.0010   0.0    0.1120   0.01100  False
+   162.100    181  1.781  0.0010   0.0    0.1110   0.01100  False
+   300.000    257  1.796  0.0010   0.0    0.1120   0.01100  False
+   417.000    322  1.797  0.0010   0.0    0.1120   0.01100  False
+2. diagonal 3D moves, V7.0 (reference only)
+   phase 1 like: 0.12 m xy, 0.29 m down: 212 steps, line deviation 9.2e-16 m, max ref past goal 0.0 mm, dir [-0.74741, 0.66436]
+   carry like: 0.20 m along +x: 149 steps, line deviation 0.0e+00 m, max ref past goal 0.0 mm, dir [1.0, 0.0]
+   carry like: oblique -x +y 0.15 m: 121 steps, line deviation 8.9e-16 m, max ref past goal 0.0 mm, dir [-0.8, 0.6]
+   vertical only (no xy direction): 149 steps, line deviation 0.0e+00 m, max ref past goal None mm, dir None
+2b. diagonal 3D moves, V7.1 carry decel (reference only)
+   phase 1 like: 0.12 m xy, 0.29 m down: 265 steps, line deviation 8.9e-16 m, max ref past goal 0.0 mm, dir [-0.74741, 0.66436]
+   carry like: 0.20 m along +x: 202 steps, line deviation 0.0e+00 m, max ref past goal 0.0 mm, dir [1.0, 0.0]
+   carry like: oblique -x +y 0.15 m: 173 steps, line deviation 8.9e-16 m, max ref past goal 0.0 mm, dir [-0.8, 0.6]
+   vertical only (no xy direction): 202 steps, line deviation 0.0e+00 m, max ref past goal None mm, dir None
+3. goal moves during the first steps (cups settling)
+   settling 2 mm: 15 goal updates, total shift 2.5 mm, largest step 1.804 mm, max ref past goal 0.0 mm
+   late 1.4 mm backwards: 1 goal updates, total shift 1.414 mm, largest step 1.799 mm, max ref past goal 0.0 mm
+4. hand guard with a toy hand model (sanity only, not the robot)
+   constant 1.8 mm/step: toy lag 13.2 mm, toy hand past goal 0.4877 mm
+   S-curve, guard off: 149 planned + 0 held steps, toy hand past goal 0.1763 mm
+   S-curve, guard on : 149 planned + 14 held steps, toy hand past goal 0.1193 mm
+5. monitor on the V5 recording cup_v5_eval.jsonl (hand overshoot, existing data)
+   phase 1 above blue: hand past goal min / median / max -2.6 / -2.4 / -1.9 mm, 0/50 episodes > 0
+   carry: hand past goal min / median / max -1.0 / 7.4 / 10.8 mm, 49/50 episodes > 0
+6. step estimates on the 50 V5 starts and goals, V7.0 (phase 1 decel 45, carry decel 45)
+   phase 1: S-curve plan 228-288 steps (median 251.5), 37-38 more than constant speed
+   carry: S-curve plan 102-270 steps (median 154.0), 37-38 more than constant speed
+   V5 episode length + S-curve extra: 891-1116 steps (median 971.0); V5 has fixed holds that V6/V7 replace by state-based ends, so V7 should come out shorter
+   longest estimate leaves 84 steps to the 1200-step limit
+6. step estimates on the 50 V5 starts and goals, V7.1 (phase 1 decel 45, carry decel 150)
+   phase 1: S-curve plan 228-288 steps (median 251.5), 37-38 more than constant speed
+   carry: S-curve plan 153-322 steps (median 206.5), 89-92 more than constant speed
+   V5 episode length + S-curve extra: 942-1168 steps (median 1023.0); V5 has fixed holds that V6/V7 replace by state-based ends, so V7 should come out shorter
+   longest estimate leaves 32 steps to the 1200-step limit
+7. V7 state machine on a stub env (toy dynamics; checks phase logic, not the robot)
+   V7.0 carry +x 0.2 m, toy hand: 838 steps, phases [240, 140, 12, 140, 165, 52, 8, 81], capped [], carry 200.0 mm in 163 steps (+14 held), hand past goal p1 0.0594 / carry 0.1193 mm, stacked True, reject ['overshoot phase 1: ref 0.0 mm, hand 0.0594 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.1193 mm']
+      descent drift along p2 -0.0036 / p6 -0.007 mm, carry lateral 0.0 mm, end v -0.007 vs jac -0.0074 mm/step, jac check {'pairs': 837, 'median_mm_per_step': 0.0008, 'p95_mm_per_step': 0.0391, 'max_mm_per_step': 0.1488}
+   V7.0 carry -x +y, toy hand: 800 steps, phases [226, 140, 12, 140, 141, 52, 8, 81], capped [], carry 156.205 mm in 139 steps (+14 held), hand past goal p1 0.0417 / carry 0.1188 mm, stacked True, reject ['overshoot phase 1: ref 0.0 mm, hand 0.0417 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.1188 mm']
+      descent drift along p2 -0.0028 / p6 -0.0064 mm, carry lateral 0.0009 mm, end v -0.007 vs jac -0.0073 mm/step, jac check {'pairs': 799, 'median_mm_per_step': 0.0009, 'p95_mm_per_step': 0.0392, 'max_mm_per_step': 0.1488}
+   V7.0 springy toy hand (overshoots): 822 steps, phases [240, 133, 12, 134, 165, 49, 8, 81], capped [], carry 200.0 mm in 163 steps (+14 held), hand past goal p1 0.1706 / carry 0.3432 mm, stacked True, reject ['overshoot phase 1: ref 0.0 mm, hand 0.1706 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.3432 mm']
+      descent drift along p2 0.0522 / p6 0.105 mm, carry lateral 0.0 mm, end v -0.044 vs jac -0.0432 mm/step, jac check {'pairs': 821, 'median_mm_per_step': 0.0031, 'p95_mm_per_step': 0.0695, 'max_mm_per_step': 0.1701}
+   V7.1 carry +x 0.2 m, toy hand: 890 steps, phases [240, 140, 12, 140, 217, 52, 8, 81], capped [], carry 200.0 mm in 215 steps (+13 held), hand past goal p1 0.0594 / carry 0.0045 mm, stacked True, reject ['overshoot phase 1: ref 0.0 mm, hand 0.0594 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.0045 mm']
+      descent drift along p2 -0.0036 / p6 0.0 mm, carry lateral 0.0 mm, end v 0.0 vs jac -0.0001 mm/step, jac check {'pairs': 889, 'median_mm_per_step': 0.001, 'p95_mm_per_step': 0.0385, 'max_mm_per_step': 0.1488}
+   V7.1 springy toy hand: 874 steps, phases [240, 133, 12, 134, 217, 49, 8, 81], capped [], carry 200.0 mm in 215 steps (+13 held), hand past goal p1 0.1706 / carry 0.0152 mm, stacked True, reject ['overshoot phase 1: ref 0.0 mm, hand 0.1706 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.0152 mm']
+      descent drift along p2 0.0522 / p6 0.009 mm, carry lateral 0.0 mm, end v -0.001 vs jac -0.001 mm/step, jac check {'pairs': 873, 'median_mm_per_step': 0.0041, 'p95_mm_per_step': 0.067, 'max_mm_per_step': 0.1701}
+   cap case (hand 5 mm off): end reasons ['cap', 'height reached'], capped [0, 4], V7.0 rule would list [4], reject ['capped phase 1 (hand not settled)']
+8. V7.2 lateral feedback (pure Python; static-offset hand and toy hand, not the robot)
+   case                              bias side  b end   hand lat end  max|db|  max|c step|  along/z change  b before decel
+   +x 200 mm                         right    +1.000   -2.000       0.050    1.786        0e+00 / 0e+00     0.0
+   +x 200 mm                         left     -1.000   +2.000       0.050    1.786        0e+00 / 0e+00     0.0
+   -x 200 mm                         right    +1.000   -2.000       0.050    1.786        0e+00 / 0e+00     0.0
+   -x 200 mm                         left     -1.000   +2.000       0.050    1.786        0e+00 / 0e+00     0.0
+   diag (0.91,-0.41) 250 mm          right    +1.000   -2.000       0.050    1.799        8e-16 / 0e+00     0.0
+   diag (0.91,-0.41) 250 mm          left     -1.000   +2.000       0.050    1.799        9e-16 / 0e+00     0.0
+   diag (-0.6,0.8) 120 mm            right    +1.000   -2.000       0.050    1.549        7e-16 / 0e+00     0.0
+   diag (-0.6,0.8) 120 mm            left     -1.000   +2.000       0.050    1.549        7e-16 / 0e+00     0.0
+   ramp-in: decel starts at planned step 53 of 202, w = 0.007, 0.028, 0.061, 0.104 ... 1 after 20 steps
+   limit: 8 mm offset -> b 2.0 mm, 390 limited steps, 39 rate-limited
+   hold: b unchanged over 10 held steps
+   speed limit 1.2 mm/step: 60 lateral increments shrunk; command step never above max(reference step, limit) (excess 0e+00 m), b unchanged while the reference step alone exceeds the limit
+   short move 10.0 mm: 46 steps, decel 38, ramp 20, b end 1.0 mm
+   short move 40.0 mm: 90 steps, decel 75, ramp 20, b end 1.0 mm
+   no horizontal travel (< MIN_XY): feedback off, command = reference
+   toy hand +x 200 mm: command past goal 0.0 mm, b end 1.0 mm, 13 guard holds, counters {'steps': 602, 'active': 537, 'held_frozen': 13, 'limit_clips': 0, 'rate_clips': 21, 'speed_clips': 0}
+   toy hand -x 200 mm: command past goal 0.0 mm, b end -1.0 mm, 13 guard holds, counters {'steps': 602, 'active': 537, 'held_frozen': 13, 'limit_clips': 0, 'rate_clips': 21, 'speed_clips': 0}
+   toy hand diag (0.91,-0.41) 250 mm: command past goal -0.0522 mm, b end 0.91 mm, 415 guard holds, counters {'steps': 629, 'active': 135, 'held_frozen': 415, 'limit_clips': 0, 'rate_clips': 19, 'speed_clips': 0}
+   freeze: first place command = last carry command (b 0.91 mm kept)
+9. V7.2 state machine on the stub env, hand sags (0, -3, -1.5) mm while holding the cup (toy, not the robot)
+   carry +x 0.2 m: carry end lateral V7.1 -3.00 -> V7.2 -2.00 mm, b 1.0 mm (limit 0, rate 21, speed 0, held 13), command past goal 0.0 mm, place jump 0.0 mm
+      steps 1073 / 890, end reasons V7.2 ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], carry lateral max V7.1 3.0, cups after release [0.0, -2.0] mm, reject V7.1 ['overshoot phase 1: ref 0.0 mm, hand 0.0594 mm', 'capped phase 5 (hand not settled)', 'overshoot phase 5: ref 0.0 mm, hand 0.0045 mm'] / V7.2 ['overshoot phase 1: ref 0.0 mm, hand 0.0594 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.0045 mm']
+   carry -x +y: carry end lateral V7.1 +2.31 -> V7.2 +1.54 mm, b -0.7682 mm (limit 0, rate 15, speed 0, held 0), command past goal 0.0 mm, place jump 0.0 mm
+      steps 839 / 839, end reasons V7.2 ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], carry lateral max V7.1 2.3056, cups after release [0.492, -2.41] mm, reject V7.1 ['overshoot phase 1: ref 0.0 mm, hand 0.0417 mm'] / V7.2 ['overshoot phase 1: ref 0.0 mm, hand 0.0417 mm']
+   reset: feedback state cleared, settings kept
+10. V7.3-A exact command check (StrictCommand)
+   float32 unit in the last place at x = 9.1235 m: 9.537e-07 m; float64: 1.776e-15 m
+   "0.0000 mm but positive": exact 3.527e-15 m, shown 0.0 mm, flagged True
+   exactly on the goal and 1e-15 m before it: not flagged
+   precision  construction  steps  cast past goal  sent past goal  fixed steps  max fix (m)   fails
+   float32    V7.2 r + b n   2400             292             292            0  0.00e+00     292
+   float32    fix (V7.3-A)   2400             282               0          282  9.54e-07     0
+   float64    V7.2 r + b n   2400             195             195            0  0.00e+00     195
+   float64    fix (V7.3-A)   2400             214               0          214  1.78e-15     0
+   reference past goal -> fail without correction; along offset 3 um -> "cast error too large", not corrected; tensor mismatch detected; outside the window only recorded
+11. V7.3-B progress limiter (ProgressLimiter; hand models, not the robot)
+   +x 200 mm, guard off (stress): plan 202 steps, hand 0.5 mm ahead -> 602 steps (done False), first trigger at step 53 (decel from 53), min m 0.000, 449 limited steps, deficit 409.6 steps
+   diag 250 mm, guard off (stress): plan 229 steps, hand 0.5 mm ahead -> 629 steps (done False), first trigger at step 80 (decel from 80), min m 0.000, 448 limited steps, deficit 409.5 steps
+   short 10 mm, guard off (stress): plan 46 steps, hand 0.5 mm ahead -> 386 steps (done True), first trigger at step 9 (decel from 9), min m 0.000, 372 limited steps, deficit 339.7 steps
+   guard on, toy damped, lead 0.00 mm: limiter ran 0 steps, min m 1.000 (bound 0.259), 13 guard holds, reference arrived True after 215 steps
+   guard on, toy damped, lead 0.30 mm: limiter ran 0 steps, min m 1.000 (bound 0.259), 511 guard holds, reference arrived True after 713 steps
+   guard on, toy damped, lead 0.72 mm: limiter ran 0 steps, min m 1.000 (bound 0.259), 602 guard holds, reference arrived False after 802 steps
+   guard on, toy springy, lead 0.00 mm: limiter ran 12 steps, min m 0.695 (bound 0.259), 18 guard holds, reference arrived True after 223 steps
+   guard on, toy springy, lead 0.30 mm: limiter ran 41 steps, min m 0.278 (bound 0.259), 322 guard holds, reference arrived True after 537 steps
+   guard on, toy springy, lead 0.72 mm: limiter ran 51 steps, min m 0.266 (bound 0.259), 394 guard holds, reference arrived True after 609 steps
+   guard first: a held step neither advances nor evaluates the limiter
+12. V7.3 state machine on the stub env, hand sags (0, -3, -1.5) mm while holding (toy, not the robot)
+   float64: V7.2 strict past-goal steps 5 (max 1.33e-17 m); V7.3-A fixes 142 steps (max 1.78e-15 m), max command difference to V7.2 1.78e-15 m; reasons A ['overshoot phase 1: ref 0.0 mm, hand 0.0594 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.0045 mm']
+      V7.3-B: limiter {'lookahead': 12.0, 'recover': 12.0, 'first_trigger': None, 'min_m': 1.0, 'deficit_steps': 0.0, 'evaluated': 150, 'triggered': 0, 'limited': 0}, carry hand past goal A 0.0045 / B 0.0045 mm, end reasons B ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached']
+   float32: V7.2 strict past-goal steps 0 (max 0.00e+00 m); V7.3-A fixes 0 steps (max 0.00e+00 m), max command difference to V7.2 0.00e+00 m; reasons A ['overshoot phase 1: ref 0.0 mm, hand 0.0592 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.001 mm']
+      V7.3-B: limiter {'lookahead': 12.0, 'recover': 12.0, 'first_trigger': None, 'min_m': 1.0, 'deficit_steps': 0.0, 'evaluated': 150, 'triggered': 0, 'limited': 0}, carry hand past goal A 0.001 / B 0.001 mm, end reasons B ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached']
+   phases 6-8 metrics (toy): blue {'max_disp_mm': 0.001, 'max_disp_at': [6, 2], 'first_over_1mm_at': None, 'max_step_jump_mm': 0.001, 'max_step_jump_at': [6, 2], 'net_per_phase_mm': {'6': 0.001, '7': 0.0, '8': 0.0}}, tilt {'blue_max': 0.0, 'blue_at': [6, 1], 'pink_max': 0.0, 'pink_at': [6, 1], 'blue_place_start': 0.0}
+   reset clears V7.3 state and keeps settings; prog_limit without cmd_check=fix is refused
+13. V7.4 along feedback (pure Python; static-offset hand and toy hand, not the robot)
+   case                        lead mm  a end   hand along end  max|da|  max step  past goal  b same  z  a before decel
+   +x 200 mm                   +0.50  0.500    +0.000        0.037    1.786    -0.5000   0e+00  0  0.0
+   +x 200 mm                   +0.72  0.720    +0.000        0.050    1.786    -0.7200   0e+00  0  0.0
+   +x 200 mm                   +1.50  1.000    +0.500        0.050    1.786    -1.0000   0e+00  0  0.0
+   +x 200 mm                   -0.50  0.000    -0.500        0.000    1.786    +0.0000   0e+00  0  0.0
+   -x 200 mm                   +0.50  0.500    +0.000        0.037    1.786    -0.5000   0e+00  0  0.0
+   -x 200 mm                   +0.72  0.720    +0.000        0.050    1.786    -0.7200   0e+00  0  0.0
+   -x 200 mm                   +1.50  1.000    +0.500        0.050    1.786    -1.0000   0e+00  0  0.0
+   -x 200 mm                   -0.50  0.000    -0.500        0.000    1.786    +0.0000   0e+00  0  0.0
+   diag (0.91,-0.41) 250 mm    +0.50  0.500    -0.000        0.037    1.799    -0.5000   6e-16  0  0.0
+   diag (0.91,-0.41) 250 mm    +0.72  0.720    -0.000        0.050    1.799    -0.7200   7e-16  0  0.0
+   diag (0.91,-0.41) 250 mm    +1.50  1.000    +0.500        0.050    1.799    -1.0000   4e-16  0  0.0
+   diag (0.91,-0.41) 250 mm    -0.50  0.000    -0.500        0.000    1.799    +0.0000   0e+00  0  0.0
+   diag (-0.6,0.8) 120 mm      +0.50  0.500    +0.000        0.037    1.548    -0.5000   8e-16  0  0.0
+   diag (-0.6,0.8) 120 mm      +0.72  0.720    +0.000        0.050    1.548    -0.7200   7e-16  0  0.0
+   diag (-0.6,0.8) 120 mm      +1.50  1.000    +0.500        0.050    1.548    -1.0000   8e-16  0  0.0
+   diag (-0.6,0.8) 120 mm      -0.50  0.000    -0.500        0.000    1.549    -0.0000   0e+00  0  0.0
+   lead +0.6 then lag -0.4 mm: a rises to 0.6 mm, returns to 0.0 mm (held at 0 for 228 steps), 1 reversal(s)
+   hold: a unchanged over 10 held steps
+   step limit 1.2 mm/step: 0 along increments limited, 60 infeasible (a kept), command step never above max(reference step, limit)
+   short 4 mm move, lead 1.5 mm: a end 1.0 mm, command never before the start (+0.0160 mm)
+   no horizontal travel: along feedback off, command = reference
+   toy hand (second-order, guard 4 steps) + offset (lead, -3 lateral): lateral only vs + along
+      lead 0.00: max past goal 0.0045 -> 0.0045 mm, end along +0.000 -> -0.000 mm, holds 13 -> 13, arrived True -> True, a 0.0 mm, reversals 11
+      lead 0.30: max past goal 0.3 -> 0.1347 mm, end along +0.300 -> -0.000 mm, holds 511 -> 17, arrived True -> True, a 0.3 mm, reversals 32
+      lead 0.72: max past goal 0.72 -> 0.3131 mm, end along +0.720 -> -0.000 mm, holds 602 -> 18, arrived False -> True, a 0.72 mm, reversals 31
+   freeze: first place command = last carry command (a 0.5 mm, b 1.0 mm kept)
+14. V7.4 state machine on the stub env, hand sags (0.4, -3, -1.5) mm while holding (toy, not the robot)
+   float64 carry +x: carry end along V7.3-A +0.398 -> V7.4 -0.090 mm, a 0.4259 mm (first update 198, held 17, rate 131, sat 0, reversals 1), hand past goal 0.3692 -> 0.1978 mm, place jump 0.0e+00 m, fixes 0, sent step max 1.78625 mm (over 0)
+   float64 carry -x +y: carry end along V7.3-A -2.216 -> V7.4 -2.216 mm, a 0.0 mm (first update None, held 0, rate 149, sat 0, reversals 0), hand past goal -2.2162 -> -2.2162 mm, place jump 0.0e+00 m, fixes 142, sent step max 1.755335 mm (over 0)
+   float32 carry +x: carry end along V7.3-A +0.400 -> V7.4 -0.089 mm, a 0.4259 mm (first update 198, held 17, rate 131, sat 0, reversals 1), hand past goal 0.3996 -> 0.1974 mm, place jump 0.0e+00 m, fixes 0, sent step max 1.786266 mm (over 0)
+   float32 carry -x +y: carry end along V7.3-A -2.217 -> V7.4 -2.217 mm, a 0.0 mm (first update None, held 0, rate 149, sat 0, reversals 0), hand past goal -2.2167 -> -2.2167 mm, place jump 0.0e+00 m, fixes 144, sent step max 1.75611 mm (over 0)
+   reset clears V7.4 state and keeps settings; along_fb without lateral / fix, or with prog_limit, is refused
+RESULT PASS

@@ -1,0 +1,228 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "store": "stores/cup_auto_01",
+      "spec": "object_pose",
+      "spec_path": "/home/cheng/\u684c\u9762/phyai_team/physical-ai26-course-project/my_specs/object_pose.ttl",
+      "num_episodes": 1,
+      "errors": [],
+      "violations": [
+        {
+          "severity": "Violation",
+          "message": "'blue_cup' cell (i=0, j=0) x=[8.8, 8.866667] y=[6.38, 6.446667] has 0 episode(s); needs at least 2",
+          "focus_nodes": [
+            "http://taica.course/cp/data/cup_auto_01/spec/object_pose/blue_cup_grid/cell/0"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'blue_cup' cell (i=0, j=1) x=[8.8, 8.866667] y=[6.446667, 6.513333] has 0 episode(s); needs at least 2",
+          "focus_nodes": [
+            "http://taica.course/cp/data/cup_auto_01/spec/object_pose/blue_cup_grid/cell/3"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'blue_cup' cell (i=0, j=2) x=[8.8, 8.866667] y=[6.513333, 6.58] has 0 episode(s); needs at least 2",
+          "focus_nodes": [
+            "http://taica.course/cp/data/cup_auto_01/spec/object_pose/blue_cup_grid/cell/6"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'blue_cup' cell (i=1, j=0) x=[8.866667, 8.933333] y=[6.38, 6.446667] has 0 episode(s); needs at least 2",
+          "focus_nodes": [
+            "http://taica.course/cp/data/cup_auto_01/spec/object_pose/blue_cup_grid/cell/1"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'blue_cup' cell (i=1, j=1) x=[8.866667, 8.933333] y=[6.446667, 6.513333] has 0 episode(s); needs at least 2",
+          "focus_nodes": [
+            "http://taica.course/cp/data/cup_auto_01/spec/object_pose/blue_cup_grid/cell/4"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'blue_cup' cell (i=1, j=2) x=[8.866667, 8.933333] y=[6.513333, 6.58] has 0 episode(s); needs at least 2",
+          "focus_nodes": [
+            "http://taica.course/cp/data/cup_auto_01/spec/object_pose/blue_cup_grid/cell/7"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'blue_cup' cell (i=2, j=0) x=[8.933333, 9] y=[6.38, 6.446667] has 0 episode(s); needs at least 2",
+          "focus_nodes": [
+            "http://taica.course/cp/data/cup_auto_01/spec/object_pose/blue_cup_grid/cell/2"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'blue_cup' cell (i=2, j=1) x=[8.933333, 9] y=[6.446667, 6.513333] has 1 episode(s); needs at least 2",
+          "focus_nodes": [
+            "http://taica.course/cp/data/cup_auto_01/spec/object_pose/blue_cup_grid/cell/5"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'blue_cup' cell (i=2, j=2) x=[8.933333, 9] y=[6.513333, 6.58] has 0 episode(s); needs at least 2",
+          "focus_nodes": [
+            "http://taica.course/cp/data/cup_auto_01/spec/object_pose/blue_cup_grid/cell/8"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'pink_cup' cell (i=0, j=0) x=[9, 9.066667] y=[6.38, 6.446667] has 0 episode(s); needs at least 2",
+          "focus_nodes": [
+            "http://taica.course/cp/data/cup_auto_01/spec/object_pose/pink_cup_grid/cell/0"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'pink_cup' cell (i=0, j=1) x=[9, 9.066667] y=[6.446667, 6.513333] has 0 episode(s); needs at least 2",
+          "focus_nodes": [
+            "http://taica.course/cp/data/cup_auto_01/spec/object_pose/pink_cup_grid/cell/3"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'pink_cup' cell (i=0, j=2) x=[9, 9.066667] y=[6.513333, 6.58] has 0 episode(s); needs at least 2",
+          "focus_nodes": [
+            "http://taica.course/cp/data/cup_auto_01/spec/object_pose/pink_cup_grid/cell/6"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'pink_cup' cell (i=1, j=0) x=[9.066667, 9.133333] y=[6.38, 6.446667] has 0 episode(s); needs at least 2",
+          "focus_nodes": [
+            "http://taica.course/cp/data/cup_auto_01/spec/object_pose/pink_cup_grid/cell/1"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'pink_cup' cell (i=1, j=1) x=[9.066667, 9.133333] y=[6.446667, 6.513333] has 1 episode(s); needs at least 2",
+          "focus_nodes": [
+            "http://taica.course/cp/data/cup_auto_01/spec/object_pose/pink_cup_grid/cell/4"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'pink_cup' cell (i=1, j=2) x=[9.066667, 9.133333] y=[6.513333, 6.58] has 0 episode(s); needs at least 2",
+          "focus_nodes": [
+            "http://taica.course/cp/data/cup_auto_01/spec/object_pose/pink_cup_grid/cell/7"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'pink_cup' cell (i=2, j=0) x=[9.133333, 9.2] y=[6.38, 6.446667] has 0 episode(s); needs at least 2",
+          "focus_nodes": [
+            "http://taica.course/cp/data/cup_auto_01/spec/object_pose/pink_cup_grid/cell/2"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'pink_cup' cell (i=2, j=1) x=[9.133333, 9.2] y=[6.446667, 6.513333] has 0 episode(s); needs at least 2",
+          "focus_nodes": [
+            "http://taica.course/cp/data/cup_auto_01/spec/object_pose/pink_cup_grid/cell/5"
+          ],
+          "verifier": "object_pose"
+        },
+        {
+          "severity": "Violation",
+          "message": "'pink_cup' cell (i=2, j=2) x=[9.133333, 9.2] y=[6.513333, 6.58] has 0 episode(s); needs at least 2",
+          "focus_nodes": [
+            "http://taica.course/cp/data/cup_auto_01/spec/object_pose/pink_cup_grid/cell/8"
+          ],
+          "verifier": "object_pose"
+        }
+      ],
+      "warnings": [],
+      "axes": [
+        {
+          "axis": "object_pose",
+          "findings": [],
+          "coverage": [
+            {
+              "object_name": "blue_cup",
+              "x_range": [
+                8.8,
+                9.0
+              ],
+              "y_range": [
+                6.38,
+                6.58
+              ],
+              "min_episodes_per_cell": 2,
+              "counts": [
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "object_name": "pink_cup",
+              "x_range": [
+                9.0,
+                9.2
+              ],
+              "y_range": [
+                6.38,
+                6.58
+              ],
+              "min_episodes_per_cell": 2,
+              "counts": [
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "passed": false
+    }
+  ],
+  "comparisons": [],
+  "combined": []
+}

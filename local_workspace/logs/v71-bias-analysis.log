@@ -1,0 +1,74 @@
+
+=== V5 formal recording (fixed holds): 50 episodes ===
+Q1/Q3 plateau of hand - reference (mm, world x y z), per phase: median [min..max] over episodes; window length; end speed (mm/step); drift = last - first plateau; slope (mm per 100 steps)
+  above blue (end)  cup free  n=23  window 3-21  plateau +0.34 -3.16 -6.39  [x +0.0..+0.6, y -3.5..-2.9, z -8.1..-4.9]  |xy| 3.16  end speed 0.461  drift -0.10 +0.00 -6.69  slope +nan +nan +nan
+  descend end       cup free  n=50  window 20-20  plateau +0.79 -0.37 +0.01  [x -0.0..+1.0, y -1.1..-0.0, z -0.8..+0.5]  |xy| 0.94  end speed 0.355  drift +0.58 +0.15 -2.83  slope +5.20 +2.20 -28.93
+  grasp hold        cup closing  n=50  window 31-31  plateau +0.03 +1.07 +1.57  [x -1.3..+0.9, y +0.2..+1.6, z +0.1..+2.7]  |xy| 1.19  end speed 0.016  drift -0.61 +0.04 +0.07  slope -2.88 +0.26 +0.38
+  lift end          cup held  n=50  window 20-21  plateau -0.12 -0.63 -0.88  [x -0.9..+1.2, y -1.1..-0.4, z -1.5..-0.5]  |xy| 0.71  end speed 0.313  drift -0.45 +1.39 +5.84  slope -4.29 +13.09 +57.56
+  carry end         cup held  n=50  window 40-40  plateau +3.69 -3.56 -5.24  [x +0.5..+8.3, y -5.1..-2.5, z -7.2..-3.6]  |xy| 5.28  end speed 0.488  drift +7.92 -0.82 -0.26  slope +25.79 -2.80 -0.87
+  place end         cup held  n=50  window 10-11  plateau -1.09 +0.59 +4.92  [x -4.1..+0.8, y -0.1..+2.0, z +3.5..+7.3]  |xy| 1.24  end speed 0.635  drift +0.00 +0.00 +0.00  slope -11.62 +49.10 +28.75
+  release hold      cup free  n=50  window 27-27  plateau +0.18 +1.06 +1.80  [x -1.5..+1.2, y +0.4..+1.9, z +0.3..+3.6]  |xy| 1.16  end speed 0.130  drift +1.89 -0.90 -1.75  slope +10.67 -5.29 -10.99
+
+=== V7.0 + V7.1 trials (state-based ends): 6 episodes ===
+Q1/Q3 plateau of hand - reference (mm, world x y z), per phase: median [min..max] over episodes; window length; end speed (mm/step); drift = last - first plateau; slope (mm per 100 steps)
+  above blue (end)  cup free  n= 4  window 10-10  plateau +0.08 -0.71 -0.59  [x +0.1..+0.1, y -0.7..-0.7, z -0.7..-0.5]  |xy| 0.71  end speed 0.324  drift +0.00 +0.00 +0.00  slope -2.02 +17.85 +27.11
+  descend end       cup free  n= 6  window 7-7  plateau +0.11 -0.25 +4.14  [x +0.0..+0.1, y -0.3..-0.2, z +4.0..+4.2]  |xy| 0.28  end speed 0.958  drift +0.00 +0.00 +0.00  slope +1.89 -11.21 -95.11
+  grasp             cup closing  n= 6  window 11-14  plateau +0.64 -0.87 -0.51  [x +0.3..+0.8, y -1.1..-0.5, z -0.5..-0.2]  |xy| 1.12  end speed 0.284  drift +0.09 +0.05 -0.08  slope +4.02 +8.12 +0.45
+  lift end          cup held  n= 6  window 13-14  plateau +0.75 -1.66 -4.84  [x -0.5..+1.9, y -1.8..-1.3, z -4.9..-4.6]  |xy| 1.82  end speed 0.764  drift -0.13 +0.44 +2.42  slope -3.15 +13.91 +80.81
+  carry end         cup held  n= 6  window 7-134  plateau -0.03 -2.65 -4.62  [x -1.6..+1.1, y -3.3..-2.1, z -6.0..-3.8]  |xy| 2.71  end speed 0.126  drift -0.10 +0.03 -0.00  slope -11.96 +5.12 -0.04
+  place end         cup held  n= 4  window 3-4  plateau -0.88 -1.72 +3.42  [x -1.5..-0.2, y -2.2..-1.4, z +3.1..+3.7]  |xy| 2.08  end speed 0.842  drift +0.00 +0.00 +0.00  slope +nan +nan +nan
+  release           cup free  n= 6  window 7-7  plateau -0.47 +0.89 +5.22  [x -1.6..+0.6, y +0.2..+1.5, z +4.2..+5.6]  |xy| 1.01  end speed 0.434  drift +0.00 +0.00 +0.00  slope -3.43 +40.89 +7.86
+
+Q1 detail: V7.1 attempt 1, carry, hand - reference every 20 static steps (mm, post-step log)
+     static step   0: +1.51 -0.19 -0.82
+     static step  20: +0.14 -2.93 -5.96
+     static step  40: +0.59 -3.02 -6.01
+     static step  60: +0.92 -3.14 -6.01
+     static step  80: +0.76 -3.08 -5.99
+     static step 100: +0.65 -3.05 -6.00
+     static step 120: +0.71 -3.07 -6.00
+     static step 140: +0.74 -3.08 -6.00
+     static step 151: +0.74 -3.07 -6.00
+
+Q2 V5: carry end plateau against direction and reach (n=50)
+   ranges: carry angle (deg) -54.6..65.9, carry length (mm) 114.4..416.9, reach (mm) 397.5..600.7
+   offset components (mm): dx median +3.69 [+0.5..+8.3], dy median -3.56 [-5.1..-2.5], dz median -5.24 [-7.2..-3.6], radial median -2.63 [-3.0..-2.4], tangential median -4.57 [-8.5..-1.0], along carry median +3.07 [-1.7..+7.5], across carry median -4.00 [-6.6..-0.7]
+   Pearson r (offset vs feature):
+     dx            carry angle +0.56  carry length +0.26  reach +0.88  hand x -0.11  hand y +0.88
+     dy            carry angle -0.27  carry length -0.75  reach -0.60  hand x -0.70  hand y -0.43
+     dz            carry angle -0.82  carry length -0.26  reach -0.98  hand x +0.13  hand y -0.97
+     radial        carry angle -0.84  carry length -0.25  reach -0.87  hand x +0.10  hand y -0.86
+     tangential    carry angle -0.51  carry length -0.43  reach -0.87  hand x -0.11  hand y -0.81
+     along carry   carry angle -0.30  carry length +0.34  reach +0.25  hand x +0.20  hand y +0.21
+     across carry  carry angle -0.84  carry length -0.31  reach -0.85  hand x -0.08  hand y -0.80
+   a fixed world offset +3.69 -3.56 leaves residual |xy| median 1.39 mm (offset |xy| median 5.28)
+   radial = -2.72 mm per m of reach -1.26  (R^2 0.77)
+   dz = -18.64 mm per m of reach +4.24  (R^2 0.96)
+
+Q3 V5: cup held at travel height, lift end vs carry end (paired, n=50)
+   lift end plateau median -0.12 -0.63 -0.88 mm, reach median 497 mm, hand z 1167
+   carry end plateau median +3.69 -3.56 -5.24 mm, reach median 518 mm, hand z 1162
+   carry - lift median +3.86 -2.94 -4.27 mm; reach change +20 mm
+   Pearson r(reach change, dx change) +0.54   Pearson r(reach change, dy change) -0.38   Pearson r(reach change, dz change) -0.90
+
+Q3 V7.0+V7.1: cup held at travel height, lift end vs carry end (paired, n=6)
+   lift end plateau median +0.75 -1.66 -4.84 mm, reach median 519 mm, hand z 1165
+   carry end plateau median -0.03 -2.65 -4.62 mm, reach median 479 mm, hand z 1162
+   carry - lift median -0.93 -0.96 +0.22 mm; reach change -53 mm
+   Pearson r(reach change, dx change) -0.37   Pearson r(reach change, dy change) -0.96   Pearson r(reach change, dz change) -0.84
+
+Q4 V5: cup error (blue - pink) vs hand error (hand - reference) at the carry end, mm
+   hand xy median +1.71 -2.99, cup xy median +1.54 -3.88, cup-in-hand change during carry median -0.16 -0.81 +0.02
+   cup - (hand + grip change) residual |xy| median 0.010 mm, max 0.054 (should be ~0: the carry target compensates the grip offset at the start)
+   Pearson r(hand, cup): x +1.00, y +0.99
+
+Q4 V7.0+V7.1: cup error (blue - pink) vs hand error (hand - reference) at the carry end, mm
+   hand xy median -0.40 -2.48, cup xy median -0.63 -3.06, cup-in-hand change during carry median -0.26 -0.62 +0.00
+   cup - (hand + grip change) residual |xy| median 0.010 mm, max 0.010 (should be ~0: the carry target compensates the grip offset at the start)
+   Pearson r(hand, cup): x +1.00, y +1.00
+     hand -0.09 -2.75 -5.89 | cup -0.38 -3.43 | grip change -0.28 -0.68 +0.00
+     hand -0.46 -2.44 -3.84 | cup -0.69 -3.01 | grip change -0.24 -0.57 +0.00
+     hand -1.49 -2.18 -4.64 | cup -1.75 -2.80 | grip change -0.26 -0.62 -0.01
+     hand +0.74 -3.08 -6.00 | cup +0.46 -3.77 | grip change -0.27 -0.69 +0.00
+     hand -0.35 -2.52 -3.88 | cup -0.58 -3.11 | grip change -0.24 -0.59 +0.00
+     hand -1.68 -2.13 -4.63 | cup -1.94 -2.75 | grip change -0.26 -0.62 -0.02

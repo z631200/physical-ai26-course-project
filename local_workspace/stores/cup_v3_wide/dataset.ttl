@@ -1,0 +1,2318 @@
+@prefix cp: <http://taica.course/cp/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://taica.course/cp/data/cup_v3_wide> a cp:Dataset ;
+    cp:fps "60"^^xsd:nonNegativeInteger ;
+    cp:hasEpisode <http://taica.course/cp/data/cup_v3_wide/episode/0>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/1>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/10>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/11>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/12>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/13>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/14>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/15>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/16>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/17>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/18>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/19>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/2>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/20>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/21>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/22>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/23>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/24>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/25>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/26>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/27>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/28>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/29>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/3>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/30>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/31>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/32>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/33>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/34>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/35>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/36>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/37>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/38>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/39>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/4>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/40>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/41>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/42>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/43>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/44>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/45>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/46>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/47>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/48>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/49>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/5>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/6>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/7>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/8>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/9> ;
+    cp:ingestedAt "2026-12-15T14:33:07+00:00"^^xsd:dateTime ;
+    cp:name "cup_v3_wide" ;
+    cp:recordedColorObject "blue_cup",
+        "pink_cup" ;
+    cp:recordedLight "rect_light" ;
+    cp:recordedObject "blue_cup",
+        "pink_cup" ;
+    cp:robotType "franka_panda" ;
+    cp:sourcePath "/home/cheng/桌面/phyai_team/physical-ai26-course-project/datasets/local/cup_v3_wide" ;
+    cp:sourceSha256 "294f3fe111034273c992d0ef57247df83bcf43b820297deb761ed446606fda7f" ;
+    cp:task "HCIS-CupStacking-SingleArm-v0" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/0> a cp:Episode ;
+    cp:frameCount "935"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/0/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/0/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/0/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/0/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/0/object/pink_cup> ;
+    cp:index "0"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/0/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/0/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/0/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3829.038818 ;
+    cp:lightIntensity 4310.462891 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/0/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/0/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/0/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.974856 ;
+    cp:positionY 6.530094 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/0/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/0/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/0/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.133749 ;
+    cp:positionY 6.504703 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/1> a cp:Episode ;
+    cp:frameCount "948"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/1/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/1/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/1/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/1/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/1/object/pink_cup> ;
+    cp:index "1"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/1/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/1/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/1/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5365.07959 ;
+    cp:lightIntensity 5422.977051 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/1/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/1/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/1/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.997611 ;
+    cp:positionY 6.549852 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/1/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/1/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/1/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.116701 ;
+    cp:positionY 6.364264 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/10> a cp:Episode ;
+    cp:frameCount "883"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/10/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/10/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/10/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/10/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/10/object/pink_cup> ;
+    cp:index "10"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/10/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/10/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/10/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3637.420898 ;
+    cp:lightIntensity 4509.783203 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/10/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/10/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/10/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.954567 ;
+    cp:positionY 6.491398 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/10/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/10/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/10/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.071771 ;
+    cp:positionY 6.383676 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/11> a cp:Episode ;
+    cp:frameCount "962"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/11/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/11/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/11/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/11/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/11/object/pink_cup> ;
+    cp:index "11"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/11/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/11/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/11/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6275.842285 ;
+    cp:lightIntensity 4088.068115 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/11/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/11/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/11/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.938674 ;
+    cp:positionY 6.598863 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/11/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/11/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/11/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.010192 ;
+    cp:positionY 6.445407 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/12> a cp:Episode ;
+    cp:frameCount "891"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/12/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/12/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/12/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/12/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/12/object/pink_cup> ;
+    cp:index "12"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/12/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/12/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/12/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5924.015625 ;
+    cp:lightIntensity 5863.441406 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/12/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/12/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/12/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.974524 ;
+    cp:positionY 6.51507 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/12/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/12/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/12/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.06766 ;
+    cp:positionY 6.399043 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/13> a cp:Episode ;
+    cp:frameCount "956"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/13/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/13/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/13/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/13/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/13/object/pink_cup> ;
+    cp:index "13"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/13/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/13/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/13/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4832.212891 ;
+    cp:lightIntensity 5686.111328 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/13/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/13/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/13/object/blue_cup/position> a cp:Position ;
+    cp:positionX 9.053559 ;
+    cp:positionY 6.576632 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/13/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/13/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/13/object/pink_cup/position> a cp:Position ;
+    cp:positionX 8.977964 ;
+    cp:positionY 6.451382 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/14> a cp:Episode ;
+    cp:frameCount "980"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/14/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/14/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/14/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/14/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/14/object/pink_cup> ;
+    cp:index "14"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/14/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/14/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/14/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6169.911621 ;
+    cp:lightIntensity 4641.157227 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/14/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/14/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/14/object/blue_cup/position> a cp:Position ;
+    cp:positionX 9.011632 ;
+    cp:positionY 6.576581 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/14/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/14/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/14/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.170389 ;
+    cp:positionY 6.486576 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/15> a cp:Episode ;
+    cp:frameCount "937"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/15/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/15/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/15/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/15/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/15/object/pink_cup> ;
+    cp:index "15"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/15/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/15/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/15/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5582.580566 ;
+    cp:lightIntensity 5348.549805 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/15/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/15/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/15/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.856063 ;
+    cp:positionY 6.441268 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/15/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/15/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/15/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.124727 ;
+    cp:positionY 6.391146 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/16> a cp:Episode ;
+    cp:frameCount "857"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/16/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/16/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/16/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/16/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/16/object/pink_cup> ;
+    cp:index "16"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/16/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/16/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/16/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3888.143799 ;
+    cp:lightIntensity 3314.51709 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/16/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/16/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/16/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.975656 ;
+    cp:positionY 6.439551 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/16/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/16/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/16/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.075752 ;
+    cp:positionY 6.488678 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/17> a cp:Episode ;
+    cp:frameCount "873"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/17/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/17/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/17/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/17/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/17/object/pink_cup> ;
+    cp:index "17"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/17/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/17/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/17/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5824.220703 ;
+    cp:lightIntensity 7840.979004 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/17/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/17/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/17/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.979439 ;
+    cp:positionY 6.436663 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/17/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/17/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/17/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.124722 ;
+    cp:positionY 6.47952 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/18> a cp:Episode ;
+    cp:frameCount "928"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/18/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/18/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/18/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/18/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/18/object/pink_cup> ;
+    cp:index "18"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/18/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/18/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/18/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5185.484863 ;
+    cp:lightIntensity 4102.822266 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/18/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/18/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/18/object/blue_cup/position> a cp:Position ;
+    cp:positionX 9.015953 ;
+    cp:positionY 6.520486 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/18/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/18/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/18/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.173255 ;
+    cp:positionY 6.402184 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/19> a cp:Episode ;
+    cp:frameCount "957"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/19/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/19/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/19/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/19/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/19/object/pink_cup> ;
+    cp:index "19"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/19/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/19/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/19/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5154.027832 ;
+    cp:lightIntensity 3363.321045 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/19/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/19/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/19/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.921679 ;
+    cp:positionY 6.616927 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/19/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/19/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/19/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.008318 ;
+    cp:positionY 6.50496 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/2> a cp:Episode ;
+    cp:frameCount "898"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/2/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/2/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/2/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/2/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/2/object/pink_cup> ;
+    cp:index "2"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/2/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/2/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/2/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4700.284668 ;
+    cp:lightIntensity 3071.268555 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/2/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/2/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/2/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.930103 ;
+    cp:positionY 6.471002 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/2/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/2/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/2/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.072494 ;
+    cp:positionY 6.333085 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/20> a cp:Episode ;
+    cp:frameCount "876"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/20/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/20/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/20/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/20/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/20/object/pink_cup> ;
+    cp:index "20"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/20/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/20/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/20/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4273.269043 ;
+    cp:lightIntensity 4610.203125 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/20/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/20/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/20/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.927994 ;
+    cp:positionY 6.448976 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/20/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/20/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/20/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.066344 ;
+    cp:positionY 6.423708 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/21> a cp:Episode ;
+    cp:frameCount "966"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/21/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/21/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/21/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/21/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/21/object/pink_cup> ;
+    cp:index "21"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/21/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/21/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/21/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4966.183594 ;
+    cp:lightIntensity 6976.588379 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/21/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/21/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/21/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.952509 ;
+    cp:positionY 6.618222 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/21/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/21/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/21/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.026037 ;
+    cp:positionY 6.477213 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/22> a cp:Episode ;
+    cp:frameCount "884"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/22/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/22/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/22/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/22/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/22/object/pink_cup> ;
+    cp:index "22"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/22/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/22/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/22/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5228.925781 ;
+    cp:lightIntensity 3284.787598 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/22/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/22/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/22/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.961547 ;
+    cp:positionY 6.493067 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/22/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/22/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/22/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.075879 ;
+    cp:positionY 6.398162 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/23> a cp:Episode ;
+    cp:frameCount "942"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/23/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/23/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/23/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/23/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/23/object/pink_cup> ;
+    cp:index "23"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/23/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/23/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/23/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6477.549316 ;
+    cp:lightIntensity 3745.849854 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/23/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/23/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/23/object/blue_cup/position> a cp:Position ;
+    cp:positionX 9.050937 ;
+    cp:positionY 6.565897 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/23/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/23/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/23/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.129393 ;
+    cp:positionY 6.472419 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/24> a cp:Episode ;
+    cp:frameCount "865"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/24/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/24/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/24/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/24/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/24/object/pink_cup> ;
+    cp:index "24"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/24/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/24/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/24/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3188.618896 ;
+    cp:lightIntensity 7594.205078 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/24/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/24/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/24/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.858688 ;
+    cp:positionY 6.425045 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/24/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/24/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/24/object/pink_cup/position> a cp:Position ;
+    cp:positionX 8.984625 ;
+    cp:positionY 6.354638 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/25> a cp:Episode ;
+    cp:frameCount "926"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/25/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/25/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/25/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/25/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/25/object/pink_cup> ;
+    cp:index "25"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/25/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/25/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/25/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4455.614258 ;
+    cp:lightIntensity 5512.493164 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/25/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/25/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/25/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.954766 ;
+    cp:positionY 6.534184 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/25/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/25/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/25/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.094569 ;
+    cp:positionY 6.488441 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/26> a cp:Episode ;
+    cp:frameCount "940"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/26/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/26/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/26/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/26/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/26/object/pink_cup> ;
+    cp:index "26"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/26/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/26/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/26/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3372.888672 ;
+    cp:lightIntensity 2596.074951 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/26/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/26/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/26/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.869403 ;
+    cp:positionY 6.487897 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/26/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/26/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/26/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.078506 ;
+    cp:positionY 6.530273 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/27> a cp:Episode ;
+    cp:frameCount "982"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/27/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/27/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/27/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/27/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/27/object/pink_cup> ;
+    cp:index "27"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/27/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/27/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/27/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5889.046387 ;
+    cp:lightIntensity 3327.87085 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/27/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/27/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/27/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.888724 ;
+    cp:positionY 6.568235 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/27/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/27/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/27/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.060338 ;
+    cp:positionY 6.389311 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/28> a cp:Episode ;
+    cp:frameCount "952"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/28/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/28/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/28/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/28/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/28/object/pink_cup> ;
+    cp:index "28"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/28/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/28/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/28/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4643.175781 ;
+    cp:lightIntensity 3738.709717 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/28/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/28/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/28/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.870611 ;
+    cp:positionY 6.447716 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/28/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/28/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/28/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.14981 ;
+    cp:positionY 6.414981 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/29> a cp:Episode ;
+    cp:frameCount "921"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/29/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/29/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/29/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/29/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/29/object/pink_cup> ;
+    cp:index "29"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/29/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/29/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/29/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3103.481201 ;
+    cp:lightIntensity 6520.267578 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/29/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/29/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/29/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.974371 ;
+    cp:positionY 6.486197 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/29/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/29/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/29/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.167227 ;
+    cp:positionY 6.458264 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/3> a cp:Episode ;
+    cp:frameCount "980"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/3/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/3/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/3/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/3/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/3/object/pink_cup> ;
+    cp:index "3"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/3/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/3/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/3/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6202.776367 ;
+    cp:lightIntensity 4952.334961 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/3/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/3/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/3/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.98027 ;
+    cp:positionY 6.595387 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/3/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/3/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/3/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.078002 ;
+    cp:positionY 6.416691 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/30> a cp:Episode ;
+    cp:frameCount "854"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/30/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/30/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/30/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/30/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/30/object/pink_cup> ;
+    cp:index "30"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/30/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/30/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/30/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5815.958496 ;
+    cp:lightIntensity 3789.961182 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/30/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/30/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/30/object/blue_cup/position> a cp:Position ;
+    cp:positionX 9.046553 ;
+    cp:positionY 6.477056 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/30/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/30/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/30/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.112118 ;
+    cp:positionY 6.512352 ;
+    cp:positionZ 0.964059 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/31> a cp:Episode ;
+    cp:frameCount "969"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/31/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/31/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/31/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/31/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/31/object/pink_cup> ;
+    cp:index "31"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/31/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/31/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/31/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6304.645996 ;
+    cp:lightIntensity 4434.774414 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/31/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/31/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/31/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.945748 ;
+    cp:positionY 6.544076 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/31/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/31/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/31/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.130071 ;
+    cp:positionY 6.462985 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/32> a cp:Episode ;
+    cp:frameCount "919"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/32/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/32/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/32/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/32/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/32/object/pink_cup> ;
+    cp:index "32"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/32/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/32/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/32/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4313.030273 ;
+    cp:lightIntensity 2773.535889 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/32/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/32/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/32/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.90261 ;
+    cp:positionY 6.525754 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/32/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/32/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/32/object/pink_cup/position> a cp:Position ;
+    cp:positionX 8.979819 ;
+    cp:positionY 6.334432 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/33> a cp:Episode ;
+    cp:frameCount "934"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/33/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/33/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/33/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/33/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/33/object/pink_cup> ;
+    cp:index "33"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/33/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/33/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/33/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3997.484375 ;
+    cp:lightIntensity 6737.758301 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/33/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/33/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/33/object/blue_cup/position> a cp:Position ;
+    cp:positionX 9.038008 ;
+    cp:positionY 6.546614 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/33/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/33/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/33/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.140708 ;
+    cp:positionY 6.448775 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/34> a cp:Episode ;
+    cp:frameCount "949"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/34/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/34/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/34/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/34/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/34/object/pink_cup> ;
+    cp:index "34"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/34/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/34/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/34/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4974.869141 ;
+    cp:lightIntensity 6593.342285 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/34/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/34/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/34/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.870844 ;
+    cp:positionY 6.541683 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/34/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/34/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/34/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.004188 ;
+    cp:positionY 6.374378 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/35> a cp:Episode ;
+    cp:frameCount "864"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/35/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/35/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/35/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/35/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/35/object/pink_cup> ;
+    cp:index "35"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/35/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/35/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/35/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6401.51416 ;
+    cp:lightIntensity 7456.479004 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/35/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/35/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/35/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.931134 ;
+    cp:positionY 6.426768 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/35/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/35/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/35/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.059569 ;
+    cp:positionY 6.446048 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/36> a cp:Episode ;
+    cp:frameCount "916"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/36/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/36/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/36/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/36/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/36/object/pink_cup> ;
+    cp:index "36"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/36/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/36/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/36/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4274.999512 ;
+    cp:lightIntensity 4727.32666 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/36/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/36/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/36/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.96326 ;
+    cp:positionY 6.54579 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/36/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/36/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/36/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.017316 ;
+    cp:positionY 6.389543 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/37> a cp:Episode ;
+    cp:frameCount "886"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/37/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/37/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/37/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/37/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/37/object/pink_cup> ;
+    cp:index "37"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/37/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/37/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/37/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3822.712402 ;
+    cp:lightIntensity 5312.913086 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/37/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/37/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/37/object/blue_cup/position> a cp:Position ;
+    cp:positionX 9.005951 ;
+    cp:positionY 6.524454 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/37/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/37/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/37/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.067517 ;
+    cp:positionY 6.426993 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/38> a cp:Episode ;
+    cp:frameCount "980"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/38/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/38/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/38/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/38/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/38/object/pink_cup> ;
+    cp:index "38"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/38/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/38/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/38/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3116.125977 ;
+    cp:lightIntensity 7372.179199 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/38/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/38/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/38/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.920094 ;
+    cp:positionY 6.56963 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/38/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/38/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/38/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.102586 ;
+    cp:positionY 6.386515 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/39> a cp:Episode ;
+    cp:frameCount "911"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/39/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/39/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/39/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/39/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/39/object/pink_cup> ;
+    cp:index "39"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/39/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/39/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/39/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5769.464844 ;
+    cp:lightIntensity 5940.300293 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/39/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/39/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/39/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.861519 ;
+    cp:positionY 6.525847 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/39/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/39/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/39/object/pink_cup/position> a cp:Position ;
+    cp:positionX 8.977735 ;
+    cp:positionY 6.412429 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/4> a cp:Episode ;
+    cp:frameCount "913"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/4/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/4/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/4/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/4/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/4/object/pink_cup> ;
+    cp:index "4"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/4/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/4/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/4/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3052.445068 ;
+    cp:lightIntensity 6758.417969 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/4/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/4/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/4/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.872706 ;
+    cp:positionY 6.432254 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/4/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/4/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/4/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.115945 ;
+    cp:positionY 6.401719 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/40> a cp:Episode ;
+    cp:frameCount "966"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/40/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/40/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/40/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/40/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/40/object/pink_cup> ;
+    cp:index "40"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/40/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/40/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/40/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3416.842041 ;
+    cp:lightIntensity 6020.845703 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/40/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/40/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/40/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.873419 ;
+    cp:positionY 6.471762 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/40/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/40/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/40/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.156994 ;
+    cp:positionY 6.349316 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/41> a cp:Episode ;
+    cp:frameCount "991"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/41/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/41/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/41/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/41/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/41/object/pink_cup> ;
+    cp:index "41"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/41/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/41/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/41/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5404.315918 ;
+    cp:lightIntensity 6785.162598 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/41/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/41/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/41/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.971843 ;
+    cp:positionY 6.612593 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/41/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/41/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/41/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.132866 ;
+    cp:positionY 6.527565 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/42> a cp:Episode ;
+    cp:frameCount "903"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/42/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/42/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/42/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/42/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/42/object/pink_cup> ;
+    cp:index "42"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/42/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/42/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/42/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5363.374512 ;
+    cp:lightIntensity 6775.660156 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/42/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/42/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/42/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.918852 ;
+    cp:positionY 6.48392 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/42/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/42/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/42/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.05557 ;
+    cp:positionY 6.471756 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/43> a cp:Episode ;
+    cp:frameCount "901"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/43/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/43/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/43/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/43/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/43/object/pink_cup> ;
+    cp:index "43"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/43/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/43/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/43/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4854.717773 ;
+    cp:lightIntensity 4825.523438 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/43/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/43/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/43/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.938757 ;
+    cp:positionY 6.499456 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/43/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/43/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/43/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.042856 ;
+    cp:positionY 6.461695 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/44> a cp:Episode ;
+    cp:frameCount "1002"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/44/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/44/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/44/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/44/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/44/object/pink_cup> ;
+    cp:index "44"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/44/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/44/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/44/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6457.5625 ;
+    cp:lightIntensity 5839.035156 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/44/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/44/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/44/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.883446 ;
+    cp:positionY 6.571249 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/44/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/44/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/44/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.107284 ;
+    cp:positionY 6.474181 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/45> a cp:Episode ;
+    cp:frameCount "1009"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/45/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/45/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/45/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/45/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/45/object/pink_cup> ;
+    cp:index "45"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/45/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/45/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/45/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3607.215332 ;
+    cp:lightIntensity 4446.34668 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/45/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/45/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/45/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.865982 ;
+    cp:positionY 6.559711 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/45/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/45/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/45/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.106254 ;
+    cp:positionY 6.456118 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/46> a cp:Episode ;
+    cp:frameCount "1000"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/46/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/46/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/46/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/46/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/46/object/pink_cup> ;
+    cp:index "46"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/46/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/46/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/46/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6382.300293 ;
+    cp:lightIntensity 6526.453125 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/46/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/46/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/46/object/blue_cup/position> a cp:Position ;
+    cp:positionX 9.046581 ;
+    cp:positionY 6.58834 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/46/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/46/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/46/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.150303 ;
+    cp:positionY 6.334163 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/47> a cp:Episode ;
+    cp:frameCount "915"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/47/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/47/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/47/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/47/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/47/object/pink_cup> ;
+    cp:index "47"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/47/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/47/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/47/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5110.621582 ;
+    cp:lightIntensity 6808.288574 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/47/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/47/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/47/object/blue_cup/position> a cp:Position ;
+    cp:positionX 9.000185 ;
+    cp:positionY 6.489895 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/47/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/47/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/47/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.171742 ;
+    cp:positionY 6.3388 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/48> a cp:Episode ;
+    cp:frameCount "892"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/48/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/48/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/48/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/48/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/48/object/pink_cup> ;
+    cp:index "48"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/48/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/48/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/48/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3564.587891 ;
+    cp:lightIntensity 7036.98584 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/48/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/48/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/48/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.88821 ;
+    cp:positionY 6.453681 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/48/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/48/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/48/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.020377 ;
+    cp:positionY 6.509147 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/49> a cp:Episode ;
+    cp:frameCount "977"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/49/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/49/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/49/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/49/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/49/object/pink_cup> ;
+    cp:index "49"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/49/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/49/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/49/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4819.999023 ;
+    cp:lightIntensity 4007.563965 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/49/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/49/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/49/object/blue_cup/position> a cp:Position ;
+    cp:positionX 9.013801 ;
+    cp:positionY 6.582865 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/49/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/49/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/49/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.078229 ;
+    cp:positionY 6.354921 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/5> a cp:Episode ;
+    cp:frameCount "903"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/5/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/5/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/5/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/5/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/5/object/pink_cup> ;
+    cp:index "5"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/5/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/5/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/5/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5906.279297 ;
+    cp:lightIntensity 7858.094238 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/5/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/5/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/5/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.943916 ;
+    cp:positionY 6.468884 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/5/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/5/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/5/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.12291 ;
+    cp:positionY 6.375842 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/6> a cp:Episode ;
+    cp:frameCount "888"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/6/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/6/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/6/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/6/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/6/object/pink_cup> ;
+    cp:index "6"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/6/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/6/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/6/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4254.111816 ;
+    cp:lightIntensity 4208.514648 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/6/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/6/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/6/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.959341 ;
+    cp:positionY 6.443609 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/6/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/6/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/6/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.139636 ;
+    cp:positionY 6.503473 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/7> a cp:Episode ;
+    cp:frameCount "876"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/7/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/7/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/7/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/7/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/7/object/pink_cup> ;
+    cp:index "7"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/7/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/7/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/7/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4809.98584 ;
+    cp:lightIntensity 2789.18335 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/7/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/7/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/7/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.902489 ;
+    cp:positionY 6.430904 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/7/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/7/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/7/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.050474 ;
+    cp:positionY 6.45074 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/8> a cp:Episode ;
+    cp:frameCount "984"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/8/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/8/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/8/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/8/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/8/object/pink_cup> ;
+    cp:index "8"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/8/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/8/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/8/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4300.388184 ;
+    cp:lightIntensity 4369.98584 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/8/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/8/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/8/object/blue_cup/position> a cp:Position ;
+    cp:positionX 9.001894 ;
+    cp:positionY 6.622108 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/8/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/8/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/8/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.089199 ;
+    cp:positionY 6.437176 ;
+    cp:positionZ 0.964061 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/9> a cp:Episode ;
+    cp:frameCount "916"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_v3_wide/episode/9/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_v3_wide/episode/9/color/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/9/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_v3_wide/episode/9/object/blue_cup>,
+        <http://taica.course/cp/data/cup_v3_wide/episode/9/object/pink_cup> ;
+    cp:index "9"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/9/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/9/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/9/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4227.620605 ;
+    cp:lightIntensity 6036.361328 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/9/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/9/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/9/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.884301 ;
+    cp:positionY 6.446956 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/9/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_v3_wide/episode/9/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_v3_wide/episode/9/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.083985 ;
+    cp:positionY 6.517243 ;
+    cp:positionZ 0.964061 .
+

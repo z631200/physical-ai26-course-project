@@ -1,0 +1,36 @@
+1. speed plans (mm, mm/step)
+   continuous accel / decel distance 27.0 / 40.5, no-cruise limit 67.5
+   length   steps  peak    first   last  max_accel  max_jerk  past_goal
+     0.000      0  (stays put)
+     0.010      4  0.005  0.0030   0.0    0.0030   0.00500  False
+    10.000     29  0.690  0.0040   0.0    0.1060   0.02600  False
+    50.000     65  1.538  0.0010   0.0    0.1110   0.01300  False
+    67.400     75  1.797  0.0010   0.0    0.1120   0.01100  False
+    67.500     75  1.800  0.0010   0.0    0.1120   0.01100  False
+    67.600     76  1.756  0.0010   0.0    0.1090   0.01100  False
+   150.000    121  1.796  0.0010   0.0    0.1120   0.01100  False
+   300.000    205  1.791  0.0010   0.0    0.1120   0.01100  False
+2. diagonal 3D moves (reference only)
+   phase 1 like: 0.12 m xy, 0.29 m down: 212 steps, line deviation 9.2e-16 m, max ref past goal 0.0 mm, dir [-0.74741, 0.66436]
+   carry like: 0.20 m along +x: 149 steps, line deviation 0.0e+00 m, max ref past goal 0.0 mm, dir [1.0, 0.0]
+   carry like: oblique -x +y 0.15 m: 121 steps, line deviation 8.9e-16 m, max ref past goal 0.0 mm, dir [-0.8, 0.6]
+   vertical only (no xy direction): 149 steps, line deviation 0.0e+00 m, max ref past goal None mm, dir None
+3. goal moves during the first steps (cups settling)
+   settling 2 mm: 15 goal updates, total shift 2.5 mm, largest step 1.804 mm, max ref past goal 0.0 mm
+   late 1.4 mm backwards: 1 goal updates, total shift 1.414 mm, largest step 1.799 mm, max ref past goal 0.0 mm
+4. hand guard with a toy hand model (sanity only, not the robot)
+   constant 1.8 mm/step: toy lag 13.2 mm, toy hand past goal 0.4877 mm
+   S-curve, guard off: 149 planned + 0 held steps, toy hand past goal 0.1763 mm
+   S-curve, guard on : 149 planned + 14 held steps, toy hand past goal 0.1193 mm
+5. monitor on the V5 recording cup_v5_eval.jsonl (hand overshoot, existing data)
+   phase 1 above blue: hand past goal min / median / max -2.6 / -2.4 / -1.9 mm, 0/50 episodes > 0
+   carry: hand past goal min / median / max -1.0 / 7.4 / 10.8 mm, 49/50 episodes > 0
+6. step estimates on the 50 V5 starts and goals
+   phase 1: S-curve plan 228-288 steps (median 251.5), 37-38 more than constant speed
+   carry: S-curve plan 102-270 steps (median 154.0), 37-38 more than constant speed
+   V5 episode length + S-curve extra: 891-1116 steps (median 971.0); V5 has fixed holds that V6/V7 replace by state-based ends, so V7 should come out shorter
+7. V7 state machine on a stub env (toy dynamics; checks phase logic, not the robot)
+   carry +x 0.2 m, toy hand: 838 steps, phases [240, 140, 12, 140, 165, 52, 8, 81], capped [], carry 200.0 mm in 163 steps (+14 held), hand past goal p1 0.0594 / carry 0.1193 mm, stacked True, reject ['overshoot phase 1: ref 0.0 mm, hand 0.0594 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.1193 mm']
+   carry -x +y, toy hand: 800 steps, phases [226, 140, 12, 140, 141, 52, 8, 81], capped [], carry 156.205 mm in 139 steps (+14 held), hand past goal p1 0.0417 / carry 0.1188 mm, stacked True, reject ['overshoot phase 1: ref 0.0 mm, hand 0.0417 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.1188 mm']
+   springy toy hand (overshoots): 822 steps, phases [240, 133, 12, 134, 165, 49, 8, 81], capped [], carry 200.0 mm in 163 steps (+14 held), hand past goal p1 0.1706 / carry 0.3432 mm, stacked True, reject ['overshoot phase 1: ref 0.0 mm, hand 0.1706 mm', 'overshoot phase 5: ref 0.0 mm, hand 0.3432 mm']
+RESULT PASS

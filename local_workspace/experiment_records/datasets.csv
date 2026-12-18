@@ -1,0 +1,9 @@
+dataset,state_machine,collect_seed,cup_range,light_range,attempts,saved_by_diag,episodes,frames,fps,attempt_labels,diagnostics,record_log,note
+cup_auto_01,official,101,,,,,1,595,60,,,record-auto.log,smoke only; save rule sm
+cup_auto_02,official,,,,,,1,595,60,,,,duplicate trajectory of cup_auto_01
+cup_manual_01,keyboard teleop,,,,,,1,2508,60,,,,"41.8 s demo, excluded from experiments"
+cup_a,official,202,default,default,50,40,40,23800,60,no_grasp_empty=4;released_off_target=1;stacked_then_fell=5;success=40,diagnostics/cup_a.jsonl,record-cup_a.log,default collection ranges
+cup_v3_pilot,v3,202,default,default,20,20,20,18709,60,success=20,diagnostics/cup_v3_pilot.jsonl,record-cup_v3_pilot.log,default collection ranges
+cup_v3_wide,v3,404,eval,eval,50,50,50,46457,60,success=50,diagnostics/cup_v3_wide.jsonl,record-cup_v3_wide.log,eval-size range but default centre (offset)
+cup_v3_eval,v3,505,eval,eval,50,50,50,46901,60,success=50,diagnostics/cup_v3_eval.jsonl,record-cup_v3_eval.log,eval ranges and centres
+cup_v5_eval,v5,505,eval,eval,50,50,50,44935,60,success=50,diagnostics/cup_v5_eval.jsonl,record-cup_v5_eval.log,eval ranges and centres; current baseline

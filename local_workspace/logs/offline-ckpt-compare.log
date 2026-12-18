@@ -1,0 +1,43 @@
+episodes 50 attempts 50 in eval area 26
+decoded 156 frames in 2s
+Loading weights from local directory
+== 011726 (2s)
+  touch0    end err med  12.4 p90  21.2 max  28.8 | X bias -12.3 (+X 0/26) Y bias  -5.3 | z med 14.6 | first  9.8 mm
+  pre_grasp end err med  11.4 p90  18.3 max  20.9 | X bias -10.3 (+X 0/26) Y bias  -3.8 | z med  9.9 | first  8.2 mm | close missing 0 diff med 13.0 max 29
+  carry0    end err med  23.2 p90  42.1 max  51.0 | X bias  -3.8 (+X 14/26) Y bias  -8.1 | z med  5.8 | first 20.6 mm
+  carry_mid end err med  11.2 p90  21.2 max  55.6 | X bias  -0.3 (+X 11/26) Y bias  -4.6 | z med  6.9 | first 12.9 mm
+  align0    end err med  13.1 p90  18.1 max  23.6 | X bias -10.1 (+X 2/26) Y bias  +0.6 | z med  4.0 | first  8.6 mm
+  place0    end err med  10.1 p90  14.0 max  16.6 | X bias  -7.8 (+X 1/26) Y bias  +2.2 | z med  3.7 | first  8.6 mm
+Loading weights from local directory
+== 023452 (2s)
+  touch0    end err med   6.9 p90  11.5 max  13.6 | X bias  -2.9 (+X 3/26) Y bias  -5.8 | z med 10.3 | first  4.5 mm
+  pre_grasp end err med   6.0 p90  11.1 max  15.0 | X bias  -4.9 (+X 1/26) Y bias  -2.5 | z med  7.2 | first  4.0 mm | close missing 0 diff med 8.5 max 20
+  carry0    end err med  10.5 p90  26.1 max  55.5 | X bias  +4.9 (+X 17/26) Y bias  -0.4 | z med  2.9 | first  7.7 mm
+  carry_mid end err med   9.7 p90  16.3 max  44.0 | X bias  -1.8 (+X 8/26) Y bias  -2.6 | z med  4.5 | first  6.8 mm
+  align0    end err med   7.5 p90  11.3 max  12.4 | X bias  -2.9 (+X 7/26) Y bias  +0.3 | z med  0.9 | first  6.1 mm
+  place0    end err med   8.1 p90  13.3 max  24.7 | X bias  -2.6 (+X 7/26) Y bias  -5.4 | z med  4.7 | first  6.7 mm
+Loading weights from local directory
+== 035178 (2s)
+  touch0    end err med   5.2 p90   7.5 max  12.0 | X bias  +3.1 (+X 23/26) Y bias  -2.4 | z med  3.8 | first  4.8 mm
+  pre_grasp end err med   3.7 p90   7.3 max  10.0 | X bias  -0.0 (+X 13/26) Y bias  -1.1 | z med  7.5 | first  6.3 mm | close missing 0 diff med 3.5 max 15
+  carry0    end err med  17.4 p90  33.1 max  73.4 | X bias +13.9 (+X 22/26) Y bias  -1.0 | z med  2.9 | first  9.1 mm
+  carry_mid end err med  10.7 p90  19.7 max  54.8 | X bias +11.0 (+X 26/26) Y bias  -4.4 | z med  5.0 | first  9.4 mm
+  align0    end err med   9.3 p90  16.7 max  26.0 | X bias  +8.6 (+X 25/26) Y bias  -2.8 | z med  3.4 | first 13.1 mm
+  place0    end err med   9.9 p90  16.2 max  33.6 | X bias  +9.3 (+X 26/26) Y bias  -5.3 | z med  6.6 | first  9.5 mm
+Loading weights from local directory
+== 046904 (2s)
+  touch0    end err med   4.6 p90   7.5 max  10.1 | X bias  -1.1 (+X 10/26) Y bias  -3.5 | z med  3.0 | first  4.4 mm
+  pre_grasp end err med   7.3 p90  10.3 max  11.6 | X bias  -6.2 (+X 0/26) Y bias  -1.6 | z med  9.5 | first  2.5 mm | close missing 0 diff med 3.0 max 17
+  carry0    end err med  14.7 p90  23.7 max  63.1 | X bias +11.4 (+X 23/26) Y bias  -1.2 | z med  4.8 | first  9.6 mm
+  carry_mid end err med   8.0 p90  17.8 max  41.2 | X bias  +7.2 (+X 20/26) Y bias  -1.4 | z med  4.3 | first  5.9 mm
+  align0    end err med   4.9 p90   9.9 max  17.1 | X bias  +0.1 (+X 14/26) Y bias  -2.0 | z med  2.0 | first  7.0 mm
+  place0    end err med   4.4 p90   9.9 max  18.1 | X bias  +1.0 (+X 17/26) Y bias  -2.2 | z med  4.0 | first  4.3 mm
+Loading weights from local directory
+== 058630 (2s)
+  touch0    end err med   3.9 p90   6.5 max  10.3 | X bias  +0.4 (+X 17/26) Y bias  -1.8 | z med  2.5 | first  3.9 mm
+  pre_grasp end err med   5.7 p90   7.9 max  10.4 | X bias  -2.6 (+X 2/26) Y bias  -3.7 | z med 13.3 | first  3.3 mm | close missing 0 diff med 2.0 max 18
+  carry0    end err med   8.8 p90  24.4 max  59.1 | X bias  +7.2 (+X 22/26) Y bias  +0.2 | z med  6.3 | first  8.7 mm
+  carry_mid end err med  10.2 p90  16.6 max  50.8 | X bias +10.6 (+X 25/26) Y bias  -0.3 | z med  4.8 | first  7.2 mm
+  align0    end err med   6.6 p90  13.7 max  15.4 | X bias  +5.5 (+X 24/26) Y bias  -1.2 | z med  1.4 | first  8.5 mm
+  place0    end err med   9.5 p90  14.8 max  25.8 | X bias  +9.2 (+X 25/26) Y bias  -2.6 | z med  3.6 | first  8.7 mm
+summary written

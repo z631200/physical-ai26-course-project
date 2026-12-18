@@ -1,0 +1,170 @@
+@prefix cp: <http://taica.course/cp/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose> a cp:Comparison ;
+    cp:hasFinding <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/finding/0>,
+        <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/finding/1>,
+        <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/finding/2>,
+        <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/finding/3>,
+        <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/finding/4>,
+        <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/finding/5>,
+        <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/finding/6> ;
+    cp:hasPlacement <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/placement/0/blue_cup>,
+        <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/placement/0/pink_cup>,
+        <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/placement/1/blue_cup>,
+        <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/placement/1/pink_cup> ;
+    cp:ofRollout <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020> ;
+    cp:ofSpec <http://taica.course/cp/data/cup_auto_01/spec/object_pose> ;
+    cp:runsInDistribution "0"^^xsd:nonNegativeInteger ;
+    cp:verifiedAt "2026-12-15T08:02:11+00:00"^^xsd:dateTime .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020> a cp:Rollout ;
+    cp:checkpoint "outputs/train/cup_smoke/checkpoints/last/pretrained_model" ;
+    cp:evalFile "eval/cup_stacking_eval.py" ;
+    cp:evalSha256 "5e9afa822474f600885af7c8a79fa6d0b5988bf34450e8aca6e582d06f6b83cf" ;
+    cp:hasDataset <http://taica.course/cp/data/cup_auto_01> ;
+    cp:hasRun <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/0>,
+        <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/1> ;
+    cp:ingestedAt "2026-12-15T08:02:11+00:00"^^xsd:dateTime ;
+    cp:name "20261215-160020" ;
+    cp:seed 42 ;
+    cp:sourcePath "/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/rollout/20261215-160020.jsonl" ;
+    cp:sourceSha256 "661496db9fe9ee4671de7e4364c124174028c0672a3a00f126213af5fbc05316" ;
+    cp:successEpisodes "0"^^xsd:nonNegativeInteger ;
+    cp:task "Public-CupStacking-Eval-v0" ;
+    cp:totalEpisodes "2"^^xsd:nonNegativeInteger ;
+    cp:trainedOnRepo "local/cup_auto_01" .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/finding/0> a cp:Finding ;
+    cp:focus "blue_cup/cell/(0, 0)",
+        "blue_cup/cell/(1, 0)" ;
+    cp:message "'blue_cup': 2 of 2 sampled cell(s) are not covered by the dataset (2 run(s), 2 failed)" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/finding/1> a cp:Finding ;
+    cp:focus "pink_cup/cell/(0, 1)",
+        "pink_cup/cell/(1, 0)" ;
+    cp:message "'pink_cup': 2 of 2 sampled cell(s) are not covered by the dataset (2 run(s), 2 failed)" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/finding/2> a cp:Finding ;
+    cp:message "Record more episodes here (8 more at least; cells with failed rollout runs first):" ;
+    cp:severity "Info" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/finding/3> a cp:Finding ;
+    cp:message "blue_cup cell (i=0, j=0) x=[8.800, 8.867] y=[6.380, 6.447] centre (8.833, 6.413): has 0, needs 2 more; 1 rollout run(s) started here, 1 failed" ;
+    cp:severity "Info" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/finding/4> a cp:Finding ;
+    cp:message "blue_cup cell (i=1, j=0) x=[8.867, 8.933] y=[6.380, 6.447] centre (8.900, 6.413): has 0, needs 2 more; 1 rollout run(s) started here, 1 failed" ;
+    cp:severity "Info" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/finding/5> a cp:Finding ;
+    cp:message "pink_cup cell (i=1, j=0) x=[9.067, 9.133] y=[6.380, 6.447] centre (9.100, 6.413): has 0, needs 2 more; 1 rollout run(s) started here, 1 failed" ;
+    cp:severity "Info" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/finding/6> a cp:Finding ;
+    cp:message "pink_cup cell (i=0, j=1) x=[9.000, 9.067] y=[6.447, 6.513] centre (9.033, 6.480): has 0, needs 2 more; 1 rollout run(s) started here, 1 failed" ;
+    cp:severity "Info" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/placement/0/blue_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered false ;
+    cp:inCell <http://taica.course/cp/data/cup_auto_01/spec/object_pose/blue_cup_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_auto_01/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/0> .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/placement/0/pink_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 1 ;
+    cp:covered false ;
+    cp:inCell <http://taica.course/cp/data/cup_auto_01/spec/object_pose/pink_cup_grid/cell/3> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_auto_01/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/0> .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/placement/1/blue_cup> a cp:RunPlacement ;
+    cp:cellI 0 ;
+    cp:cellJ 0 ;
+    cp:covered false ;
+    cp:inCell <http://taica.course/cp/data/cup_auto_01/spec/object_pose/blue_cup_grid/cell/0> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_auto_01/spec/object_pose/blue_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/1> .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/comparison/object_pose/placement/1/pink_cup> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered false ;
+    cp:inCell <http://taica.course/cp/data/cup_auto_01/spec/object_pose/pink_cup_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cup_auto_01/spec/object_pose/pink_cup_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/1> .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/0/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4118.9375 ;
+    cp:lightIntensity 5595.907715 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/0/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/0/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/0/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.893936 ;
+    cp:positionY 6.433838 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/0/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/0/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/0/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.048406 ;
+    cp:positionY 6.457748 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/1/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4577.705566 ;
+    cp:lightIntensity 3393.666504 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/1/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/1/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/1/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.802292 ;
+    cp:positionY 6.435784 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/1/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/1/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/1/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.091062 ;
+    cp:positionY 6.422009 ;
+    cp:positionZ 1.0 .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/0> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/0/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/0/object/blue_cup>,
+        <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/0/object/pink_cup> ;
+    cp:index "0"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/1> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/1/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/1/object/blue_cup>,
+        <http://taica.course/cp/data/cup_auto_01/rollout/20261215-160020/run/1/object/pink_cup> ;
+    cp:index "1"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "pick up the blue object and place it on the pink object." .
+

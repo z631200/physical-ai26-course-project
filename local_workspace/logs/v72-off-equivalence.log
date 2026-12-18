@@ -1,0 +1,9 @@
+carry dec 45, sag (0, 0, 0), [8.9, 6.45]->[9.1, 6.45]: 838 steps, actions/logs/reasons/segments identical True, moves identical (old keys) True  [pre-v72 vs phyai_team]
+carry dec 45, sag (0, 0, 0), [9.05, 6.4]->[8.93, 6.5]: 800 steps, actions/logs/reasons/segments identical True, moves identical (old keys) True  [pre-v72 vs phyai_team]
+carry dec 45, sag (0, -0.003, -0.0015), [8.9, 6.45]->[9.1, 6.45]: 1073 steps, actions/logs/reasons/segments identical True, moves identical (old keys) True  [pre-v72 vs phyai_team]
+carry dec 45, sag (0, -0.003, -0.0015), [9.05, 6.4]->[8.93, 6.5]: 788 steps, actions/logs/reasons/segments identical True, moves identical (old keys) True  [pre-v72 vs phyai_team]
+carry dec 150, sag (0, 0, 0), [8.9, 6.45]->[9.1, 6.45]: 890 steps, actions/logs/reasons/segments identical True, moves identical (old keys) True  [pre-v72 vs phyai_team]
+carry dec 150, sag (0, 0, 0), [9.05, 6.4]->[8.93, 6.5]: 852 steps, actions/logs/reasons/segments identical True, moves identical (old keys) True  [pre-v72 vs phyai_team]
+carry dec 150, sag (0, -0.003, -0.0015), [8.9, 6.45]->[9.1, 6.45]: 1073 steps, actions/logs/reasons/segments identical True, moves identical (old keys) True  [pre-v72 vs phyai_team]
+carry dec 150, sag (0, -0.003, -0.0015), [9.05, 6.4]->[8.93, 6.5]: 839 steps, actions/logs/reasons/segments identical True, moves identical (old keys) True  [pre-v72 vs phyai_team]
+RESULT PASS

@@ -1,0 +1,59 @@
+@prefix cp: <http://taica.course/cp/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/blue_cup_grid/cell/0> cp:episodeCount "4"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/blue_cup_grid/cell/1> cp:episodeCount "5"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/blue_cup_grid/cell/2> cp:episodeCount "7"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/blue_cup_grid/cell/3> cp:episodeCount "2"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/blue_cup_grid/cell/4> cp:episodeCount "8"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/blue_cup_grid/cell/5> cp:episodeCount "7"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/blue_cup_grid/cell/6> cp:episodeCount "8"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/blue_cup_grid/cell/7> cp:episodeCount "3"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/blue_cup_grid/cell/8> cp:episodeCount "5"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/pink_cup_grid/cell/0> cp:episodeCount "2"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/pink_cup_grid/cell/1> cp:episodeCount "7"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/pink_cup_grid/cell/2> cp:episodeCount "6"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/pink_cup_grid/cell/3> cp:episodeCount "3"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/pink_cup_grid/cell/4> cp:episodeCount "4"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/pink_cup_grid/cell/5> cp:episodeCount "9"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/pink_cup_grid/cell/6> cp:episodeCount "8"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/pink_cup_grid/cell/7> cp:episodeCount "3"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/pink_cup_grid/cell/8> cp:episodeCount "7"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/verification> a cp:Verification ;
+    cp:hasFinding <http://taica.course/cp/data/cup_v5_eval/spec/object_pose/verification/finding/0>,
+        <http://taica.course/cp/data/cup_v5_eval/spec/object_pose/verification/finding/1> ;
+    cp:ofSpec <http://taica.course/cp/data/cup_v5_eval/spec/object_pose> ;
+    cp:onDataset <http://taica.course/cp/data/cup_v5_eval> ;
+    cp:passed true ;
+    cp:verifiedAt "2026-12-16T07:17:50+00:00"^^xsd:dateTime .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/verification/finding/0> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_v5_eval> ;
+    cp:message "Episode 18: initial position of 'blue_cup' at (9.002213, 6.557432) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_v5_eval/spec/object_pose/verification/finding/1> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_v5_eval> ;
+    cp:message "Episode 34: initial position of 'pink_cup' at (9.200574, 6.426886) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+

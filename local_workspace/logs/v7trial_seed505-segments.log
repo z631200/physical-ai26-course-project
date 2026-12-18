@@ -1,0 +1,63 @@
+v7trial_seed505.jsonl: 3 attempts, saved 0
+
+attempt 1: V7.0 (no config stored) , saved False, label success, steps 939, official condition first met at 853
+   end reasons None, capped [], V7.0 cap rule None, light None, yaw offset 0.0984
+   reject: overshoot phase 1: ref 0.0 mm, hand 0.103 mm
+   reject: overshoot phase 5: ref 0.0 mm, hand 5.8384 mm
+   above_blue: 370.656 mm, accel/decel 30/45, planned 244, moved 258 (+14 held), settled at 266 | original window: ref 0.0 mm, hand 0.103 mm
+   carry: 317.138 mm, accel/decel 30/45, planned 214, moved 232 (+18 held), settled at 241 | original window: ref 0.0 mm, hand 5.8384 mm
+   per phase (pre-step log, paired with the next read; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     266  None                0.10    266      266     6.10           0.096 / —           —            —          —    234.99
+   2 descend        139  None                   —                        —                            2.47         2.37       0.68      2.46
+   3 grasp           11  None                   —                        —                               —            —          —      1.11
+   4 lift           146  None                   —                        —                               —            —          —      5.77
+   5 carry          241  None                5.84    214      202     7.15          -0.209 / —           —            —          —    321.50
+   6 place           49  None                   —                        —                            0.98         1.61       2.32      2.33
+   7 release          7  None                   —                        —                               —            —          —      3.05
+   8 retreat         79  None                   —                        —                               —            —          —      4.57
+   cups xy distance when the place starts: 3.39 mm
+   final blue - pink: dx -2.5 mm, dy 2.3 mm, dz 92.4 mm
+
+attempt 2: V7.0 (no config stored) , saved False, label success, steps 866, official condition first met at 780
+   end reasons None, capped [], V7.0 cap rule None, light None, yaw offset 0.0505
+   reject: overshoot phase 1: ref 0.0 mm, hand 0.1364 mm
+   reject: overshoot phase 5: ref 0.0 mm, hand 4.7829 mm
+   above_blue: 342.48 mm, accel/decel 30/45, planned 228, moved 243 (+15 held), settled at 249 | original window: ref 0.0 mm, hand 0.1364 mm
+   carry: 228.685 mm, accel/decel 30/45, planned 165, moved 181 (+16 held), settled at 183 | original window: ref 0.0 mm, hand 4.7829 mm
+   per phase (pre-step log, paired with the next read; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     249  None                0.13    249      248     3.34           0.110 / —           —            —          —    188.50
+   2 descend        139  None                   —                        —                            2.53         2.40       0.05      2.40
+   3 grasp           11  None                   —                        —                               —            —          —      0.48
+   4 lift           146  None                   —                        —                               —            —          —      5.52
+   5 carry          183  None                4.78    163      153     5.58          -0.188 / —           —            —          —    232.53
+   6 place           51  None                   —                        —                            1.24         0.83       2.13      2.14
+   7 release          7  None                   —                        —                               —            —          —      2.60
+   8 retreat         79  None                   —                        —                               —            —          —      3.88
+   cups xy distance when the place starts: 3.06 mm
+   final blue - pink: dx -3.2 mm, dy 3.6 mm, dz 92.3 mm
+
+attempt 3: V7.0 (no config stored) , saved False, label success, steps 937, official condition first met at 851
+   end reasons None, capped [], V7.0 cap rule None, light None, yaw offset -0.1115
+   reject: overshoot phase 1: ref 0.0 mm, hand 0.2975 mm
+   reject: overshoot phase 5: ref 0.0 mm, hand 5.0167 mm
+   above_blue: 398.469 mm, accel/decel 30/45, planned 259, moved 274 (+15 held), settled at 285 | original window: ref 0.0 mm, hand 0.2975 mm
+   carry: 278.706 mm, accel/decel 30/45, planned 193, moved 209 (+16 held), settled at 214 | original window: ref 0.0 mm, hand 5.0167 mm
+   per phase (pre-step log, paired with the next read; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     285  None                0.30    285      282     4.79           0.091 / —           —            —          —    278.91
+   2 descend        139  None                   —                        —                            2.56         2.26       0.27      2.26
+   3 grasp           14  None                   —                        —                               —            —          —      0.79
+   4 lift           147  None                   —                        —                               —            —          —      6.02
+   5 carry          214  None                5.02    192      181     7.43          -0.252 / —           —            —          —    283.95
+   6 place           51  None                   —                        —                            0.13         0.83       2.21      2.52
+   7 release          7  None                   —                        —                               —            —          —      2.12
+   8 retreat         79  None                   —                        —                               —            —          —      4.90
+   cups xy distance when the place starts: 3.38 mm
+   final blue - pink: dx -4.5 mm, dy 1.7 mm, dz 92.3 mm
+
+compare with cup_v5_eval.jsonl (same attempt number)
+   attempt 1: same cup starts True, yaw 0.0984 vs 0.0984, light None vs None, steps 939 vs 956, condition met 853 vs 850, carry hand past goal 5.8447 vs 8.2219 mm
+   attempt 2: same cup starts True, yaw 0.0505 vs 0.0505, light None vs None, steps 866 vs 893, condition met 780 vs 787, carry hand past goal 4.7838 vs 8.1664 mm
+   attempt 3: same cup starts True, yaw -0.1115 vs -0.1115, light None vs None, steps 937 vs 951, condition met 851 vs 845, carry hand past goal 5.0158 vs 9.4 mm

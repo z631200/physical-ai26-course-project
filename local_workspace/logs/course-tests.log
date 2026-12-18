@@ -1,0 +1,38 @@
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 uv run --extra dev pytest \
+	tests/test_external_task_resolver.py \
+	tests/test_rollout_wiring.py \
+	tests/test_object_position_coverage.py \
+	tests/test_rollout_comparison.py \
+	tests/test_image_augmentation_and_object_property.py \
+	tests/test_episode_buffers.py
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-9.0.3, pluggy-1.6.0
+rootdir: /home/cheng/桌面/phyai_team/physical-ai26-course-project
+configfile: pyproject.toml
+collected 136 items
+
+tests/test_external_task_resolver.py ...............                     [ 11%]
+tests/test_rollout_wiring.py ......                                      [ 15%]
+tests/test_object_position_coverage.py ................................. [ 39%]
+.....                                                                    [ 43%]
+tests/test_rollout_comparison.py ..........................F............ [ 72%]
+......                                                                   [ 76%]
+tests/test_image_augmentation_and_object_property.py ................... [ 90%]
+...........                                                              [ 98%]
+tests/test_episode_buffers.py ..                                         [100%]
+
+=================================== FAILURES ===================================
+___________________ test_rollout_writes_log_after_each_reset ___________________
+
+    def test_rollout_writes_log_after_each_reset() -> None:
+        source = (ROOT / "scripts" / "rollout.py").read_text()
+        assert 'os.path.join("outputs", "rollout", f"{time.strftime(' in source, "every rollout writes outputs/rollout/<timestamp>.jsonl"
+>       reset = source.index("obs_dict, _ = env.reset()\n        needs_reset = True")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: substring not found
+
+tests/test_rollout_comparison.py:387: ValueError
+=========================== short test summary info ============================
+FAILED tests/test_rollout_comparison.py::test_rollout_writes_log_after_each_reset
+======================== 1 failed, 135 passed in 37.72s ========================
+make: *** [Makefile:80: test] Error 1

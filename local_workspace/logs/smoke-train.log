@@ -1,0 +1,138 @@
+INFO 2026-12-15 15:24:28 ot_train.py:197 {'batch_size': 4,
+ 'checkpoint_path': None,
+ 'dataset': {'episodes': None,
+             'image_transforms': {'enable': False,
+                                  'max_num_transforms': 3,
+                                  'random_order': False,
+                                  'tfs': {'affine': {'kwargs': {'degrees': [-5.0,
+                                                                            5.0],
+                                                                'translate': [0.05,
+                                                                              0.05]},
+                                                     'type': 'RandomAffine',
+                                                     'weight': 1.0},
+                                          'brightness': {'kwargs': {'brightness': [0.8,
+                                                                                   1.2]},
+                                                         'type': 'ColorJitter',
+                                                         'weight': 1.0},
+                                          'contrast': {'kwargs': {'contrast': [0.8,
+                                                                               1.2]},
+                                                       'type': 'ColorJitter',
+                                                       'weight': 1.0},
+                                          'hue': {'kwargs': {'hue': [-0.05,
+                                                                     0.05]},
+                                                  'type': 'ColorJitter',
+                                                  'weight': 1.0},
+                                          'saturation': {'kwargs': {'saturation': [0.5,
+                                                                                   1.5]},
+                                                         'type': 'ColorJitter',
+                                                         'weight': 1.0},
+                                          'sharpness': {'kwargs': {'sharpness': [0.5,
+                                                                                 1.5]},
+                                                        'type': 'SharpnessJitter',
+                                                        'weight': 1.0}}},
+             'repo_id': 'local/cup_auto_01',
+             'revision': None,
+             'root': 'datasets/local/cup_auto_01',
+             'streaming': False,
+             'use_imagenet_stats': True,
+             'video_backend': 'torchcodec'},
+ 'env': None,
+ 'eval': {'batch_size': 50, 'n_episodes': 50, 'use_async_envs': False},
+ 'eval_freq': 20000,
+ 'job_name': 'cup_smoke',
+ 'log_freq': 10,
+ 'num_workers': 4,
+ 'optimizer': {'betas': [0.9, 0.999],
+               'eps': 1e-08,
+               'grad_clip_norm': 10.0,
+               'lr': 1e-05,
+               'type': 'adamw',
+               'weight_decay': 0.0001},
+ 'output_dir': 'outputs/train/cup_smoke',
+ 'peft': None,
+ 'policy': {'chunk_size': 100,
+            'device': 'cuda',
+            'dim_feedforward': 3200,
+            'dim_model': 512,
+            'dropout': 0.1,
+            'feedforward_activation': 'relu',
+            'input_features': {},
+            'kl_weight': 10.0,
+            'latent_dim': 32,
+            'license': None,
+            'n_action_steps': 100,
+            'n_decoder_layers': 1,
+            'n_encoder_layers': 4,
+            'n_heads': 8,
+            'n_obs_steps': 1,
+            'n_vae_encoder_layers': 4,
+            'normalization_mapping': {'ACTION': <NormalizationMode.MEAN_STD: 'MEAN_STD'>,
+                                      'STATE': <NormalizationMode.MEAN_STD: 'MEAN_STD'>,
+                                      'VISUAL': <NormalizationMode.MEAN_STD: 'MEAN_STD'>},
+            'optimizer_lr': 1e-05,
+            'optimizer_lr_backbone': 1e-05,
+            'optimizer_weight_decay': 0.0001,
+            'output_features': {},
+            'pre_norm': False,
+            'pretrained_backbone_weights': 'ResNet18_Weights.IMAGENET1K_V1',
+            'pretrained_path': None,
+            'private': None,
+            'push_to_hub': False,
+            'replace_final_stride_with_dilation': False,
+            'repo_id': None,
+            'tags': None,
+            'temporal_ensemble_coeff': None,
+            'type': 'act',
+            'use_amp': False,
+            'use_peft': False,
+            'use_vae': True,
+            'vision_backbone': 'resnet18'},
+ 'rabc_epsilon': 1e-06,
+ 'rabc_head_mode': 'sparse',
+ 'rabc_kappa': 0.01,
+ 'rabc_progress_path': None,
+ 'rename_map': {},
+ 'resume': False,
+ 'save_checkpoint': True,
+ 'save_freq': 100,
+ 'scheduler': None,
+ 'seed': 123,
+ 'steps': 100,
+ 'tolerance_s': 0.0001,
+ 'use_policy_training_preset': True,
+ 'use_rabc': False,
+ 'wandb': {'disable_artifact': False,
+           'enable': False,
+           'entity': None,
+           'mode': None,
+           'notes': None,
+           'project': 'lerobot',
+           'run_id': None}}
+INFO 2026-12-15 15:24:28 ot_train.py:205 Logs will be saved locally.
+INFO 2026-12-15 15:24:28 ot_train.py:217 Creating dataset
+INFO 2026-12-15 15:24:28 eo_utils.py:106 Using video codec: libsvtav1
+INFO 2026-12-15 15:24:28 ot_train.py:235 Creating policy
+Downloading: "https://download.pytorch.org/models/resnet18-f37072fd.pth" to /home/cheng/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth
+  0%|          | 0.00/44.7M [00:00<?, ?B/s]  4%|▍         | 2.00M/44.7M [00:00<00:02, 20.8MB/s] 24%|██▍       | 10.6M/44.7M [00:00<00:00, 61.3MB/s] 45%|████▌     | 20.2M/44.7M [00:00<00:00, 77.5MB/s] 67%|██████▋   | 30.0M/44.7M [00:00<00:00, 85.9MB/s] 94%|█████████▍| 42.1M/44.7M [00:00<00:00, 99.8MB/s]100%|██████████| 44.7M/44.7M [00:00<00:00, 86.6MB/s]
+INFO 2026-12-15 15:24:30 ot_train.py:290 Creating optimizer and scheduler
+INFO 2026-12-15 15:24:30 ot_train.py:325 Output dir: outputs/train/cup_smoke
+INFO 2026-12-15 15:24:30 ot_train.py:332 cfg.steps=100 (100)
+INFO 2026-12-15 15:24:30 ot_train.py:333 dataset.num_frames=595 (595)
+INFO 2026-12-15 15:24:30 ot_train.py:334 dataset.num_episodes=1
+INFO 2026-12-15 15:24:30 ot_train.py:337 Effective batch size: 4 x 1 = 4
+INFO 2026-12-15 15:24:30 ot_train.py:338 num_learnable_params=51602312 (52M)
+INFO 2026-12-15 15:24:30 ot_train.py:339 num_total_params=51602312 (52M)
+Training:   0%|          | 0/100 [00:00<?, ?step/s]INFO 2026-12-15 15:24:30 ot_train.py:403 Start offline training on a fixed dataset, with effective batch size: 4
+Training:   1%|          | 1/100 [00:01<02:35,  1.58s/step]Training:   3%|▎         | 3/100 [00:01<00:44,  2.20step/s]Training:   5%|▌         | 5/100 [00:01<00:24,  3.95step/s]Training:   7%|▋         | 7/100 [00:01<00:16,  5.80step/s]Training:   9%|▉         | 9/100 [00:02<00:11,  7.62step/s]INFO 2026-12-15 15:24:32 ot_train.py:435 step:10 smpl:40 ep:0 epch:0.07 loss:48.984 grdn:784.331 lr:1.0e-05 updt_s:0.178 data_s:0.035
+Training:  11%|█         | 11/100 [00:02<00:09,  9.34step/s]Training:  13%|█▎        | 13/100 [00:02<00:08, 10.83step/s]Training:  15%|█▌        | 15/100 [00:02<00:07, 12.10step/s]Training:  17%|█▋        | 17/100 [00:02<00:06, 13.10step/s]Training:  19%|█▉        | 19/100 [00:02<00:05, 13.89step/s]INFO 2026-12-15 15:24:33 ot_train.py:435 step:20 smpl:80 ep:0 epch:0.13 loss:14.122 grdn:367.633 lr:1.0e-05 updt_s:0.061 data_s:0.001
+Training:  21%|██        | 21/100 [00:02<00:05, 14.47step/s]Training:  23%|██▎       | 23/100 [00:02<00:05, 14.91step/s]Training:  25%|██▌       | 25/100 [00:03<00:04, 15.19step/s]Training:  27%|██▋       | 27/100 [00:03<00:04, 15.38step/s]Training:  29%|██▉       | 29/100 [00:03<00:04, 15.57step/s]INFO 2026-12-15 15:24:33 ot_train.py:435 step:30 smpl:120 ep:0 epch:0.20 loss:9.396 grdn:286.009 lr:1.0e-05 updt_s:0.061 data_s:0.002
+Training:  31%|███       | 31/100 [00:03<00:04, 15.72step/s]Training:  33%|███▎      | 33/100 [00:03<00:04, 15.76step/s]Training:  35%|███▌      | 35/100 [00:03<00:04, 15.85step/s]Training:  37%|███▋      | 37/100 [00:03<00:03, 15.90step/s]Training:  39%|███▉      | 39/100 [00:03<00:03, 15.95step/s]INFO 2026-12-15 15:24:34 ot_train.py:435 step:40 smpl:160 ep:0 epch:0.27 loss:7.307 grdn:252.633 lr:1.0e-05 updt_s:0.061 data_s:0.001
+Training:  41%|████      | 41/100 [00:04<00:03, 15.94step/s]Training:  43%|████▎     | 43/100 [00:04<00:03, 15.95step/s]Training:  45%|████▌     | 45/100 [00:04<00:03, 15.95step/s]Training:  47%|████▋     | 47/100 [00:04<00:03, 15.92step/s]Training:  49%|████▉     | 49/100 [00:04<00:03, 15.93step/s]INFO 2026-12-15 15:24:34 ot_train.py:435 step:50 smpl:200 ep:0 epch:0.34 loss:7.442 grdn:258.466 lr:1.0e-05 updt_s:0.061 data_s:0.001
+Training:  51%|█████     | 51/100 [00:04<00:03, 15.87step/s]Training:  53%|█████▎    | 53/100 [00:04<00:02, 15.85step/s]Training:  55%|█████▌    | 55/100 [00:04<00:02, 15.80step/s]Training:  57%|█████▋    | 57/100 [00:05<00:02, 15.85step/s]Training:  59%|█████▉    | 59/100 [00:05<00:02, 15.87step/s]INFO 2026-12-15 15:24:35 ot_train.py:435 step:60 smpl:240 ep:0 epch:0.40 loss:5.798 grdn:208.399 lr:1.0e-05 updt_s:0.061 data_s:0.001
+Training:  61%|██████    | 61/100 [00:05<00:02, 15.79step/s]Training:  63%|██████▎   | 63/100 [00:05<00:02, 15.78step/s]Training:  65%|██████▌   | 65/100 [00:05<00:02, 15.71step/s]Training:  67%|██████▋   | 67/100 [00:05<00:02, 15.82step/s]Training:  69%|██████▉   | 69/100 [00:05<00:01, 15.81step/s]INFO 2026-12-15 15:24:36 ot_train.py:435 step:70 smpl:280 ep:0 epch:0.47 loss:5.938 grdn:214.990 lr:1.0e-05 updt_s:0.061 data_s:0.001
+Training:  71%|███████   | 71/100 [00:05<00:01, 15.86step/s]Training:  73%|███████▎  | 73/100 [00:06<00:01, 15.93step/s]Training:  75%|███████▌  | 75/100 [00:06<00:01, 15.92step/s]Training:  77%|███████▋  | 77/100 [00:06<00:01, 15.94step/s]Training:  79%|███████▉  | 79/100 [00:06<00:01, 16.00step/s]INFO 2026-12-15 15:24:36 ot_train.py:435 step:80 smpl:320 ep:1 epch:0.54 loss:5.503 grdn:202.905 lr:1.0e-05 updt_s:0.061 data_s:0.001
+Training:  81%|████████  | 81/100 [00:06<00:01, 15.97step/s]Training:  83%|████████▎ | 83/100 [00:06<00:01, 15.98step/s]Training:  85%|████████▌ | 85/100 [00:06<00:00, 15.94step/s]Training:  87%|████████▋ | 87/100 [00:06<00:00, 15.94step/s]Training:  89%|████████▉ | 89/100 [00:07<00:00, 15.90step/s]INFO 2026-12-15 15:24:37 ot_train.py:435 step:90 smpl:360 ep:1 epch:0.61 loss:5.150 grdn:191.949 lr:1.0e-05 updt_s:0.061 data_s:0.001
+Training:  91%|█████████ | 91/100 [00:07<00:00, 15.93step/s]Training:  93%|█████████▎| 93/100 [00:07<00:00, 15.98step/s]Training:  95%|█████████▌| 95/100 [00:07<00:00, 15.98step/s]Training:  97%|█████████▋| 97/100 [00:07<00:00, 16.03step/s]Training:  99%|█████████▉| 99/100 [00:07<00:00, 16.05step/s]INFO 2026-12-15 15:24:38 ot_train.py:435 step:100 smpl:400 ep:1 epch:0.67 loss:5.079 grdn:182.211 lr:1.0e-05 updt_s:0.060 data_s:0.001
+INFO 2026-12-15 15:24:38 ot_train.py:455 Checkpoint policy after step 100
+Training: 100%|██████████| 100/100 [00:08<00:00, 12.08step/s]
+INFO 2026-12-15 15:24:38 ot_train.py:529 End of training

@@ -1,0 +1,31 @@
+Store   : stores/cup_auto_01
+Spec    : object_pose
+Rollout : 20261215-160020  (eval/cup_stacking_eval.py, seed 42)
+Runs    : 2 finished, 0 succeeded
+
+[blue_cup] your area x=8.800..9.000 y=6.380..6.580, cell 0.06667 x 0.06667, 3x3 cells, >= 2 episodes each
+  covered: 0/2 sampled cells, 0/2 runs (0%)
+  success: 0/0 covered vs 0/2 not covered
+
+[pink_cup] your area x=9.000..9.200 y=6.380..6.580, cell 0.06667 x 0.06667, 3x3 cells, >= 2 episodes each
+  covered: 0/2 sampled cells, 0/2 runs (0%)
+  success: 0/0 covered vs 0/2 not covered
+
+In distribution (covered on every axis: object_pose): 0/2 runs (0%)
+  success 0/0 in distribution vs 0/2 outside
+
+Record more episodes here (8 more at least; cells with failed rollout runs first):
+  blue_cup cell (i=0, j=0) x=[8.800, 8.867] y=[6.380, 6.447] centre (8.833, 6.413): has 0, needs 2 more; 1 rollout run(s) started here, 1 failed
+  blue_cup cell (i=1, j=0) x=[8.867, 8.933] y=[6.380, 6.447] centre (8.900, 6.413): has 0, needs 2 more; 1 rollout run(s) started here, 1 failed
+  pink_cup cell (i=1, j=0) x=[9.067, 9.133] y=[6.380, 6.447] centre (9.100, 6.413): has 0, needs 2 more; 1 rollout run(s) started here, 1 failed
+  pink_cup cell (i=0, j=1) x=[9.000, 9.067] y=[6.447, 6.513] centre (9.033, 6.480): has 0, needs 2 more; 1 rollout run(s) started here, 1 failed
+
+WARNING   'blue_cup': 2 of 2 sampled cell(s) are not covered by the dataset (2 run(s), 2 failed)  [blue_cup/cell/(0, 0), blue_cup/cell/(1, 0)]
+WARNING   'pink_cup': 2 of 2 sampled cell(s) are not covered by the dataset (2 run(s), 2 failed)  [pink_cup/cell/(1, 0), pink_cup/cell/(0, 1)]
+
+RESULT: the dataset does NOT cover every rollout run; see above
+
+Findings written to stores/cup_auto_01/findings/
+Figures written to stores/cup_auto_01/figures/compare/ (2):
+  stores/cup_auto_01/figures/compare/object_pose__20261215-160020__blue_cup.png
+  stores/cup_auto_01/figures/compare/object_pose__20261215-160020__pink_cup.png

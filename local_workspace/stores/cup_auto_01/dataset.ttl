@@ -1,0 +1,64 @@
+@prefix cp: <http://taica.course/cp/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://taica.course/cp/data/cup_auto_01> a cp:Dataset ;
+    cp:fps "60"^^xsd:nonNegativeInteger ;
+    cp:hasEpisode <http://taica.course/cp/data/cup_auto_01/episode/0> ;
+    cp:ingestedAt "2026-12-15T07:24:16+00:00"^^xsd:dateTime ;
+    cp:name "cup_auto_01" ;
+    cp:recordedColorObject "blue_cup",
+        "pink_cup" ;
+    cp:recordedLight "rect_light" ;
+    cp:recordedObject "blue_cup",
+        "pink_cup" ;
+    cp:robotType "franka_panda" ;
+    cp:sourcePath "/home/cheng/桌面/phyai_team/physical-ai26-course-project/datasets/local/cup_auto_01" ;
+    cp:sourceSha256 "d62f0aa20bff65e2a64f637ab917cdc74929deb115194075abf8ebacf6812418" ;
+    cp:task "HCIS-CupStacking-SingleArm-v0" ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_auto_01/episode/0> a cp:Episode ;
+    cp:frameCount "595"^^xsd:nonNegativeInteger ;
+    cp:hasLightCondition <http://taica.course/cp/data/cup_auto_01/episode/0/light/rect_light> ;
+    cp:hasObjectColor <http://taica.course/cp/data/cup_auto_01/episode/0/color/blue_cup>,
+        <http://taica.course/cp/data/cup_auto_01/episode/0/color/pink_cup> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cup_auto_01/episode/0/object/blue_cup>,
+        <http://taica.course/cp/data/cup_auto_01/episode/0/object/pink_cup> ;
+    cp:index "0"^^xsd:nonNegativeInteger ;
+    cp:taskDescription "pick up the blue cup and place it on the pink cup." .
+
+<http://taica.course/cp/data/cup_auto_01/episode/0/color/blue_cup> a cp:ObjectColor ;
+    cp:colorB 0.882353 ;
+    cp:colorG 0.411765 ;
+    cp:colorR 0.254902 ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_auto_01/episode/0/color/pink_cup> a cp:ObjectColor ;
+    cp:colorB 0.576471 ;
+    cp:colorG 0.078431 ;
+    cp:colorR 1.0 ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_auto_01/episode/0/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5689.729004 ;
+    cp:lightIntensity 4784.949707 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cup_auto_01/episode/0/object/blue_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_auto_01/episode/0/object/blue_cup/position> ;
+    cp:name "blue_cup" .
+
+<http://taica.course/cp/data/cup_auto_01/episode/0/object/blue_cup/position> a cp:Position ;
+    cp:positionX 8.974123 ;
+    cp:positionY 6.481001 ;
+    cp:positionZ 0.966626 .
+
+<http://taica.course/cp/data/cup_auto_01/episode/0/object/pink_cup> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cup_auto_01/episode/0/object/pink_cup/position> ;
+    cp:name "pink_cup" .
+
+<http://taica.course/cp/data/cup_auto_01/episode/0/object/pink_cup/position> a cp:Position ;
+    cp:positionX 9.103772 ;
+    cp:positionY 6.474569 ;
+    cp:positionZ 0.964061 .
+

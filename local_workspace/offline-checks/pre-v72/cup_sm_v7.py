@@ -1,0 +1,330 @@
+"""V7: V6-A (state-based phase ends, no excursions) with S-curve horizontal moves and zero overshoot.
+
+Plan: PROJECT_HANDOFF.md section 2. Changes from V6 with --recover-frac 0:
+  * The two horizontal moves (1 above the blue cup, 5 carry) follow an S-curve speed profile
+    (cup_v7_profile.SCurveMove): quintic accel, cruise at 1.8 mm/step, quintic decel to rest on the
+    goal. The reference progress only increases and never passes the goal. A hand guard holds the
+    reference for a step when the hand would reach the goal within BRAKE_STEPS steps.
+  * No excursions and no return phases: 8 phases.
+  * Overshoot of the reference and of the measured hand is checked every step of phases 1 and 5,
+    until the phase ends and on the first step of the next phase. Any positive value is a violation.
+    `reject_reasons` lists violations and capped phases; the recorder refuses to save such episodes.
+Vertical moves, heights, grasp and release conditions are those of V6.
+
+V7.1 (configure(carry_dec=150), PROJECT_HANDOFF.md section 2.4) changes only the decel length of the
+carry; phase 1 keeps 30/45. Measurement only, no control change:
+  * after_step(): the hand, cups and finger width after the command ran, paired with that command,
+    plus the Jacobian hand velocity J_pos(q) q_dot in world coordinates (sm_post_log)
+  * the reason each phase ended; a phase counts as capped when it ran into MAX_PHASE_STEPS, also
+    when its reference had arrived but the hand never settled (the V7.0 rule only saw the first case)
+  * per-segment metrics (cup_v7_profile.segment_metrics): horizontal overshoot and lateral error,
+    velocity before the descent, descent crossing of the previous goal and drift from its start
+"""
+import torch
+
+from simulator.datagen.state_machine import cup_stacking as _official
+
+import cup_v7_profile as prof
+
+OPEN, CLOSE = _official._GRIPPER_OPEN, _official._GRIPPER_CLOSE
+BLUE, PINK = _official._BLUE_CUP_NAME, _official._PINK_CUP_NAME
+
+# ---- motions ----
+SLOW = 0.0010          # vertical reference speed (as V6)
+TRAVEL_DZ = 0.20
+GRASP_DZ = 0.068
+STACK_DZ = 0.092
+PLACE_PRESS = 0.003
+RETREAT_DZ = 0.08
+# ---- state-based phase ends (as V6) ----
+SETTLE_XY = 0.003
+SETTLE_SPEED = 0.0003
+SETTLE_N = 3
+ARRIVE_Z = 0.002
+PLACED_SPEED = 0.0001
+PLACED_N = 3
+GRIP_STILL = 0.0002
+GRIP_N = 2
+GRIP_EXTRA = 4
+OPEN_WIDTH = 0.077
+OPEN_EXTRA = 2
+MAX_PHASE_STEPS = 400
+
+# name, motion, gripper
+PHASES = [
+    ('1 S型移到藍杯上方', 'above_blue', OPEN),
+    ('2 垂直下降', 'descend', OPEN),
+    ('3 夾緊', 'grasp', CLOSE),
+    ('4 垂直提起', 'lift', CLOSE),
+    ('5 S型水平搬運', 'carry', CLOSE),
+    ('6 垂直放置', 'place', CLOSE),
+    ('7 鬆開', 'release', OPEN),
+    ('8 垂直撤離', 'retreat', OPEN),
+]
+PHASE_NAMES = [p[0] for p in PHASES]
+SCURVE_KINDS = ('above_blue', 'carry')
+VARIANTS = {(prof.N_DEC, prof.N_DEC): 'V7.0', (prof.N_DEC, 150): 'V7.1'}
+SPEED = dict(descend=SLOW, lift=SLOW, place=SLOW, retreat=SLOW, grasp=0.0, release=0.0)
+
+
+def _l(t):
+    return [float(v) for v in t[0]]
+
+
+class CupStackingStateMachineV7(_official.CupStackingStateMachine):
+    VERSION = 'v7'
+
+    def __init__(self):
+        super().__init__()
+        self._finger_ids = None
+        self.configure()
+        self._clear()
+
+    def configure(self, p1_acc=prof.N_ACC, p1_dec=prof.N_DEC, carry_acc=prof.N_ACC, carry_dec=prof.N_DEC,
+                  brake_steps=prof.BRAKE_STEPS) -> None:
+        """Accel / decel steps of the two S-curve moves; kept across resets."""
+        self.params = {'above_blue': (int(p1_acc), int(p1_dec)), 'carry': (int(carry_acc), int(carry_dec))}
+        self.brake_steps = int(brake_steps)
+        default = p1_acc == carry_acc == prof.N_ACC and brake_steps == prof.BRAKE_STEPS
+        self.variant = VARIANTS.get((p1_dec, carry_dec), 'custom') if default else 'custom'
+
+    def config_summary(self) -> dict:
+        return dict(variant=self.variant, v_peak=prof.V_PEAK, brake_steps=self.brake_steps,
+                    above_blue=dict(acc=self.params['above_blue'][0], dec=self.params['above_blue'][1]),
+                    carry=dict(acc=self.params['carry'][0], dec=self.params['carry'][1]),
+                    max_phase_steps=MAX_PHASE_STEPS)
+
+    def _clear(self) -> None:
+        self._events_dt = [MAX_PHASE_STEPS] * len(PHASES)
+        self._ref = None
+        self._goal_w = None
+        self._reached = None
+        self._offset_xy = None
+        self._prev_ee = None
+        self._prev_w = None
+        self._n = 0
+        self._move = None
+        self._mon = None
+        self._mon_open = None        # (monitor, event) of the latest S-curve phase until it is closed
+        self.moves = {}              # per S-curve phase: plan, holds, goal updates, overshoot summary
+        self.reject_reasons = []
+        self.grip_dz = None
+        self.phase_steps = []
+        self.reach_steps = []
+        self.capped = []             # phases that ran into MAX_PHASE_STEPS
+        self.capped_v70 = []         # V7.0 rule (reference never arrived), kept for comparison
+        self.end_reasons = []        # why each phase ended
+        self._ended_by = None
+        self.log = []                # per step: total, phase, ref xyz, hand xyz, blue xyz, pink xyz, width
+        self.post_log = []           # per step, after the command ran: same columns + v_jac xyz (m/s)
+        self.segments = {}
+        self.jac_check = None
+        self._last_action = None     # (total, phase, ref) of the command just sent
+        self.light = None            # rect_light [intensity, color temperature] at the first step
+        self._total = 0
+
+    def reset(self):
+        super().reset()
+        self._clear()
+
+    def advance(self) -> None:
+        if self._episode_done:
+            return
+        if self._step_count + 1 >= self._events_dt[self._event]:
+            self.phase_steps.append(self._step_count + 1)
+            self.reach_steps.append(self._reached)
+            reason = self._ended_by or 'cap'
+            self.end_reasons.append(reason)
+            if self._reached is None:
+                self.capped_v70.append(self._event)
+            if reason == 'cap':
+                self.capped.append(self._event)
+                why = 'reference not arrived' if self._reached is None else 'hand not settled'
+                self.reject_reasons.append(f'capped phase {self._event + 1} ({why})')
+            self._reached = None
+            self._ended_by = None
+            self._n = 0
+        self._total += 1
+        super().advance()
+
+    def _width(self, robot) -> float:
+        if self._finger_ids is None:
+            names = list(robot.data.joint_names)
+            self._finger_ids = [names.index('panda_finger_joint1'), names.index('panda_finger_joint2')]
+        return float(robot.data.joint_pos[0, self._finger_ids].sum())
+
+    def _phase_goal(self, env, kind, ee):
+        blue = env.scene[BLUE].data.root_pos_w
+        pink = env.scene[PINK].data.root_pos_w
+        if kind == 'above_blue':     # live goal: the cups settle during the first steps
+            goal = blue.clone()
+            goal[:, 2] += TRAVEL_DZ
+            return goal
+        if self._step_count != 0:
+            return self._goal_w
+        goal = self._ref.clone()
+        if kind == 'descend':
+            goal[:, 2] = blue[:, 2] + GRASP_DZ
+        elif kind == 'lift':
+            goal[:, 2] = blue[:, 2] + TRAVEL_DZ
+        elif kind == 'carry':
+            self._offset_xy = (ee[:, :2] - blue[:, :2]).clone()
+            goal[:, :2] = pink[:, :2] + self._offset_xy
+        elif kind == 'place':
+            self.grip_dz = float(ee[0, 2] - blue[0, 2])
+            goal[:, 2] = pink[:, 2] + STACK_DZ + (ee[:, 2] - blue[:, 2]) - PLACE_PRESS
+        elif kind == 'retreat':
+            goal[:, 2] += RETREAT_DZ
+        return goal
+
+    def _end_phase(self, reason: str, extra: int = 0) -> None:
+        self._events_dt[self._event] = self._step_count + 1 + extra
+        self._ended_by = reason
+
+    def _close_monitor(self, mon, event) -> None:
+        name = PHASES[event][1]
+        s = mon.summary()
+        self.moves.setdefault(name, {})['overshoot'] = s
+        if s['violated']:
+            self.reject_reasons.append(f'overshoot phase {event + 1}: ref {s["max_ref_mm"]} mm, hand {s["max_hand_mm"]} mm')
+
+    def get_action(self, env) -> torch.Tensor:
+        robot = env.scene['robot']
+        ee = self._ee_pos_w(robot)
+        step, event = self._step_count, self._event
+        _, kind, grip = PHASES[event]
+        width = self._width(robot)
+        if self._ref is None:
+            self._initial_ee_pos_w = ee.clone()
+            self._ref = ee.clone()
+            self.light = self._read_light(env)
+
+        self._goal_w = self._phase_goal(env, kind, ee)
+        if kind in SCURVE_KINDS:
+            goal = _l(self._goal_w)
+            if step == 0:
+                n_acc, n_dec = self.params[kind]
+                self._move = prof.SCurveMove(_l(self._ref), goal, n_acc=n_acc, n_dec=n_dec,
+                                             brake_steps=self.brake_steps)
+                self._mon = prof.OvershootMonitor(_l(self._ref), goal)
+                self.moves[kind] = dict(event=event, length_mm=round(self._move.length0 * 1000, 3),
+                                        planned_steps=self._move.planned_steps, acc=n_acc, dec=n_dec)
+            else:
+                self._move.update_goal(goal)
+                self._mon.update_goal(goal)
+            prev = None if self._prev_ee is None else _l(self._prev_ee)
+            ref = self._move.step(_l(ee), prev)
+            self._ref = torch.tensor([ref], dtype=ee.dtype, device=ee.device)
+            if self._reached is None and self._move.done:
+                self._reached = step
+        else:
+            err = self._goal_w - self._ref
+            dist_t = torch.linalg.norm(err, dim=-1, keepdim=True)
+            speed = SPEED[kind]
+            if speed > 0:
+                self._ref = self._ref + err * torch.clamp(speed / dist_t.clamp_min(1e-9), max=1.0)
+            dist = float(dist_t.max())
+            if self._reached is None and dist <= max(speed, 1e-9):
+                self._reached = step
+
+        # overshoot checks: every step of an S-curve phase, then the first step of the next phase
+        if self._mon_open is not None and self._mon_open[1] != event:
+            mon, ev = self._mon_open
+            mon.update(_l(self._ref), _l(ee))
+            self._close_monitor(mon, ev)
+            self._mon_open = None
+        if kind in SCURVE_KINDS:
+            self._mon.update(_l(self._ref), _l(ee))
+            self._mon_open = (self._mon, event)
+
+        # state-based end of the phase, checked once the reference stands on its goal
+        moved = None if self._prev_ee is None else float(torch.linalg.norm(ee[0] - self._prev_ee[0]))
+        if self._reached is not None and self._events_dt[event] == MAX_PHASE_STEPS:
+            if kind in SCURVE_KINDS:
+                near = float(torch.linalg.norm(ee[0, :2] - self._goal_w[0, :2])) < SETTLE_XY
+                self._n = self._n + 1 if (near and moved is not None and moved < SETTLE_SPEED) else 0
+                if self._n >= SETTLE_N:
+                    self._end_phase('settled')
+                    m = self.moves[kind]
+                    m.update(holds=self._move.holds, goal_updates=len(self._move.goal_updates),
+                             goal_shift_mm=round(sum(s for _, s in self._move.goal_updates) * 1000, 3),
+                             move_steps=self._reached + 1, settle_step=step + 1)
+            elif kind in ('descend', 'lift'):
+                if abs(float(ee[0, 2] - self._goal_w[0, 2])) < ARRIVE_Z:
+                    self._end_phase('height reached')
+            elif kind == 'grasp':
+                still = self._prev_w is not None and abs(width - self._prev_w) < GRIP_STILL
+                self._n = self._n + 1 if (step >= 2 and still) else 0
+                if self._n >= GRIP_N:
+                    self._end_phase('fingers still', GRIP_EXTRA)
+            elif kind == 'place':
+                drop = None if self._prev_ee is None else float(self._prev_ee[0, 2] - ee[0, 2])
+                self._n = self._n + 1 if (drop is not None and drop < PLACED_SPEED) else 0
+                if self._n >= PLACED_N:
+                    self._end_phase('cup seated')
+            elif kind == 'release':
+                if width > OPEN_WIDTH:
+                    self._end_phase('fingers open', OPEN_EXTRA)
+            elif kind == 'retreat':
+                self._end_phase('height reached')
+        self._prev_ee = ee.clone()
+        self._prev_w = width
+
+        blue = env.scene[BLUE].data.root_pos_w
+        pink = env.scene[PINK].data.root_pos_w
+        r = lambda t: [round(float(v), 5) for v in t[0]]
+        self.log.append([self._total, event] + r(self._ref) + r(ee) + r(blue) + r(pink) + [round(width, 5)])
+        self._last_action = (self._total, event, _l(self._ref))
+
+        quat = self._gripper_down_quat_w(robot, env.num_envs, env.device, robot.data.root_quat_w.dtype)
+        gripper_cmd = _official._constant_gripper(env.num_envs, env.device, grip)
+        return self._joint_position_franka_action(env, self._ref, quat, gripper_cmd)
+
+    @staticmethod
+    def _read_light(env):
+        """rect_light [intensity, color temperature] as the course recorder reads it; None if unavailable."""
+        try:
+            from simulator.utils.scene_factors import light_values
+            return [round(float(v), 3) for v in light_values(env.scene, 'rect_light', [0])[0]]
+        except Exception:                                                  # diagnostics only
+            return None
+
+    def _hand_velocity_world(self, robot):
+        """J_pos(q) q_dot of the hand link in world coordinates (m/s), or None if unavailable."""
+        try:
+            jac = self._ee_jacobian_root(robot)[:, :3, :]                 # root frame (course helper)
+            qd = robot.data.joint_vel[:, self._arm_joint_ids]
+            v_root = torch.bmm(jac, qd.unsqueeze(-1).to(jac.dtype))
+            rot = _official.matrix_from_quat(robot.data.root_quat_w).to(jac.dtype)
+            return [float(v) for v in torch.bmm(rot, v_root)[0, :, 0]]
+        except Exception:                                                  # diagnostics only
+            return None
+
+    def after_step(self, env) -> None:
+        """Record the state after the command of this step ran (call right after env.step)."""
+        if self._last_action is None:
+            return
+        total, event, ref = self._last_action
+        robot = env.scene['robot']
+        r = lambda t: [round(float(v), 6) for v in t[0]]
+        vj = self._hand_velocity_world(robot)
+        self.post_log.append([total, event] + [round(v, 6) for v in ref] + r(self._ee_pos_w(robot))
+                             + r(env.scene[BLUE].data.root_pos_w) + r(env.scene[PINK].data.root_pos_w)
+                             + [round(self._width(robot), 6)] + ([round(v, 6) for v in vj] if vj else [None] * 3))
+        self._last_action = None
+
+    def finish_checks(self) -> list:
+        """Close an S-curve monitor still open when the episode ended; fill the per-segment metrics;
+        return the reject reasons."""
+        if self._mon_open is not None:
+            self._close_monitor(*self._mon_open)
+            self._mon_open = None
+        for kind in SCURVE_KINDS:
+            if kind not in self.moves:
+                self.reject_reasons.append(f'phase {kind} never ran')
+        dirs = {m['event']: m['overshoot']['dir'] for m in self.moves.values()
+                if m.get('overshoot', {}).get('dir') is not None}
+        rows = self.post_log if self.post_log else prof.pair_pre_log(self.log)
+        self.segments = {str(k): v for k, v in prof.segment_metrics(rows, dirs).items()}
+        self.jac_check = prof.jacobian_check(self.post_log)
+        return list(self.reject_reasons)

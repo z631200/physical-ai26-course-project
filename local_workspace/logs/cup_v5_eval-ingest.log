@@ -1,0 +1,2 @@
+Wrote stores/cup_v5_eval/dataset.ttl: 50 episode(s), objects blue_cup, pink_cup
+Next: verify --store stores/cup_v5_eval --spec <your spec>.ttl (one --spec per axis; copies of specs/<task>/*.ttl, filled in)

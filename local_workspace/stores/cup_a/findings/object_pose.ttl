@@ -1,0 +1,150 @@
+@prefix cp: <http://taica.course/cp/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/blue_cup_grid/cell/4> cp:episodeCount "6"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/blue_cup_grid/cell/5> cp:episodeCount "12"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/blue_cup_grid/cell/7> cp:episodeCount "3"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/blue_cup_grid/cell/8> cp:episodeCount "17"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/pink_cup_grid/cell/4> cp:episodeCount "40"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/verification> a cp:Verification ;
+    cp:hasFinding <http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/0>,
+        <http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/1>,
+        <http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/10>,
+        <http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/11>,
+        <http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/12>,
+        <http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/13>,
+        <http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/14>,
+        <http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/2>,
+        <http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/3>,
+        <http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/4>,
+        <http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/5>,
+        <http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/6>,
+        <http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/7>,
+        <http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/8>,
+        <http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/9> ;
+    cp:ofSpec <http://taica.course/cp/data/cup_a/spec/object_pose> ;
+    cp:onDataset <http://taica.course/cp/data/cup_a> ;
+    cp:passed false ;
+    cp:verifiedAt "2026-12-15T09:25:01+00:00"^^xsd:dateTime .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/blue_cup_grid/cell/0> cp:episodeCount "0"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/blue_cup_grid/cell/1> cp:episodeCount "0"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/blue_cup_grid/cell/2> cp:episodeCount "0"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/blue_cup_grid/cell/3> cp:episodeCount "0"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/blue_cup_grid/cell/6> cp:episodeCount "0"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/pink_cup_grid/cell/0> cp:episodeCount "0"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/pink_cup_grid/cell/1> cp:episodeCount "0"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/pink_cup_grid/cell/2> cp:episodeCount "0"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/pink_cup_grid/cell/3> cp:episodeCount "0"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/pink_cup_grid/cell/5> cp:episodeCount "0"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/pink_cup_grid/cell/6> cp:episodeCount "0"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/pink_cup_grid/cell/7> cp:episodeCount "0"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/pink_cup_grid/cell/8> cp:episodeCount "0"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/0> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_a/spec/object_pose/blue_cup_grid/cell/0> ;
+    cp:message "'blue_cup' cell (i=0, j=0) x=[8.8, 8.866667] y=[6.38, 6.446667] has 0 episode(s); needs at least 2" ;
+    cp:severity "Violation" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/1> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_a/spec/object_pose/blue_cup_grid/cell/3> ;
+    cp:message "'blue_cup' cell (i=0, j=1) x=[8.8, 8.866667] y=[6.446667, 6.513333] has 0 episode(s); needs at least 2" ;
+    cp:severity "Violation" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/10> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_a/spec/object_pose/pink_cup_grid/cell/2> ;
+    cp:message "'pink_cup' cell (i=2, j=0) x=[9.133333, 9.2] y=[6.38, 6.446667] has 0 episode(s); needs at least 2" ;
+    cp:severity "Violation" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/11> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_a/spec/object_pose/pink_cup_grid/cell/5> ;
+    cp:message "'pink_cup' cell (i=2, j=1) x=[9.133333, 9.2] y=[6.446667, 6.513333] has 0 episode(s); needs at least 2" ;
+    cp:severity "Violation" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/12> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_a/spec/object_pose/pink_cup_grid/cell/8> ;
+    cp:message "'pink_cup' cell (i=2, j=2) x=[9.133333, 9.2] y=[6.513333, 6.58] has 0 episode(s); needs at least 2" ;
+    cp:severity "Violation" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/13> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_a> ;
+    cp:message "Episode 18: initial position of 'blue_cup' at (9.002764, 6.500456) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/14> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_a> ;
+    cp:message "Episode 31: initial position of 'blue_cup' at (9.002648, 6.535714) is outside the required area; it does not count toward coverage" ;
+    cp:severity "Warning" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/2> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_a/spec/object_pose/blue_cup_grid/cell/6> ;
+    cp:message "'blue_cup' cell (i=0, j=2) x=[8.8, 8.866667] y=[6.513333, 6.58] has 0 episode(s); needs at least 2" ;
+    cp:severity "Violation" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/3> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_a/spec/object_pose/blue_cup_grid/cell/1> ;
+    cp:message "'blue_cup' cell (i=1, j=0) x=[8.866667, 8.933333] y=[6.38, 6.446667] has 0 episode(s); needs at least 2" ;
+    cp:severity "Violation" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/4> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_a/spec/object_pose/blue_cup_grid/cell/2> ;
+    cp:message "'blue_cup' cell (i=2, j=0) x=[8.933333, 9] y=[6.38, 6.446667] has 0 episode(s); needs at least 2" ;
+    cp:severity "Violation" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/5> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_a/spec/object_pose/pink_cup_grid/cell/0> ;
+    cp:message "'pink_cup' cell (i=0, j=0) x=[9, 9.066667] y=[6.38, 6.446667] has 0 episode(s); needs at least 2" ;
+    cp:severity "Violation" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/6> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_a/spec/object_pose/pink_cup_grid/cell/3> ;
+    cp:message "'pink_cup' cell (i=0, j=1) x=[9, 9.066667] y=[6.446667, 6.513333] has 0 episode(s); needs at least 2" ;
+    cp:severity "Violation" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/7> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_a/spec/object_pose/pink_cup_grid/cell/6> ;
+    cp:message "'pink_cup' cell (i=0, j=2) x=[9, 9.066667] y=[6.513333, 6.58] has 0 episode(s); needs at least 2" ;
+    cp:severity "Violation" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/8> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_a/spec/object_pose/pink_cup_grid/cell/1> ;
+    cp:message "'pink_cup' cell (i=1, j=0) x=[9.066667, 9.133333] y=[6.38, 6.446667] has 0 episode(s); needs at least 2" ;
+    cp:severity "Violation" ;
+    cp:verifier "object_pose" .
+
+<http://taica.course/cp/data/cup_a/spec/object_pose/verification/finding/9> a cp:Finding ;
+    cp:focusNode <http://taica.course/cp/data/cup_a/spec/object_pose/pink_cup_grid/cell/7> ;
+    cp:message "'pink_cup' cell (i=1, j=2) x=[9.066667, 9.133333] y=[6.513333, 6.58] has 0 episode(s); needs at least 2" ;
+    cp:severity "Violation" ;
+    cp:verifier "object_pose" .
+
