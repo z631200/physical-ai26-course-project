@@ -48,6 +48,13 @@ ROLLOUTS = {
     "20261216-162454": ("v5_eval", 20, "cup_v5_eval-rollout-diag-h20.jsonl", "cup_v5_eval-diag-h20.log", ""),
     "20261216-163325": ("v5_eval", 50, "cup_v5_eval-rollout-diag-h50.jsonl", "cup_v5_eval-diag-h50.log", ""),
     "20261216-163812": ("v5_eval TE", 1, "cup_v5_eval-rollout-diag-te.jsonl", "cup_v5_eval-diag-te.log", "temporal ensembling coeff 0.01"),
+    "20261219-150547": ("v5_eval@056170", 100, "p1-b1-056170-diag.jsonl", "p1-b1-056170-rollout.log", "P1 checkpoint comparison, batch b1, copy in outputs/v5_ckpt_dev/b1/056170"),
+    "20261219-151020": ("v5_eval@011234", 100, "p1-b1-011234-diag.jsonl", "p1-b1-011234-rollout.log", "P1 checkpoint comparison, batch b1, copy in outputs/v5_ckpt_dev/b1/011234"),
+    "20261219-151420": ("v5_eval@022468", 100, "p1-b1-022468-diag.jsonl", "p1-b1-022468-rollout.log", "P1 checkpoint comparison, batch b1, copy in outputs/v5_ckpt_dev/b1/022468"),
+    "20261219-151821": ("v5_eval@033702", 100, "p1-b1-033702-diag.jsonl", "p1-b1-033702-rollout.log", "P1 checkpoint comparison, batch b1, copy in outputs/v5_ckpt_dev/b1/033702"),
+    "20261219-152217": ("v5_eval@044936", 100, "p1-b1-044936-diag.jsonl", "p1-b1-044936-rollout.log", "P1 checkpoint comparison, batch b1, copy in outputs/v5_ckpt_dev/b1/044936"),
+    "20261219-160025": ("v5_eval@044936 b2", 100, "p1-b2-044936-diag.jsonl", "p1-b2-044936-rollout.log", "P1-B paired replication, seed 20261219, copy in outputs/v5_ckpt_dev/b2/044936"),
+    "20261219-161957": ("v5_eval@056170 b2", 100, "p1-b2-056170-diag.jsonl", "p1-b2-056170-rollout.log", "P1-B paired replication, seed 20261219, copy in outputs/v5_ckpt_dev/b2/056170"),
 }
 
 TRAIN_RUNS = [

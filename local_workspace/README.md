@@ -8,6 +8,7 @@
 |---|---|---|
 | `*.py`、`*.sh`、`act-cu128.txt` | 錄製、狀態機（V2–V7）、診斷、環境工具 | 工作區根目錄 |
 | `PROJECT_HANDOFF.md`、`RESEARCH_METHODS.md`、`CUP_STACKING_PROPOSAL.md` | 交接、研究筆記、早期提案 | 工作區根目錄 |
+| `report/` | 英文技術報告初稿 `report_draft.md` 與數字出處 `SOURCES.md` | 工作區 `report/` |
 | `experiment_records/` | 報告用實驗紀錄、CSV、loss 曲線資料、`build_records.py` | 工作區 `experiment_records/` |
 | `offline-checks/` | 離線測試、等價檢查、比較工具，以及各版改動前的程式副本（`pre-v7*`） | 工作區 `offline-checks/` |
 | `diagnostics/` | 錄製與 rollout 診斷的 JSON／JSONL（不含 PNG 圖，約 120 MB 未收） | 工作區 `diagnostics/` |
@@ -23,6 +24,7 @@
 cp -n local_workspace/{*.sh,*.py,act-cu128.txt,PROJECT_HANDOFF.md,RESEARCH_METHODS.md,CUP_STACKING_PROPOSAL.md} ../
 mkdir -p ../experiment_records ../offline-checks ../diagnostics stores outputs/rollout
 cp -rn local_workspace/experiment_records/. ../experiment_records/
+mkdir -p ../report && cp -rn local_workspace/report/. ../report/
 cp -rn local_workspace/offline-checks/. ../offline-checks/
 cp -n local_workspace/diagnostics/* ../diagnostics/
 cp -n local_workspace/logs/*.log ../
