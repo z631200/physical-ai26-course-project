@@ -1,0 +1,20 @@
+=== 044936 start 2026-12-19 16:00:07  run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/v5_ckpt_dev/b2/044936
+=== 044936 end 2026-12-19 16:19:36 rc=0 official=[20261219-160025.jsonl] shots=286
+[Evaluation] Evaluating episodes 29-29 across 1 parallel env(s)...
+[diag] episode 28: succeeded label=not_released flags=['sm_eval_mismatch'] lift_step=547 release_step=None end_offset=[0.0201, -0.0031, 0.0942]
+[Evaluation] round done: 1/1 succeeded; cumulative success rate: 0.276 [8/29]
+[Evaluation] Evaluating episodes 30-30 across 1 parallel env(s)...
+[diag] episode 29: timeout label=released_off_target flags=['blue_tipped', 'blue_tipped_at_end'] lift_step=497 release_step=849 end_offset=[0.1346, -0.0025, -0.0597]
+[Evaluation] round done: 0/1 succeeded; cumulative success rate: 0.267 [8/30]
+[Evaluation] Final success rate: 0.267  [8/30]
+[rollout] per-episode log written to outputs/rollout/20261219-160025.jsonl; compare it with your dataset's store: uv run python scripts/store.py compare --store stores/<repo_name> --spec <your spec>.ttl --rollout-log outputs/rollout/20261219-160025.jsonl
+=== 056170 start 2026-12-19 16:19:36  run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/v5_ckpt_dev/b2/056170
+=== 056170 end 2026-12-19 16:39:47 rc=0 official=[20261219-161957.jsonl] shots=296
+[Evaluation] Evaluating episodes 29-29 across 1 parallel env(s)...
+[diag] episode 28: succeeded label=not_released flags=['sm_eval_mismatch'] lift_step=549 release_step=None end_offset=[0.0152, -0.0069, 0.101]
+[Evaluation] round done: 1/1 succeeded; cumulative success rate: 0.414 [12/29]
+[Evaluation] Evaluating episodes 30-30 across 1 parallel env(s)...
+[diag] episode 29: timeout label=no_grasp_empty flags=['blue_pushed_before_lift'] lift_step=None release_step=None end_offset=[-0.2879, -0.0381, 0.0025]
+[Evaluation] round done: 0/1 succeeded; cumulative success rate: 0.400 [12/30]
+[Evaluation] Final success rate: 0.400  [12/30]
+[rollout] per-episode log written to outputs/rollout/20261219-161957.jsonl; compare it with your dataset's store: uv run python scripts/store.py compare --store stores/<repo_name> --spec <your spec>.ttl --rollout-log outputs/rollout/20261219-161957.jsonl
