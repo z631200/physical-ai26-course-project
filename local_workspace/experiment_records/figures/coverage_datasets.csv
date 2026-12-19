@@ -1,0 +1,9 @@
+store,episodes,cup,cells_covered,counts_row_y0_to_y2,outside_area_episodes
+cup_a,40,blue_cup,4/9,"[[0, 0, 0], [0, 6, 12], [0, 3, 17]]",ep18 X +2.76 mm; ep31 X +2.65 mm
+cup_a,40,pink_cup,1/9,"[[0, 0, 0], [0, 40, 0], [0, 0, 0]]",
+cup_v3_wide,50,blue_cup,8/9,"[[2, 3, 3], [0, 8, 5], [2, 5, 6]]","ep3 Y +15.39 mm; ep8 X +1.89 mm, Y +42.11 mm; ep11 Y +18.86 mm; ep13 X +53.56 mm; ep14 X +11.63 mm; ep18 X +15.95 mm; ep19 Y +36.93 mm; ep21 Y +38.22 mm; ep23 X +50.94 mm; ep30 X +46.55 mm; ep33 X +38.01 mm; ep37 X +5.95 mm; ep41 Y +32.59 mm; ep46 X +46.58 mm, Y +8.34 mm; ep47 X +0.18 mm; ep49 X +13.80 mm, Y +2.86 mm"
+cup_v3_wide,50,pink_cup,7/9,"[[5, 9, 2], [6, 8, 5], [0, 3, 0]]","ep1 Y −15.74 mm; ep2 Y −46.91 mm; ep5 Y −4.16 mm; ep13 X −22.04 mm; ep24 X −15.38 mm, Y −25.36 mm; ep32 X −20.18 mm, Y −45.57 mm; ep34 Y −5.62 mm; ep39 X −22.27 mm; ep40 Y −30.68 mm; ep46 Y −45.84 mm; ep47 Y −41.20 mm; ep49 Y −25.08 mm"
+cup_v3_eval,50,blue_cup,9/9,"[[4, 5, 7], [2, 8, 7], [8, 3, 5]]",ep18 X +2.21 mm
+cup_v3_eval,50,pink_cup,9/9,"[[2, 7, 6], [3, 4, 9], [8, 3, 7]]",ep34 X +0.57 mm
+cup_v5_eval,50,blue_cup,9/9,"[[4, 5, 7], [2, 8, 7], [8, 3, 5]]",ep18 X +2.21 mm
+cup_v5_eval,50,pink_cup,9/9,"[[2, 7, 6], [3, 4, 9], [8, 3, 7]]",ep34 X +0.57 mm

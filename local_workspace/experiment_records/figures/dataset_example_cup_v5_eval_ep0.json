@@ -1,0 +1,17 @@
+{
+ "repo": "cup_v5_eval",
+ "episode": 0,
+ "frames": 951,
+ "fps": 60,
+ "key_frames": {
+  "Start": 0,
+  "Gripper close cmd": 390,
+  "Carrying (midpoint)": 617,
+  "Gripper open cmd": 844,
+  "Last frame": 950
+ },
+ "gripper_cmd_range": [
+  -1.0,
+  1.0
+ ]
+}
