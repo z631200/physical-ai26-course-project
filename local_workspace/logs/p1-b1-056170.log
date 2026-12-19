@@ -1,0 +1,10 @@
+=== 056170 start 2026-12-19 15:05:21  run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/v5_ckpt_dev/b1/056170
+=== 056170 end 2026-12-19 15:09:21 rc=0 official=[20261219-150547.jsonl] shots=57
+[Evaluation] Evaluating episodes 4-4 across 1 parallel env(s)...
+[diag] episode 3: timeout label=no_grasp_empty flags=[] lift_step=None release_step=None end_offset=[-0.2986, -0.2168, 0.0026]
+[Evaluation] round done: 0/1 succeeded; cumulative success rate: 0.000 [0/4]
+[Evaluation] Evaluating episodes 5-5 across 1 parallel env(s)...
+[diag] episode 4: succeeded label=not_released flags=['sm_eval_mismatch'] lift_step=495 release_step=None end_offset=[0.0153, 0.0066, 0.1008]
+[Evaluation] round done: 1/1 succeeded; cumulative success rate: 0.200 [1/5]
+[Evaluation] Final success rate: 0.200  [1/5]
+[rollout] per-episode log written to outputs/rollout/20261219-150547.jsonl; compare it with your dataset's store: uv run python scripts/store.py compare --store stores/<repo_name> --spec <your spec>.ttl --rollout-log outputs/rollout/20261219-150547.jsonl
