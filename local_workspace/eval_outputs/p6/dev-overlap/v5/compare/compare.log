@@ -1,0 +1,23 @@
+Store   : stores/cup_v5_eval
+Spec    : object_pose
+Rollout : 20261221-182127  (eval/cup_stacking_eval.py, seed 20261232)
+Runs    : 6 finished, 2 succeeded
+
+[blue_cup] your area x=8.800..9.000 y=6.380..6.580, cell 0.06667 x 0.06667, 3x3 cells, >= 2 episodes each
+  covered: 5/5 sampled cells, 6/6 runs (100%)
+  success: 2/6 covered vs 0/0 not covered
+
+[pink_cup] your area x=9.000..9.200 y=6.380..6.580, cell 0.06667 x 0.06667, 3x3 cells, >= 2 episodes each
+  covered: 4/4 sampled cells, 6/6 runs (100%)
+  success: 2/6 covered vs 0/0 not covered
+
+In distribution (covered on every axis: object_pose): 6/6 runs (100%)
+  success 2/6 in distribution vs 0/0 outside
+
+
+RESULT: the dataset covers every rollout run
+
+Findings written to stores/cup_v5_eval/findings/
+Figures written to stores/cup_v5_eval/figures/compare/ (2):
+  stores/cup_v5_eval/figures/compare/object_pose__20261221-182127__blue_cup.png
+  stores/cup_v5_eval/figures/compare/object_pose__20261221-182127__pink_cup.png
