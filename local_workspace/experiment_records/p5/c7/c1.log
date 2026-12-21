@@ -1,0 +1,50 @@
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+Loading weights from local directory
+Loading weights from local directory
+c1 0 200 own replay max error 1.2874603e-05
+c1 0 300 own replay max error 0.00046300888
+c1 1 200 own replay max error 1.0073185e-05
+c1 1 300 own replay max error 0.0058445334
+c1 2 200 own replay max error 2.0980835e-05
+c1 2 300 own replay max error 0.0002667904
+c1 3 200 own replay max error 1.3969839e-05
+c1 3 300 own replay max error 0.0054380223
+c1 4 200 own replay max error 3.1135976e-05
+c1 4 300 own replay max error 0.0046038926
+c1 5 200 own replay max error 1.5497208e-05
+c1 5 300 own replay max error 1.5258789e-05
+c1 6 200 own replay max error 1.603365e-05
+c1 6 300 own replay max error 0.0009096563
+c1 7 200 own replay max error 1.21593475e-05
+c1 7 300 own replay max error 0.0022973418
+c1 8 200 own replay max error 2.1219254e-05
+c1 8 300 own replay max error 0.0034570992
+c1 9 200 own replay max error 4.2494386e-05
+c1 9 300 own replay max error 0.0019710362
+c1 10 200 own replay max error 2.0701438e-05
+c1 10 300 own replay max error 0.0038569123
+c1 11 200 own replay max error 1.7046928e-05
+c1 11 300 own replay max error 0.0017741919
+c1 12 200 own replay max error 1.5258789e-05
+c1 12 300 own replay max error 0.003973007
+c1 13 200 own replay max error 1.8835068e-05
+c1 13 300 own replay max error 0.001853615
+c1 14 200 own replay max error 1.3709068e-05
+c1 14 300 own replay max error 0.0047694147
+c1 15 200 own replay max error 1.5616417e-05
+c1 15 300 own replay max error 0.0022425056
+c1 16 200 own replay max error 1.7642975e-05
+c1 16 300 own replay max error 2.0503998e-05
+c1 17 200 own replay max error 3.3333898e-05
+c1 17 300 own replay max error 0.003990978
+c1 18 200 own replay max error 2.002716e-05
+c1 18 300 own replay max error 5.4121017e-05
+c1 19 200 own replay max error 3.582239e-05
+c1 19 300 own replay max error 0.00068342686
