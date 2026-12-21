@@ -1,0 +1,1 @@
+963cbf4ed7aac8d41b65e1e55d026e3c4f2abea2aad071e7f85a60ffba943513  /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/train/cup_v5_eval/checkpoints/056170/pretrained_model/model.safetensors

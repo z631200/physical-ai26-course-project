@@ -1,0 +1,2 @@
+5e9afa822474f600885af7c8a79fa6d0b5988bf34450e8aca6e582d06f6b83cf  /home/cheng/桌面/phyai_team/physical-ai26-course-project/eval/cup_stacking_eval.py
+0179bb5a0c15afca50319fa4117fd15bd1ef864ec13d9b418b9561abe7fcbe41  /home/cheng/桌面/phyai_team/physical-ai26-course-project/scripts/rollout.py

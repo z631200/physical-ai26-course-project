@@ -1,0 +1,25 @@
+/home/cheng/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-xand21en because there was an issue with the default path (/home/cheng/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Store   : stores/cup_v5_eval
+Spec    : object_pose
+Rollout : 20261220-223706  (eval/cup_stacking_eval.py, seed 20261225)
+Runs    : 20 finished, 13 succeeded
+
+[blue_cup] your area x=8.800..9.000 y=6.380..6.580, cell 0.06667 x 0.06667, 3x3 cells, >= 2 episodes each
+  covered: 8/8 sampled cells, 20/20 runs (100%)
+  success: 13/20 covered vs 0/0 not covered
+
+[pink_cup] your area x=9.000..9.200 y=6.380..6.580, cell 0.06667 x 0.06667, 3x3 cells, >= 2 episodes each
+  covered: 8/8 sampled cells, 20/20 runs (100%)
+  success: 13/20 covered vs 0/0 not covered
+
+In distribution (covered on every axis: object_pose): 20/20 runs (100%)
+  success 13/20 in distribution vs 0/0 outside
+
+
+RESULT: the dataset covers every rollout run
+
+Findings written to stores/cup_v5_eval/findings/
+Figures written to stores/cup_v5_eval/figures/compare/ (2):
+  stores/cup_v5_eval/figures/compare/object_pose__20261220-223706__blue_cup.png
+  stores/cup_v5_eval/figures/compare/object_pose__20261220-223706__pink_cup.png
