@@ -1,0 +1,4 @@
+v5 validated 18 /50
+v78 validated 17 /50
+{'matched': 50, 'both': 6, 'only_v78': 11, 'only_v5': 12, 'neither': 21, 'difference': -0.02, 'mcnemar_two_sided': 1.0, 'verdict': 'insufficient evidence'}
+SELFTEST PASS (P4 only)

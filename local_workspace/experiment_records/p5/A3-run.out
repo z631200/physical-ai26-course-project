@@ -1,0 +1,6 @@
+A3 START 2026-12-20 12:20:37 CST
+Simulator environment active: Python 3.11.18, /home/cheng/桌面/phyai_team/physical-ai26-course-project/.venv-sim/bin/python
+RECORD EXIT 0 2026-12-20 13:17:38 CST
+/home/cheng/桌面/phyai_team/experiment_records/p5/formal_r1.json
+formal_r1 PASS {'attempts': 50, 'saved': 50, 'paired': 50, 'frames': 48781}
+A3 END 2026-12-20 13:18:17 CST

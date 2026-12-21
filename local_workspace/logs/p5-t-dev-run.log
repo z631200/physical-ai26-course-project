@@ -1,0 +1,24 @@
+checks ok: evaluator, rollout.py, display :1, seed 20261225 unused, sources, output dirs free
+NVIDIA GeForce RTX 5070 Ti, 14372 MiB
+disk free: 695G
+=== v5 (V5 056170) start 2026-12-20 22:24:44 run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/t-dev/v5
+=== v5 end 2026-12-20 22:36:48 rc=0 official=[20261220-222502.jsonl] shots=190
+[Evaluation] Final success rate: 0.700  [14/20]
+    official log ok: 20 episodes, 14 succeeded
+=== t10 (T10 112340) start 2026-12-20 22:36:48 run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/t-dev/t10
+=== t10 end 2026-12-20 22:48:44 rc=0 official=[20261220-223706.jsonl] shots=194
+[Evaluation] Final success rate: 0.650  [13/20]
+    official log ok: 20 episodes, 13 succeeded
+=== t15 (T15 168510) start 2026-12-20 22:48:44 run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/t-dev/t15
+=== t15 end 2026-12-20 23:00:04 rc=0 official=[20261220-224903.jsonl] shots=194
+[Evaluation] Final success rate: 0.650  [13/20]
+    official log ok: 20 episodes, 13 succeeded
+=== t20 (T20 224680) start 2026-12-20 23:00:04 run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/t-dev/t20
+=== t20 end 2026-12-20 23:11:54 rc=0 official=[20261220-230023.jsonl] shots=197
+[Evaluation] Final success rate: 0.600  [12/20]
+    official log ok: 20 episodes, 12 succeeded
+v5 PASS 20 episodes 190 frames 20261220-222502.jsonl
+t10 PASS 20 episodes 194 frames 20261220-223706.jsonl
+t15 PASS 20 episodes 194 frames 20261220-224903.jsonl
+t20 PASS 20 episodes 197 frames 20261220-230023.jsonl
+P5-T development complete Sun Dec 20 23:11:55 CST 2026

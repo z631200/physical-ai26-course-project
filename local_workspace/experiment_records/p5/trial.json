@@ -1,0 +1,1714 @@
+{
+  "stage": "trial",
+  "errors": [
+    "attempt 4: capped phase"
+  ],
+  "attempts": 10,
+  "saved": 10,
+  "paired": 10,
+  "pairs": [
+    {
+      "attempt": 1,
+      "v5": {
+        "reset": {
+          "blue": [
+            8.8697,
+            6.4971,
+            1.0
+          ],
+          "pink": [
+            9.1817,
+            6.5412,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 503,
+        "carry_peak_mm": 8.2219,
+        "crossings": 1,
+        "before_place_mm": 5.3272,
+        "after_place_mm": 1.5421,
+        "gripper": [
+          [
+            "close",
+            396,
+            0.0715
+          ],
+          [
+            "open",
+            850,
+            0.0598
+          ]
+        ],
+        "min_closed_width": 0.0504,
+        "steps": 956,
+        "seconds": 15.933333333333334,
+        "wall_seconds": null,
+        "phase_steps": [
+          243,
+          152,
+          31,
+          153,
+          215,
+          55,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": null,
+        "warnings": null,
+        "over_3mm": null
+      },
+      "baseline_first": {
+        "episode": 0,
+        "frames": 951,
+        "blue": [
+          8.874421119689941,
+          6.50093412399292,
+          0.9666263461112976
+        ],
+        "pink": [
+          9.185500144958496,
+          6.544003486633301,
+          0.9640606641769409
+        ],
+        "light": [
+          6597.35205078125,
+          3213.1806640625
+        ],
+        "task": "pick up the blue cup and place it on the pink cup."
+      },
+      "hybrid": {
+        "reset": {
+          "blue": [
+            8.8697,
+            6.4971,
+            1.0
+          ],
+          "pink": [
+            9.1817,
+            6.5412,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 503,
+        "carry_peak_mm": -0.2244,
+        "crossings": 0,
+        "before_place_mm": 2.8098,
+        "after_place_mm": 3.1655,
+        "gripper": [
+          [
+            "close",
+            396,
+            0.0715
+          ],
+          [
+            "open",
+            916,
+            0.0598
+          ]
+        ],
+        "min_closed_width": 0.0503,
+        "steps": 1022,
+        "seconds": 17.033333333333335,
+        "wall_seconds": 59.690469920002215,
+        "phase_steps": [
+          243,
+          152,
+          31,
+          153,
+          281,
+          55,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": "saved",
+        "warnings": [],
+        "over_3mm": false
+      },
+      "task": "pick up the blue cup and place it on the pink cup.",
+      "light": [
+        6597.352,
+        3213.181
+      ],
+      "boundary_mm": [
+        0.00095367431640625,
+        1.000046730041504
+      ],
+      "settle": {
+        "mode": "c2",
+        "first_b": 267,
+        "first_c1": 281,
+        "first_c2": 281,
+        "no_dir": 0,
+        "settle_step": 281
+      },
+      "first_saved": {
+        "episode": 0,
+        "frames": 1017,
+        "blue": [
+          8.874421119689941,
+          6.50093412399292,
+          0.9666263461112976
+        ],
+        "pink": [
+          9.185500144958496,
+          6.544003486633301,
+          0.9640606641769409
+        ],
+        "light": [
+          6597.35205078125,
+          3213.1806640625
+        ],
+        "task": "pick up the blue cup and place it on the pink cup."
+      }
+    },
+    {
+      "attempt": 2,
+      "v5": {
+        "reset": {
+          "blue": [
+            8.9803,
+            6.4876,
+            1.0
+          ],
+          "pink": [
+            9.1854,
+            6.3992,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 488,
+        "carry_peak_mm": 8.1664,
+        "crossings": 1,
+        "before_place_mm": 3.2144,
+        "after_place_mm": 1.5207,
+        "gripper": [
+          [
+            "close",
+            382,
+            0.0715
+          ],
+          [
+            "open",
+            787,
+            0.0594
+          ]
+        ],
+        "min_closed_width": 0.0509,
+        "steps": 893,
+        "seconds": 14.883333333333333,
+        "wall_seconds": null,
+        "phase_steps": [
+          229,
+          152,
+          31,
+          153,
+          166,
+          55,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": null,
+        "warnings": null,
+        "over_3mm": null
+      },
+      "baseline_first": {
+        "episode": 1,
+        "frames": 888,
+        "blue": [
+          8.984989166259766,
+          6.49148416519165,
+          0.9666263461112976
+        ],
+        "pink": [
+          9.189257621765137,
+          6.4019455909729,
+          0.9640606641769409
+        ],
+        "light": [
+          7163.97900390625,
+          4574.56494140625
+        ],
+        "task": "pick up the blue cup and place it on the pink cup."
+      },
+      "hybrid": {
+        "reset": {
+          "blue": [
+            8.9803,
+            6.4876,
+            1.0
+          ],
+          "pink": [
+            9.1854,
+            6.3992,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 488,
+        "carry_peak_mm": 0.3255,
+        "crossings": 2,
+        "before_place_mm": 2.433,
+        "after_place_mm": 4.1509,
+        "gripper": [
+          [
+            "close",
+            382,
+            0.0715
+          ],
+          [
+            "open",
+            867,
+            0.0594
+          ]
+        ],
+        "min_closed_width": 0.0509,
+        "steps": 973,
+        "seconds": 16.216666666666665,
+        "wall_seconds": 56.83662383300543,
+        "phase_steps": [
+          229,
+          152,
+          31,
+          153,
+          246,
+          55,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": "saved",
+        "warnings": [
+          "overshoot phase 5: ref 0.0 mm, hand 0.3344 mm"
+        ],
+        "over_3mm": false
+      },
+      "task": "pick up the blue cup and place it on the pink cup.",
+      "light": [
+        7163.979,
+        4574.565
+      ],
+      "boundary_mm": [
+        0.001066240299940009,
+        1.000046730041504
+      ],
+      "settle": {
+        "mode": "c2",
+        "first_b": 230,
+        "first_c1": 246,
+        "first_c2": 246,
+        "no_dir": 0,
+        "settle_step": 246
+      },
+      "first_saved": {
+        "episode": 1,
+        "frames": 968,
+        "blue": [
+          8.984989166259766,
+          6.49148416519165,
+          0.9666263461112976
+        ],
+        "pink": [
+          9.189257621765137,
+          6.4019455909729,
+          0.9640606641769409
+        ],
+        "light": [
+          7163.97900390625,
+          4574.56494140625
+        ],
+        "task": "pick up the blue cup and place it on the pink cup."
+      }
+    },
+    {
+      "attempt": 3,
+      "v5": {
+        "reset": {
+          "blue": [
+            8.9044,
+            6.5626,
+            1.0
+          ],
+          "pink": [
+            9.1579,
+            6.4531,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 518,
+        "carry_peak_mm": 9.4,
+        "crossings": 1,
+        "before_place_mm": 3.574,
+        "after_place_mm": 1.187,
+        "gripper": [
+          [
+            "close",
+            411,
+            0.0715
+          ],
+          [
+            "open",
+            845,
+            0.0606
+          ]
+        ],
+        "min_closed_width": 0.052,
+        "steps": 951,
+        "seconds": 15.85,
+        "wall_seconds": null,
+        "phase_steps": [
+          258,
+          152,
+          31,
+          153,
+          196,
+          54,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": null,
+        "warnings": null,
+        "over_3mm": null
+      },
+      "baseline_first": {
+        "episode": 2,
+        "frames": 946,
+        "blue": [
+          8.909136772155762,
+          6.566493988037109,
+          0.9666263461112976
+        ],
+        "pink": [
+          9.161746978759766,
+          6.455838203430176,
+          0.9640606641769409
+        ],
+        "light": [
+          6071.787109375,
+          6480.30224609375
+        ],
+        "task": "pick up the blue cup and place it on the pink cup."
+      },
+      "hybrid": {
+        "reset": {
+          "blue": [
+            8.9044,
+            6.5626,
+            1.0
+          ],
+          "pink": [
+            9.1579,
+            6.4531,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 518,
+        "carry_peak_mm": 0.5654,
+        "crossings": 2,
+        "before_place_mm": 2.449,
+        "after_place_mm": 0.7225,
+        "gripper": [
+          [
+            "close",
+            411,
+            0.0715
+          ],
+          [
+            "open",
+            959,
+            0.0606
+          ]
+        ],
+        "min_closed_width": 0.052,
+        "steps": 1065,
+        "seconds": 17.75,
+        "wall_seconds": 62.598832899995614,
+        "phase_steps": [
+          258,
+          152,
+          31,
+          153,
+          310,
+          54,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": "saved",
+        "warnings": [
+          "overshoot phase 5: ref 0.0 mm, hand 0.5694 mm"
+        ],
+        "over_3mm": false
+      },
+      "task": "pick up the blue cup and place it on the pink cup.",
+      "light": [
+        6071.787,
+        6480.302
+      ],
+      "boundary_mm": [
+        0.001066240299940009,
+        1.000046730041504
+      ],
+      "settle": {
+        "mode": "c2",
+        "first_b": 259,
+        "first_c1": 279,
+        "first_c2": 310,
+        "no_dir": 0,
+        "settle_step": 310
+      },
+      "first_saved": {
+        "episode": 2,
+        "frames": 1060,
+        "blue": [
+          8.909136772155762,
+          6.566493988037109,
+          0.9666263461112976
+        ],
+        "pink": [
+          9.161746978759766,
+          6.455838203430176,
+          0.9640606641769409
+        ],
+        "light": [
+          6071.787109375,
+          6480.30224609375
+        ],
+        "task": "pick up the blue cup and place it on the pink cup."
+      }
+    },
+    {
+      "attempt": 4,
+      "v5": {
+        "reset": {
+          "blue": [
+            8.9461,
+            6.5665,
+            1.0
+          ],
+          "pink": [
+            9.0666,
+            6.3997,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 515,
+        "carry_peak_mm": 5.0033,
+        "crossings": 1,
+        "before_place_mm": 3.1189,
+        "after_place_mm": 2.734,
+        "gripper": [
+          [
+            "close",
+            408,
+            0.0715
+          ],
+          [
+            "open",
+            803,
+            0.0595
+          ]
+        ],
+        "min_closed_width": 0.0509,
+        "steps": 909,
+        "seconds": 15.15,
+        "wall_seconds": null,
+        "phase_steps": [
+          255,
+          152,
+          31,
+          153,
+          157,
+          54,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": null,
+        "warnings": null,
+        "over_3mm": null
+      },
+      "baseline_first": {
+        "episode": 3,
+        "frames": 904,
+        "blue": [
+          8.950811386108398,
+          6.570401191711426,
+          0.9666263461112976
+        ],
+        "pink": [
+          9.070382118225098,
+          6.402432441711426,
+          0.9640606641769409
+        ],
+        "light": [
+          3597.06298828125,
+          5146.32958984375
+        ],
+        "task": "pick up the blue cup and place it on the pink cup."
+      },
+      "hybrid": {
+        "reset": {
+          "blue": [
+            8.9461,
+            6.5665,
+            1.0
+          ],
+          "pink": [
+            9.0666,
+            6.3997,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 515,
+        "carry_peak_mm": 0.9383,
+        "crossings": 1,
+        "before_place_mm": 2.0535,
+        "after_place_mm": 1.9676,
+        "gripper": [
+          [
+            "close",
+            408,
+            0.0715
+          ],
+          [
+            "open",
+            1046,
+            0.0595
+          ]
+        ],
+        "min_closed_width": 0.051,
+        "steps": 1152,
+        "seconds": 19.2,
+        "wall_seconds": 67.49415468600637,
+        "phase_steps": [
+          255,
+          152,
+          31,
+          153,
+          400,
+          54,
+          27,
+          80
+        ],
+        "capped": [
+          4
+        ],
+        "saved": true,
+        "label": "success",
+        "save_reason": "saved",
+        "warnings": [
+          "capped phase 5 (reference not arrived)",
+          "overshoot phase 5: ref -0.0013 mm, hand 0.9413 mm"
+        ],
+        "over_3mm": false
+      },
+      "task": "pick up the blue cup and place it on the pink cup.",
+      "light": [
+        3597.063,
+        5146.33
+      ],
+      "first_saved": {
+        "episode": 3,
+        "frames": 1147,
+        "blue": [
+          8.950811386108398,
+          6.570401191711426,
+          0.9666263461112976
+        ],
+        "pink": [
+          9.070382118225098,
+          6.402432441711426,
+          0.9640606641769409
+        ],
+        "light": [
+          3597.06298828125,
+          5146.32958984375
+        ],
+        "task": "pick up the blue cup and place it on the pink cup."
+      }
+    },
+    {
+      "attempt": 5,
+      "v5": {
+        "reset": {
+          "blue": [
+            8.9019,
+            6.5556,
+            1.0
+          ],
+          "pink": [
+            9.0938,
+            6.5276,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 516,
+        "carry_peak_mm": 10.1019,
+        "crossings": 1,
+        "before_place_mm": 4.2769,
+        "after_place_mm": 0.507,
+        "gripper": [
+          [
+            "close",
+            409,
+            0.0715
+          ],
+          [
+            "open",
+            796,
+            0.0604
+          ]
+        ],
+        "min_closed_width": 0.0517,
+        "steps": 902,
+        "seconds": 15.033333333333333,
+        "wall_seconds": null,
+        "phase_steps": [
+          256,
+          152,
+          31,
+          153,
+          149,
+          54,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": null,
+        "warnings": null,
+        "over_3mm": null
+      },
+      "baseline_first": {
+        "episode": 4,
+        "frames": 897,
+        "blue": [
+          8.906646728515625,
+          6.559465408325195,
+          0.9666263461112976
+        ],
+        "pink": [
+          9.097637176513672,
+          6.530384540557861,
+          0.9640606641769409
+        ],
+        "light": [
+          3650.516845703125,
+          4287.29931640625
+        ],
+        "task": "pick up the blue cup and place it on the pink cup."
+      },
+      "hybrid": {
+        "reset": {
+          "blue": [
+            8.9019,
+            6.5556,
+            1.0
+          ],
+          "pink": [
+            9.0938,
+            6.5276,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 516,
+        "carry_peak_mm": 0.3543,
+        "crossings": 2,
+        "before_place_mm": 2.6306,
+        "after_place_mm": 0.9559,
+        "gripper": [
+          [
+            "close",
+            409,
+            0.0715
+          ],
+          [
+            "open",
+            885,
+            0.0602
+          ]
+        ],
+        "min_closed_width": 0.0517,
+        "steps": 991,
+        "seconds": 16.516666666666666,
+        "wall_seconds": 60.25613711400365,
+        "phase_steps": [
+          256,
+          152,
+          31,
+          153,
+          238,
+          54,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": "saved",
+        "warnings": [
+          "overshoot phase 5: ref 0.0 mm, hand 0.3541 mm"
+        ],
+        "over_3mm": false
+      },
+      "task": "pick up the blue cup and place it on the pink cup.",
+      "light": [
+        3650.517,
+        4287.299
+      ],
+      "boundary_mm": [
+        0.00095367431640625,
+        1.000046730041504
+      ],
+      "settle": {
+        "mode": "c2",
+        "first_b": 214,
+        "first_c1": 238,
+        "first_c2": 238,
+        "no_dir": 0,
+        "settle_step": 238
+      },
+      "first_saved": {
+        "episode": 4,
+        "frames": 986,
+        "blue": [
+          8.906646728515625,
+          6.559465408325195,
+          0.9666263461112976
+        ],
+        "pink": [
+          9.097637176513672,
+          6.530384540557861,
+          0.9640606641769409
+        ],
+        "light": [
+          3650.516845703125,
+          4287.29931640625
+        ],
+        "task": "pick up the blue cup and place it on the pink cup."
+      }
+    },
+    {
+      "attempt": 6,
+      "v5": {
+        "reset": {
+          "blue": [
+            8.9285,
+            6.5729,
+            1.0
+          ],
+          "pink": [
+            9.098,
+            6.4849,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 519,
+        "carry_peak_mm": 8.94,
+        "crossings": 1,
+        "before_place_mm": 3.7844,
+        "after_place_mm": 2.4535,
+        "gripper": [
+          [
+            "close",
+            412,
+            0.0715
+          ],
+          [
+            "open",
+            798,
+            0.0602
+          ]
+        ],
+        "min_closed_width": 0.0516,
+        "steps": 904,
+        "seconds": 15.066666666666666,
+        "wall_seconds": null,
+        "phase_steps": [
+          259,
+          152,
+          31,
+          153,
+          148,
+          54,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": null,
+        "warnings": null,
+        "over_3mm": null
+      },
+      "baseline_first": {
+        "episode": 5,
+        "frames": 899,
+        "blue": [
+          8.933246612548828,
+          6.576797962188721,
+          0.9666263461112976
+        ],
+        "pink": [
+          9.101855278015137,
+          6.487720489501953,
+          0.9640606641769409
+        ],
+        "light": [
+          3145.146240234375,
+          3729.845947265625
+        ],
+        "task": "pick up the blue cup and place it on the pink cup."
+      },
+      "hybrid": {
+        "reset": {
+          "blue": [
+            8.9285,
+            6.5729,
+            1.0
+          ],
+          "pink": [
+            9.098,
+            6.4849,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 519,
+        "carry_peak_mm": 0.5932,
+        "crossings": 2,
+        "before_place_mm": 2.4633,
+        "after_place_mm": 1.1355,
+        "gripper": [
+          [
+            "close",
+            412,
+            0.0715
+          ],
+          [
+            "open",
+            912,
+            0.0602
+          ]
+        ],
+        "min_closed_width": 0.0516,
+        "steps": 1018,
+        "seconds": 16.966666666666665,
+        "wall_seconds": 59.818327460001456,
+        "phase_steps": [
+          259,
+          152,
+          31,
+          153,
+          262,
+          54,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": "saved",
+        "warnings": [
+          "overshoot phase 5: ref 0.0 mm, hand 0.592 mm"
+        ],
+        "over_3mm": false
+      },
+      "task": "pick up the blue cup and place it on the pink cup.",
+      "light": [
+        3145.146,
+        3729.846
+      ],
+      "boundary_mm": [
+        0.001066240299940009,
+        1.000046730041504
+      ],
+      "settle": {
+        "mode": "c2",
+        "first_b": 235,
+        "first_c1": 235,
+        "first_c2": 262,
+        "no_dir": 0,
+        "settle_step": 262
+      },
+      "first_saved": {
+        "episode": 5,
+        "frames": 1013,
+        "blue": [
+          8.933246612548828,
+          6.576797962188721,
+          0.9666263461112976
+        ],
+        "pink": [
+          9.101855278015137,
+          6.487720489501953,
+          0.9640606641769409
+        ],
+        "light": [
+          3145.146240234375,
+          3729.845947265625
+        ],
+        "task": "pick up the blue cup and place it on the pink cup."
+      }
+    },
+    {
+      "attempt": 7,
+      "v5": {
+        "reset": {
+          "blue": [
+            8.8209,
+            6.5255,
+            1.0
+          ],
+          "pink": [
+            9.1744,
+            6.4628,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 521,
+        "carry_peak_mm": 9.0101,
+        "crossings": 1,
+        "before_place_mm": 3.9444,
+        "after_place_mm": 1.883,
+        "gripper": [
+          [
+            "close",
+            414,
+            0.0715
+          ],
+          [
+            "open",
+            894,
+            0.0608
+          ]
+        ],
+        "min_closed_width": 0.0518,
+        "steps": 1000,
+        "seconds": 16.666666666666668,
+        "wall_seconds": null,
+        "phase_steps": [
+          261,
+          152,
+          31,
+          153,
+          241,
+          55,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": null,
+        "warnings": null,
+        "over_3mm": null
+      },
+      "baseline_first": {
+        "episode": 6,
+        "frames": 995,
+        "blue": [
+          8.82563591003418,
+          6.529347896575928,
+          0.9666263461112976
+        ],
+        "pink": [
+          9.17825698852539,
+          6.46561336517334,
+          0.9640606641769409
+        ],
+        "light": [
+          6553.095703125,
+          4006.082275390625
+        ],
+        "task": "pick up the blue cup and place it on the pink cup."
+      },
+      "hybrid": {
+        "reset": {
+          "blue": [
+            8.8209,
+            6.5255,
+            1.0
+          ],
+          "pink": [
+            9.1744,
+            6.4628,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 521,
+        "carry_peak_mm": 0.1007,
+        "crossings": 1,
+        "before_place_mm": 2.5078,
+        "after_place_mm": 3.5336,
+        "gripper": [
+          [
+            "close",
+            414,
+            0.0715
+          ],
+          [
+            "open",
+            978,
+            0.0609
+          ]
+        ],
+        "min_closed_width": 0.0518,
+        "steps": 1084,
+        "seconds": 18.066666666666666,
+        "wall_seconds": 64.83540720800374,
+        "phase_steps": [
+          261,
+          152,
+          31,
+          153,
+          325,
+          55,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": "saved",
+        "warnings": [
+          "overshoot phase 5: ref 0.0 mm, hand 0.0968 mm"
+        ],
+        "over_3mm": false
+      },
+      "task": "pick up the blue cup and place it on the pink cup.",
+      "light": [
+        6553.096,
+        4006.082
+      ],
+      "boundary_mm": [
+        0.00095367431640625,
+        1.000046730041504
+      ],
+      "settle": {
+        "mode": "c2",
+        "first_b": 303,
+        "first_c1": 325,
+        "first_c2": 325,
+        "no_dir": 0,
+        "settle_step": 325
+      },
+      "first_saved": {
+        "episode": 6,
+        "frames": 1079,
+        "blue": [
+          8.82563591003418,
+          6.529347896575928,
+          0.9666263461112976
+        ],
+        "pink": [
+          9.17825698852539,
+          6.46561336517334,
+          0.9640606641769409
+        ],
+        "light": [
+          6553.095703125,
+          4006.082275390625
+        ],
+        "task": "pick up the blue cup and place it on the pink cup."
+      }
+    },
+    {
+      "attempt": 8,
+      "v5": {
+        "reset": {
+          "blue": [
+            8.8463,
+            6.4168,
+            1.0
+          ],
+          "pink": [
+            9.014,
+            6.5713,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 487,
+        "carry_peak_mm": 4.0707,
+        "crossings": 1,
+        "before_place_mm": 4.4522,
+        "after_place_mm": 1.3298,
+        "gripper": [
+          [
+            "close",
+            382,
+            0.0715
+          ],
+          [
+            "open",
+            787,
+            0.0606
+          ]
+        ],
+        "min_closed_width": 0.0521,
+        "steps": 893,
+        "seconds": 14.883333333333333,
+        "wall_seconds": null,
+        "phase_steps": [
+          229,
+          152,
+          31,
+          153,
+          166,
+          55,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": null,
+        "warnings": null,
+        "over_3mm": null
+      },
+      "baseline_first": {
+        "episode": 7,
+        "frames": 888,
+        "blue": [
+          8.851009368896484,
+          6.420633316040039,
+          0.9666263461112976
+        ],
+        "pink": [
+          9.017780303955078,
+          6.5740580558776855,
+          0.9640606641769409
+        ],
+        "light": [
+          5052.146484375,
+          6208.5986328125
+        ],
+        "task": "pick up the blue cup and place it on the pink cup."
+      },
+      "hybrid": {
+        "reset": {
+          "blue": [
+            8.8463,
+            6.4168,
+            1.0
+          ],
+          "pink": [
+            9.014,
+            6.5713,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 487,
+        "carry_peak_mm": -1.6035,
+        "crossings": 0,
+        "before_place_mm": 3.2101,
+        "after_place_mm": 0.628,
+        "gripper": [
+          [
+            "close",
+            382,
+            0.0715
+          ],
+          [
+            "open",
+            848,
+            0.0606
+          ]
+        ],
+        "min_closed_width": 0.0519,
+        "steps": 954,
+        "seconds": 15.9,
+        "wall_seconds": 56.87883280999813,
+        "phase_steps": [
+          229,
+          152,
+          31,
+          153,
+          227,
+          55,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": "saved",
+        "warnings": [],
+        "over_3mm": true
+      },
+      "task": "pick up the blue cup and place it on the pink cup.",
+      "light": [
+        5052.146,
+        6208.599
+      ],
+      "boundary_mm": [
+        0.000476837158203125,
+        1.000046730041504
+      ],
+      "settle": {
+        "mode": "c2",
+        "first_b": 218,
+        "first_c1": 227,
+        "first_c2": 227,
+        "no_dir": 0,
+        "settle_step": 227
+      },
+      "first_saved": {
+        "episode": 7,
+        "frames": 949,
+        "blue": [
+          8.851009368896484,
+          6.420633316040039,
+          0.9666263461112976
+        ],
+        "pink": [
+          9.017780303955078,
+          6.5740580558776855,
+          0.9640606641769409
+        ],
+        "light": [
+          5052.146484375,
+          6208.5986328125
+        ],
+        "task": "pick up the blue cup and place it on the pink cup."
+      }
+    },
+    {
+      "attempt": 9,
+      "v5": {
+        "reset": {
+          "blue": [
+            8.8248,
+            6.5639,
+            1.0
+          ],
+          "pink": [
+            9.1783,
+            6.5071,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 532,
+        "carry_peak_mm": 10.8197,
+        "crossings": 1,
+        "before_place_mm": 5.3087,
+        "after_place_mm": 2.7183,
+        "gripper": [
+          [
+            "close",
+            425,
+            0.0715
+          ],
+          [
+            "open",
+            903,
+            0.06
+          ]
+        ],
+        "min_closed_width": 0.0511,
+        "steps": 1009,
+        "seconds": 16.816666666666666,
+        "wall_seconds": null,
+        "phase_steps": [
+          272,
+          152,
+          31,
+          153,
+          240,
+          54,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": null,
+        "warnings": null,
+        "over_3mm": null
+      },
+      "baseline_first": {
+        "episode": 8,
+        "frames": 1004,
+        "blue": [
+          8.829522132873535,
+          6.567716598510742,
+          0.9666263461112976
+        ],
+        "pink": [
+          9.182113647460938,
+          6.509878158569336,
+          0.9640606641769409
+        ],
+        "light": [
+          6491.9560546875,
+          5255.388671875
+        ],
+        "task": "pick up the blue cup and place it on the pink cup."
+      },
+      "hybrid": {
+        "reset": {
+          "blue": [
+            8.8248,
+            6.5639,
+            1.0
+          ],
+          "pink": [
+            9.1783,
+            6.5071,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 532,
+        "carry_peak_mm": 0.8259,
+        "crossings": 2,
+        "before_place_mm": 2.6027,
+        "after_place_mm": 1.3963,
+        "gripper": [
+          [
+            "close",
+            425,
+            0.0715
+          ],
+          [
+            "open",
+            1023,
+            0.06
+          ]
+        ],
+        "min_closed_width": 0.0514,
+        "steps": 1129,
+        "seconds": 18.816666666666666,
+        "wall_seconds": 67.4474591420003,
+        "phase_steps": [
+          272,
+          152,
+          31,
+          153,
+          360,
+          54,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": "saved",
+        "warnings": [
+          "overshoot phase 5: ref 0.0 mm, hand 0.8287 mm"
+        ],
+        "over_3mm": false
+      },
+      "task": "pick up the blue cup and place it on the pink cup.",
+      "light": [
+        6491.956,
+        5255.389
+      ],
+      "boundary_mm": [
+        0.00095367431640625,
+        1.000046730041504
+      ],
+      "settle": {
+        "mode": "c2",
+        "first_b": 304,
+        "first_c1": 325,
+        "first_c2": 360,
+        "no_dir": 0,
+        "settle_step": 360
+      },
+      "first_saved": {
+        "episode": 8,
+        "frames": 1124,
+        "blue": [
+          8.829522132873535,
+          6.567716598510742,
+          0.9666263461112976
+        ],
+        "pink": [
+          9.182113647460938,
+          6.509878158569336,
+          0.9640606641769409
+        ],
+        "light": [
+          6491.9560546875,
+          5255.388671875
+        ],
+        "task": "pick up the blue cup and place it on the pink cup."
+      }
+    },
+    {
+      "attempt": 10,
+      "v5": {
+        "reset": {
+          "blue": [
+            8.9353,
+            6.4306,
+            1.0
+          ],
+          "pink": [
+            9.0146,
+            6.5743,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 475,
+        "carry_peak_mm": 0.2032,
+        "crossings": 1,
+        "before_place_mm": 4.2495,
+        "after_place_mm": 1.6996,
+        "gripper": [
+          [
+            "close",
+            370,
+            0.0715
+          ],
+          [
+            "open",
+            738,
+            0.0601
+          ]
+        ],
+        "min_closed_width": 0.0513,
+        "steps": 844,
+        "seconds": 14.066666666666666,
+        "wall_seconds": null,
+        "phase_steps": [
+          217,
+          152,
+          31,
+          152,
+          130,
+          55,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": null,
+        "warnings": null,
+        "over_3mm": null
+      },
+      "baseline_first": {
+        "episode": 9,
+        "frames": 839,
+        "blue": [
+          8.940045356750488,
+          6.4344658851623535,
+          0.9666263461112976
+        ],
+        "pink": [
+          9.018391609191895,
+          6.577054023742676,
+          0.9640606641769409
+        ],
+        "light": [
+          2651.48046875,
+          5548.94384765625
+        ],
+        "task": "pick up the blue cup and place it on the pink cup."
+      },
+      "hybrid": {
+        "reset": {
+          "blue": [
+            8.9353,
+            6.4306,
+            1.0
+          ],
+          "pink": [
+            9.0146,
+            6.5743,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 475,
+        "carry_peak_mm": -2.2038,
+        "crossings": 0,
+        "before_place_mm": 3.3347,
+        "after_place_mm": 1.0224,
+        "gripper": [
+          [
+            "close",
+            370,
+            0.0715
+          ],
+          [
+            "open",
+            789,
+            0.0601
+          ]
+        ],
+        "min_closed_width": 0.0513,
+        "steps": 895,
+        "seconds": 14.916666666666666,
+        "wall_seconds": 52.76076799399743,
+        "phase_steps": [
+          217,
+          152,
+          31,
+          152,
+          181,
+          55,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": "saved",
+        "warnings": [],
+        "over_3mm": true
+      },
+      "task": "pick up the blue cup and place it on the pink cup.",
+      "light": [
+        2651.48,
+        5548.944
+      ],
+      "boundary_mm": [
+        0.000476837158203125,
+        1.000046730041504
+      ],
+      "settle": {
+        "mode": "c2",
+        "first_b": 181,
+        "first_c1": 181,
+        "first_c2": 181,
+        "no_dir": 0,
+        "settle_step": 181
+      },
+      "first_saved": {
+        "episode": 9,
+        "frames": 890,
+        "blue": [
+          8.940045356750488,
+          6.4344658851623535,
+          0.9666263461112976
+        ],
+        "pink": [
+          9.018391609191895,
+          6.577054023742676,
+          0.9640606641769409
+        ],
+        "light": [
+          2651.48046875,
+          5548.94384765625
+        ],
+        "task": "pick up the blue cup and place it on the pink cup."
+      }
+    }
+  ],
+  "dataset": "/tmp/phyai-p5a.elHLbXS5/lerobot/local/p5a_trial",
+  "config": {
+    "base": "v5",
+    "carry_event": 4,
+    "controller": {
+      "variant": "V7.8-C2",
+      "v_peak": 0.0018,
+      "brake_steps": 4,
+      "carry": {
+        "acc": 30,
+        "dec": 150
+      },
+      "lateral": {
+        "enabled": true,
+        "kp": 0.5,
+        "limit_mm": 2.0,
+        "rate_mm": 0.05,
+        "ramp": 20
+      },
+      "cmd_check": "fix",
+      "progress_limit": {
+        "enabled": false,
+        "lookahead": 12.0,
+        "recover": 12.0
+      },
+      "along": {
+        "enabled": true,
+        "ki": 0.1,
+        "rate_mm": 0.05,
+        "max_mm": 1.0,
+        "hold_retreat": true,
+        "damp": true,
+        "damp_kv": 0.5,
+        "damp_max_mm": 0.08,
+        "anti_windup": true,
+        "tail": true,
+        "tail_steps": 12,
+        "tail_ki": 0.03
+      },
+      "carry_first_brake": null,
+      "settle": {
+        "mode": "c2",
+        "xy_mm": 3.0,
+        "step_mm": 0.3,
+        "n": 3,
+        "vh_mm": 0.02,
+        "da_mm": 0.01
+      },
+      "max_phase_steps": 400
+    },
+    "save_rule": "eval",
+    "handoff": "last IK target"
+  },
+  "frames": 10233,
+  "stats_errors": {
+    "observation.state/mean": 0.0,
+    "observation.state/std": 4.058270053342028e-09,
+    "observation.state/min": 0.0,
+    "observation.state/max": 0.0,
+    "action/mean": 6.938893903907228e-18,
+    "action/std": 9.426153635416767e-09,
+    "action/min": 0.0,
+    "action/max": 0.0,
+    "object_position.blue_cup/mean": 0.0,
+    "object_position.blue_cup/std": 4.372613243708301e-10,
+    "object_position.blue_cup/min": 0.0,
+    "object_position.blue_cup/max": 0.0,
+    "object_position.pink_cup/mean": 0.0,
+    "object_position.pink_cup/std": 9.85103665307463e-11,
+    "object_position.pink_cup/min": 0.0,
+    "object_position.pink_cup/max": 0.0,
+    "lighting.rect_light/mean": 0.0,
+    "lighting.rect_light/std": 2.5156623451039195e-09,
+    "lighting.rect_light/min": 0.0,
+    "lighting.rect_light/max": 0.0
+  },
+  "video_samples": [],
+  "status": "BLOCKED"
+}

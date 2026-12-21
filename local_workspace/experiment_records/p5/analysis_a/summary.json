@@ -1,0 +1,113 @@
+{
+  "seed": 20261221,
+  "comparison": {
+    "matched": 50,
+    "both": 7,
+    "only_hybrid": 7,
+    "only_v5": 13,
+    "neither": 23,
+    "difference": -0.12,
+    "mcnemar_two_sided": 0.26317596435546875,
+    "verdict": "insufficient evidence"
+  },
+  "unmatched": [],
+  "models": {
+    "v5": {
+      "overall": {
+        "n": 50,
+        "successes": 20,
+        "wilson95": [
+          0.27608389730256544,
+          0.5381856225241063
+        ]
+      },
+      "classes": {
+        "not lifted": 12,
+        "aligned, failed": 17,
+        "success": 20,
+        "lifted, never aligned": 1
+      },
+      "breakdown": {
+        "in_distribution": {
+          "True": {
+            "n": 50,
+            "successes": 20,
+            "wilson95": [
+              0.27608389730256544,
+              0.5381856225241063
+            ]
+          },
+          "False": "N/A",
+          "None": "N/A"
+        },
+        "pair_seen_own": {
+          "True": {
+            "n": 22,
+            "successes": 8,
+            "wilson95": [
+              0.19733204670366128,
+              0.5704829190986898
+            ]
+          },
+          "False": {
+            "n": 28,
+            "successes": 12,
+            "wilson95": [
+              0.26508547124123705,
+              0.6092921437253124
+            ]
+          },
+          "None": "N/A"
+        }
+      }
+    },
+    "hybrid": {
+      "overall": {
+        "n": 50,
+        "successes": 14,
+        "wilson95": [
+          0.1747417066591123,
+          0.41665123695956563
+        ]
+      },
+      "classes": {
+        "aligned, failed": 14,
+        "not lifted": 22,
+        "success": 14
+      },
+      "breakdown": {
+        "in_distribution": {
+          "True": {
+            "n": 50,
+            "successes": 14,
+            "wilson95": [
+              0.1747417066591123,
+              0.41665123695956563
+            ]
+          },
+          "False": "N/A",
+          "None": "N/A"
+        },
+        "pair_seen_own": {
+          "True": {
+            "n": 22,
+            "successes": 2,
+            "wilson95": [
+              0.025295428990995295,
+              0.27814946841605814
+            ]
+          },
+          "False": {
+            "n": 28,
+            "successes": 12,
+            "wilson95": [
+              0.26508547124123705,
+              0.6092921437253124
+            ]
+          },
+          "None": "N/A"
+        }
+      }
+    }
+  }
+}

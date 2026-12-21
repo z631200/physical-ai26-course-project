@@ -1,0 +1,17 @@
+{
+ "repo": "cup_p5a_hybrid_r1",
+ "episode": 0,
+ "frames": 1017,
+ "fps": 60,
+ "key_frames": {
+  "Start": 0,
+  "Gripper close cmd": 390,
+  "Carrying (midpoint)": 650,
+  "Gripper open cmd": 910,
+  "Last frame": 1016
+ },
+ "gripper_cmd_range": [
+  -1.0,
+  1.0
+ ]
+}

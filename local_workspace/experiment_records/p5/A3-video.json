@@ -1,0 +1,31 @@
+{
+  "root": "physical-ai26-course-project/datasets/local/cup_p5a_hybrid_r1",
+  "total_frames": 48781,
+  "cameras": {
+    "observation.images.front": {
+      "files": 3,
+      "decoded": 48781,
+      "expected": 48781,
+      "shapes": [
+        [
+          480,
+          640
+        ]
+      ],
+      "timestamps_match_lengths": true
+    },
+    "observation.images.wrist": {
+      "files": 2,
+      "decoded": 48781,
+      "expected": 48781,
+      "shapes": [
+        [
+          480,
+          640
+        ]
+      ],
+      "timestamps_match_lengths": true
+    }
+  },
+  "status": "PASS"
+}

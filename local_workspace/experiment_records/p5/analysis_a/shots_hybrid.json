@@ -1,0 +1,30 @@
+{
+ "dir": "physical-ai26-course-project/outputs/p5/a/hybrid/shots",
+ "template": "physical-ai26-course-project/outputs/p5/a/hybrid/shots/151627_109.jpg",
+ "shots": 477,
+ "clean": 473,
+ "flagged": 4,
+ "rule": "mean |diff| > 12 in any static UI region",
+ "flagged_files": {
+  "150901_000.jpg": [
+   "menu",
+   "toolbar",
+   "content",
+   "stage",
+   "isaaclab"
+  ],
+  "150905_001.jpg": [
+   "menu",
+   "toolbar",
+   "content",
+   "stage",
+   "isaaclab"
+  ],
+  "150909_002.jpg": [
+   "isaaclab"
+  ],
+  "150913_003.jpg": [
+   "isaaclab"
+  ]
+ }
+}

@@ -1,0 +1,288 @@
+{
+  "stage": "t-formal",
+  "seed": 20261226,
+  "selected": "t10",
+  "models": {
+    "v5": {
+      "overall": {
+        "n": 50,
+        "successes": 24,
+        "wilson95": [
+          0.3479713528657805,
+          0.6148825510995538
+        ]
+      },
+      "classes": {
+        "not lifted": 11,
+        "success": 24,
+        "aligned, failed": 14,
+        "lifted, never aligned": 1
+      },
+      "events": {
+        "lift": 39,
+        "A": 38,
+        "D": 38,
+        "Z": 15,
+        "R": 16
+      },
+      "after_alignment": {
+        "n": 38,
+        "successes": 24,
+        "wilson95": [
+          0.4728395955700901,
+          0.7661578075284403
+        ]
+      },
+      "after_lift": {
+        "n": 39,
+        "successes": 24,
+        "wilson95": [
+          0.45899061456925083,
+          0.7510862653443866
+        ]
+      },
+      "high_close": 2,
+      "high_close_lift": 1,
+      "approach": {
+        "h200": {
+          "n": 50,
+          "median": 13.09
+        },
+        "close_z": {
+          "n": 50,
+          "median": 67.2
+        },
+        "close_xy": {
+          "n": 50,
+          "median": 8.5375
+        },
+        "close_step": {
+          "n": 50,
+          "median": 419.0
+        }
+      },
+      "descent_failures": {
+        "3": {
+          "misaligned before D": 9,
+          "misaligned during descent": 5
+        },
+        "5": {
+          "misaligned before D": 10,
+          "misaligned during descent": 4
+        },
+        "7": {
+          "misaligned before D": 8,
+          "misaligned during descent": 4,
+          "D unknown": 2
+        }
+      },
+      "breakdown": {
+        "in_distribution": {
+          "True": {
+            "n": 50,
+            "successes": 24,
+            "wilson95": [
+              0.3479713528657805,
+              0.6148825510995538
+            ]
+          },
+          "False": {
+            "n": 0,
+            "successes": 0,
+            "wilson95": null
+          },
+          "None": {
+            "n": 0,
+            "successes": 0,
+            "wilson95": null
+          }
+        },
+        "pair_seen_own": {
+          "True": {
+            "n": 28,
+            "successes": 10,
+            "wilson95": [
+              0.20705829507737686,
+              0.541696934855722
+            ]
+          },
+          "False": {
+            "n": 22,
+            "successes": 14,
+            "wilson95": [
+              0.42951708090131013,
+              0.8026679532963387
+            ]
+          },
+          "None": {
+            "n": 0,
+            "successes": 0,
+            "wilson95": null
+          }
+        }
+      },
+      "frames": 516,
+      "official": "20261220-233555",
+      "step": "056170"
+    },
+    "t10": {
+      "overall": {
+        "n": 50,
+        "successes": 26,
+        "wilson95": [
+          0.3851174489004462,
+          0.6520286471342195
+        ]
+      },
+      "classes": {
+        "not lifted": 14,
+        "success": 26,
+        "aligned, failed": 10
+      },
+      "events": {
+        "lift": 36,
+        "A": 36,
+        "D": 36,
+        "Z": 11,
+        "R": 16
+      },
+      "after_alignment": {
+        "n": 36,
+        "successes": 26,
+        "wilson95": [
+          0.560075100026029,
+          0.8415166205986538
+        ]
+      },
+      "after_lift": {
+        "n": 36,
+        "successes": 26,
+        "wilson95": [
+          0.560075100026029,
+          0.8415166205986538
+        ]
+      },
+      "high_close": 0,
+      "high_close_lift": 0,
+      "approach": {
+        "h200": {
+          "n": 50,
+          "median": 13.8185
+        },
+        "close_z": {
+          "n": 50,
+          "median": 67.3
+        },
+        "close_xy": {
+          "n": 50,
+          "median": 8.686499999999999
+        },
+        "close_step": {
+          "n": 50,
+          "median": 395.0
+        }
+      },
+      "descent_failures": {
+        "3": {
+          "misaligned before D": 2,
+          "misaligned during descent": 6,
+          "aligned through descent": 2
+        },
+        "5": {
+          "misaligned before D": 3,
+          "misaligned during descent": 5,
+          "aligned through descent": 2
+        },
+        "7": {
+          "misaligned before D": 3,
+          "misaligned during descent": 4,
+          "D unknown": 1,
+          "aligned through descent": 2
+        }
+      },
+      "breakdown": {
+        "in_distribution": {
+          "True": {
+            "n": 50,
+            "successes": 26,
+            "wilson95": [
+              0.3851174489004462,
+              0.6520286471342195
+            ]
+          },
+          "False": {
+            "n": 0,
+            "successes": 0,
+            "wilson95": null
+          },
+          "None": {
+            "n": 0,
+            "successes": 0,
+            "wilson95": null
+          }
+        },
+        "pair_seen_own": {
+          "True": {
+            "n": 28,
+            "successes": 15,
+            "wilson95": [
+              0.35812689234467915,
+              0.7046843001720462
+            ]
+          },
+          "False": {
+            "n": 22,
+            "successes": 11,
+            "wilson95": [
+              0.30722106273725025,
+              0.6927789372627497
+            ]
+          },
+          "None": {
+            "n": 0,
+            "successes": 0,
+            "wilson95": null
+          }
+        }
+      },
+      "frames": 506,
+      "official": "20261221-000551",
+      "step": "112340"
+    }
+  },
+  "comparisons": {
+    "t10": {
+      "success": {
+        "matched": 50,
+        "both": 17,
+        "only_t10": 9,
+        "only_v5": 7,
+        "neither": 17,
+        "difference": 0.04,
+        "mcnemar_two_sided": 0.803619384765625,
+        "verdict": "insufficient evidence"
+      },
+      "lift": {
+        "matched": 50,
+        "both": 35,
+        "only_t10": 1,
+        "only_v5": 4,
+        "neither": 10,
+        "difference": -0.06,
+        "mcnemar_two_sided": 0.375,
+        "verdict": "insufficient evidence"
+      },
+      "both_lifted_success": {
+        "matched": 35,
+        "both": 17,
+        "only_t10": 8,
+        "only_v5": 5,
+        "neither": 5,
+        "difference": 0.08571428571428572,
+        "mcnemar_two_sided": 0.5810546875,
+        "verdict": "insufficient evidence"
+      }
+    }
+  },
+  "development_overlap": 0
+}

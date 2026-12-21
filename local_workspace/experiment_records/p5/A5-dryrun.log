@@ -1,0 +1,15 @@
+checks ok: evaluator, rollout.py, display :1, seed 20261221 unused, sources, output dirs free
+NVIDIA GeForce RTX 5070 Ti, 14221 MiB
+disk free: 704G
+[dry-run] v5 (V5 056170): source /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/train/cup_v5_eval/checkpoints/056170/pretrained_model
+[dry-run]   sha ok 963cbf4ed7aa; run dir /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/a/v5; store cup_v5_eval
+[dry-run]   config n_action_steps 100 chunk 100 temporal_ensemble_coeff None
+[dry-run]   (cd /home/cheng/桌面/phyai_team/physical-ai26-course-project; source /home/cheng/桌面/phyai_team/activate-sim.sh; python -u ../rollout-diag.py --diag-out /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/a/v5/diag.jsonl --task=eval/cup_stacking_eval.py --policy_type=lerobot-act --policy_checkpoint_path=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/a/v5/pretrained_model --device=cuda --enable_cameras --eval_rounds=50 --seed=20261221 --num_envs=1 --policy_action_horizon=100 --episode_length_s=20)
+[dry-run]   shots: bash sim-shots.sh /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/a/v5/shots <sim pid> 4
+[dry-run]   compare: store.py compare --store stores/cup_v5_eval --spec my_specs/object_pose.ttl --rollout-log /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/a/v5/<ts>.jsonl --json /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/a/v5/compare/compare.json
+[dry-run] hybrid (Hybrid R1 056170): source /home/cheng/桌面/phyai_team/glows-results/p5a/physical-ai26-course-project/outputs/train/cup_p5a_hybrid_r1/checkpoints/056170/pretrained_model
+[dry-run]   sha ok a08445b5b9ea; run dir /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/a/hybrid; store cup_p5a_hybrid_r1
+[dry-run]   config n_action_steps 100 chunk 100 temporal_ensemble_coeff None
+[dry-run]   (cd /home/cheng/桌面/phyai_team/physical-ai26-course-project; source /home/cheng/桌面/phyai_team/activate-sim.sh; python -u ../rollout-diag.py --diag-out /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/a/hybrid/diag.jsonl --task=eval/cup_stacking_eval.py --policy_type=lerobot-act --policy_checkpoint_path=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/a/hybrid/pretrained_model --device=cuda --enable_cameras --eval_rounds=50 --seed=20261221 --num_envs=1 --policy_action_horizon=100 --episode_length_s=20)
+[dry-run]   shots: bash sim-shots.sh /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/a/hybrid/shots <sim pid> 4
+[dry-run]   compare: store.py compare --store stores/cup_p5a_hybrid_r1 --spec my_specs/object_pose.ttl --rollout-log /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/a/hybrid/<ts>.jsonl --json /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/a/hybrid/compare/compare.json

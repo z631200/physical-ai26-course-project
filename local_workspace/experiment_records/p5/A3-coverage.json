@@ -1,0 +1,55 @@
+{
+  "source": "experiment_records/p5/formal_r1.json",
+  "spec": "my_specs/object_pose.ttl",
+  "episodes": 50,
+  "both_in_bounds": 48,
+  "out_of_bounds": [
+    [
+      19,
+      "blue"
+    ],
+    [
+      35,
+      "pink"
+    ]
+  ],
+  "cell_min": {
+    "blue": 2,
+    "pink": 2
+  },
+  "cell_pairs_seen": 34,
+  "cell_pairs_once": 21,
+  "cell_pairs_twice_plus": 13,
+  "cell_pairs_possible": 81,
+  "distinct_starts": 50,
+  "complete_actions": 50,
+  "distinct_phase_timelines": 50,
+  "phase_frames": {
+    "hybrid": {
+      "frames": 48781,
+      "share": {
+        "above_blue": 0.238,
+        "descend": 0.1558,
+        "grasp": 0.0318,
+        "lift": 0.1568,
+        "carry": 0.2519,
+        "place": 0.0561,
+        "release": 0.0277,
+        "retreat": 0.082
+      }
+    },
+    "v5": {
+      "frames": 44935,
+      "share": {
+        "above_blue": 0.2583,
+        "descend": 0.1691,
+        "grasp": 0.0345,
+        "lift": 0.1702,
+        "carry": 0.1879,
+        "place": 0.0609,
+        "release": 0.03,
+        "retreat": 0.089
+      }
+    }
+  }
+}

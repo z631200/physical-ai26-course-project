@@ -1,0 +1,4 @@
+v5 {'n': 50, 'successes': 24, 'wilson95': [0.3479713528657805, 0.6148825510995538]} {'lift': 39, 'A': 38, 'D': 38, 'Z': 15, 'R': 16} Counter({'success': 24, 'aligned, failed': 14, 'not lifted': 11, 'lifted, never aligned': 1})
+t10 {'n': 50, 'successes': 26, 'wilson95': [0.3851174489004462, 0.6520286471342195]} {'lift': 36, 'A': 36, 'D': 36, 'Z': 11, 'R': 16} Counter({'success': 26, 'not lifted': 14, 'aligned, failed': 10})
+t10 {'matched': 50, 'both': 17, 'only_t10': 9, 'only_v5': 7, 'neither': 17, 'difference': 0.04, 'mcnemar_two_sided': 0.803619384765625, 'verdict': 'insufficient evidence'}
+PASS t-formal 100 rows 50 matched scenarios

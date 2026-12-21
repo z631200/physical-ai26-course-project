@@ -1,0 +1,28 @@
+checks ok: evaluator, rollout.py, display :1, seed 20261221 unused, sources, output dirs free
+NVIDIA GeForce RTX 5070 Ti, 14232 MiB
+disk free: 704G
+=== v5 (V5 056170) start 2026-12-20 14:35:37 run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/a/v5
+    [v5] screenshots: simulator window accepted
+=== v5 end 2026-12-20 15:08:54 rc=0 official=[20261220-143557.jsonl] shots=485
+[Evaluation] Final success rate: 0.400  [20/50]
+    official log ok: 50 episodes, 20 succeeded
+      covered: 9/9 sampled cells, 50/50 runs (100%)
+      success: 20/50 covered vs 0/0 not covered
+      covered: 9/9 sampled cells, 50/50 runs (100%)
+      success: 20/50 covered vs 0/0 not covered
+    In distribution (covered on every axis: object_pose): 50/50 runs (100%)
+    RESULT: the dataset covers every rollout run
+v5 validated 20 /50
+=== hybrid (Hybrid R1 056170) start 2026-12-20 15:08:57 run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/a/hybrid
+    [hybrid] screenshots: simulator window accepted
+=== hybrid end 2026-12-20 15:41:36 rc=0 official=[20261220-150916.jsonl] shots=477
+[Evaluation] Final success rate: 0.280  [14/50]
+    official log ok: 50 episodes, 14 succeeded
+      covered: 9/9 sampled cells, 50/50 runs (100%)
+      success: 14/50 covered vs 0/0 not covered
+      covered: 9/9 sampled cells, 50/50 runs (100%)
+      success: 14/50 covered vs 0/0 not covered
+    In distribution (covered on every axis: object_pose): 50/50 runs (100%)
+    RESULT: the dataset covers every rollout run
+hybrid validated 14 /50
+=== P5 runs finished 2026-12-20 15:41:38; next: python -I offline-checks/p5_check.py --stage a --seed 20261221

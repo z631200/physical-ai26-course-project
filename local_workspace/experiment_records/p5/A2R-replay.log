@@ -1,0 +1,13 @@
+PASS bounds, one-sample progress, reset and CLI
+attempt 1 old (progress, steps, holds) (265, 265, 0) revised (265, 265, 0)
+attempt 2 old (progress, steps, holds) (216, 228, 12) revised (216, 228, 12)
+attempt 3 old (progress, steps, holds) (245, 257, 12) revised (245, 257, 12)
+first eligible {'carry_step': 346, 'k': 193, 'left_mm': 0.03924533132054764, 'hand_past_mm': 0.884363, 'speed_mm': 0.0002249999999999648, 'xy_mm': 1.344274128701777, 'step_mm': 0.0010000000001397702, 'pullback_mm': 0.9999180000000001, 'peak_pullback_mm': 1.0}
+attempt 4 old (progress, steps, holds) (201, 400, 199) revised (207, 359, 152)
+attempt 5 old (progress, steps, holds) (199, 212, 13) revised (199, 212, 13)
+attempt 6 old (progress, steps, holds) (198, 233, 35) revised (198, 233, 35)
+attempt 7 old (progress, steps, holds) (291, 301, 10) revised (291, 301, 10)
+attempt 8 old (progress, steps, holds) (216, 216, 0) revised (216, 216, 0)
+attempt 9 old (progress, steps, holds) (290, 302, 12) revised (290, 302, 12)
+attempt 10 old (progress, steps, holds) (179, 179, 0) revised (179, 179, 0)
+PASS A2 hold replay and unchanged controls on two stub episodes. No inferred C2 or simulator result.

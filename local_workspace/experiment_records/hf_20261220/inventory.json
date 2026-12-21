@@ -1,0 +1,983 @@
+[
+  {
+    "id": "Alan-physical/cup-stacking-50",
+    "sha": "789c6c6412b3dcc170090e6145516fab7d6dde84",
+    "modified": "2026-12-19T15:56:21.000Z",
+    "status": "matched",
+    "episodes": 35,
+    "frames": 20825,
+    "fps": 60
+  },
+  {
+    "id": "DanielDo211/cup-stacking-master-v1",
+    "sha": "408e4d158aef99a9813fb383e5b2748d9493313b",
+    "modified": "2026-12-08T06:09:28.000Z",
+    "status": "matched",
+    "episodes": 64,
+    "frames": 38080,
+    "fps": 60
+  },
+  {
+    "id": "DanielDo211/cup-stacking-script-v6",
+    "sha": "3c66e0f512a8b4ae4c0c4e46efcfac5838642597",
+    "modified": "2026-12-08T05:06:55.000Z",
+    "status": "matched",
+    "episodes": 61,
+    "frames": 36295,
+    "fps": 60
+  },
+  {
+    "id": "DanielDo211/cup-stacking-script-v8",
+    "sha": "886e20486a463937b98a3b75bf081cb2cfe4b708",
+    "modified": "2026-12-09T01:39:33.000Z",
+    "status": "matched",
+    "episodes": 221,
+    "frames": 131495,
+    "fps": 60
+  },
+  {
+    "id": "DanielDo211/cup-stacking-script-v9-pilot",
+    "sha": "ecce7c1c2a129b557c397ec0c97b65d3d094352f",
+    "modified": "2026-12-11T03:59:05.000Z",
+    "status": "matched",
+    "episodes": 19,
+    "frames": 15675,
+    "fps": 60
+  },
+  {
+    "id": "DanielDo211/cup-stacking-v11-full",
+    "sha": "dc9b1862b09d2f54183c4f7cb75a82136256ab6f",
+    "modified": "2026-12-17T02:04:49.000Z",
+    "status": "matched",
+    "episodes": 417,
+    "frames": 304726,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 27159012,
+        "sha256": "cc7b5e536383b9edb7b7f3cbeed0c5ce79a57dcf54f0b222cb51fa16974bd041"
+      }
+    ]
+  },
+  {
+    "id": "DinoDitto/cup-stacking-r1",
+    "sha": "e821c19a3c500870cbed118c9ca61dec19b8a9ab",
+    "modified": "2026-12-18T14:52:47.000Z",
+    "status": "matched",
+    "episodes": 23,
+    "frames": 13685,
+    "fps": 60
+  },
+  {
+    "id": "DinoDitto/cup-stacking-r1r2",
+    "sha": "a8c9de8a17c19b1f0c1527effc5163e55f85c169",
+    "modified": "2026-12-18T11:12:10.000Z",
+    "status": "matched",
+    "episodes": 50,
+    "frames": 29750,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 3664888,
+        "sha256": "e34496a6c78f22bef52525fc33ba78341f46c62acab51f3e43efc08fdec7bc5c"
+      }
+    ]
+  },
+  {
+    "id": "DinoDitto/cup-stacking-r1r2r3a",
+    "sha": "954dde8a04e9f66f328e2b24fe0d8e8c43d6be53",
+    "modified": "2026-12-19T09:39:00.000Z",
+    "status": "matched",
+    "episodes": 88,
+    "frames": 52360,
+    "fps": 60
+  },
+  {
+    "id": "DinoDitto/cup-stacking-r1r2r3ab",
+    "sha": "99b73639e86325272db4138b78aa4806e8b19374",
+    "modified": "2026-12-19T09:39:07.000Z",
+    "status": "matched",
+    "episodes": 118,
+    "frames": 71280,
+    "fps": 60
+  },
+  {
+    "id": "DinoDitto/cup-stacking-r1r2r3abb2",
+    "sha": "eb966ef0c3bc91f650a8dbf8cbde0dd038cb68af",
+    "modified": "2026-12-19T14:48:38.000Z",
+    "status": "matched",
+    "episodes": 148,
+    "frames": 89600,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 9106538,
+        "sha256": "266469ccb7f9ead91e2b5e3764b41888092c4794c839797663c4d67b36ad0eaa"
+      }
+    ]
+  },
+  {
+    "id": "DinoDitto/cup-stacking-r1r2r3ac",
+    "sha": "78a7c4d64f6bbfe695963a858de6bc26cc2eb158",
+    "modified": "2026-12-19T09:40:23.000Z",
+    "status": "matched",
+    "episodes": 106,
+    "frames": 63070,
+    "fps": 60
+  },
+  {
+    "id": "DinoDitto/cup-stacking-r1r2r3ac2",
+    "sha": "42df138a62b8f6afcafeedbd00a82a449bc44ce8",
+    "modified": "2026-12-19T09:40:39.000Z",
+    "status": "matched",
+    "episodes": 125,
+    "frames": 74375,
+    "fps": 60
+  },
+  {
+    "id": "DinoDitto/cup-stacking-r2",
+    "sha": "64371f98737ed344e515e23c24538a2ec7c92931",
+    "modified": "2026-12-18T14:53:15.000Z",
+    "status": "matched",
+    "episodes": 27,
+    "frames": 16065,
+    "fps": 60
+  },
+  {
+    "id": "DinoDitto/cup-stacking-r3a",
+    "sha": "ae60260a0f10d5f50577ed4806de81871ffdd872",
+    "modified": "2026-12-19T09:38:21.000Z",
+    "status": "matched",
+    "episodes": 38,
+    "frames": 22610,
+    "fps": 60
+  },
+  {
+    "id": "DinoDitto/cup-stacking-r3b-hgdagger-it1",
+    "sha": "75354207636569802589caafc89d5fe05b30d785",
+    "modified": "2026-12-19T09:38:53.000Z",
+    "status": "matched",
+    "episodes": 30,
+    "frames": 18920,
+    "fps": 60
+  },
+  {
+    "id": "DinoDitto/cup-stacking-r3b-hgdagger-it2",
+    "sha": "e6b8e9286d4cab15fd28ddc4df114f8982dc1e6b",
+    "modified": "2026-12-19T14:48:32.000Z",
+    "status": "matched",
+    "episodes": 30,
+    "frames": 18320,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 2253787,
+        "sha256": "acaa145e5a9d5fde1caf10235bc267231f2094993491a7f925c1125b31cef2c2"
+      }
+    ]
+  },
+  {
+    "id": "DinoDitto/cup-stacking-r3c-smctrl",
+    "sha": "76d39012f5ae9334fe7a50df266210cb43be9643",
+    "modified": "2026-12-19T09:39:32.000Z",
+    "status": "matched",
+    "episodes": 18,
+    "frames": 10710,
+    "fps": 60
+  },
+  {
+    "id": "DinoDitto/cup-stacking-r3c2-smctrl",
+    "sha": "72927236c6206ccb2a65e8791fbd13d5b96dec90",
+    "modified": "2026-12-19T09:40:08.000Z",
+    "status": "matched",
+    "episodes": 19,
+    "frames": 11305,
+    "fps": 60
+  },
+  {
+    "id": "Jonathanlin/Cup_stacking",
+    "sha": "bb4d314dc833c02434885fdd75361d721dc8c3a2",
+    "modified": "2026-12-19T07:21:30.000Z",
+    "status": "no root info retrieved"
+  },
+  {
+    "id": "Jonathanlin/taica-cup-stacking-recovery-v1",
+    "sha": "f05bdb6b99d3e8dfcb1eb5c61599d645f0cbbb1c",
+    "modified": "2026-12-19T07:32:12.000Z",
+    "status": "matched",
+    "episodes": 76,
+    "frames": 46270,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 5115121,
+        "sha256": "32198c1303fb65041e81ae86379ff2402aebbd8048af83c970599f625957bae6"
+      }
+    ]
+  },
+  {
+    "id": "LunLi/cup_stacking_r3",
+    "sha": "39a271efa8a2b5b3c43b87cf35283be27f941e9a",
+    "modified": "2026-12-08T20:56:15.000Z",
+    "status": "matched",
+    "episodes": 284,
+    "frames": 170841,
+    "fps": 60
+  },
+  {
+    "id": "LunLi/cup_stacking_r4",
+    "sha": "3c110a264404522bd918ce6e308f3a608f241e95",
+    "modified": "2026-12-08T20:57:31.000Z",
+    "status": "matched",
+    "episodes": 398,
+    "frames": 242743,
+    "fps": 60
+  },
+  {
+    "id": "LunLi/cup_stacking_r4far",
+    "sha": "2bb067cd4b1717755277f0bd3a8e9bcae8afb8e5",
+    "modified": "2026-12-08T20:57:17.000Z",
+    "status": "matched",
+    "episodes": 114,
+    "frames": 71902,
+    "fps": 60
+  },
+  {
+    "id": "LunLi/cup_stacking_r7",
+    "sha": "9a73e41bf80cd897364c78e7e4d878f90e6b0255",
+    "modified": "2026-12-16T06:19:53.000Z",
+    "status": "matched",
+    "episodes": 1185,
+    "frames": 751987,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 64658470,
+        "sha256": "ab9ef9c69468c5e97205a1d918246cbe110a12ff012024136a04335b414c4854"
+      }
+    ]
+  },
+  {
+    "id": "Olaf12321/cup_stacking_iter1",
+    "sha": "5a45622ac80d8185df197bc1499776ea9dde9eca",
+    "modified": "2026-12-12T08:27:29.000Z",
+    "status": "matched",
+    "episodes": 112,
+    "frames": 66640,
+    "fps": 60
+  },
+  {
+    "id": "Physical-AI-G3-2026-Fall/cup_stacking_0",
+    "sha": "0ac086720254fefd73ba4be52335cf0ea414a715",
+    "modified": "2026-12-15T05:46:08.000Z",
+    "status": "matched",
+    "episodes": 81,
+    "frames": 48195,
+    "fps": 60
+  },
+  {
+    "id": "Physical-AI-G3-2026-Fall/cup_stacking_1",
+    "sha": "a67c267d927ca6ef4d2a31c4b4429e5ce46b069b",
+    "modified": "2026-12-15T05:53:08.000Z",
+    "status": "matched",
+    "episodes": 68,
+    "frames": 41630,
+    "fps": 60
+  },
+  {
+    "id": "Physical-AI-G3-2026-Fall/cup_stacking_2",
+    "sha": "741580ce878b534b00ef2583f3355d3281865cb9",
+    "modified": "2026-12-17T12:25:53.000Z",
+    "status": "matched",
+    "episodes": 150,
+    "frames": 116340,
+    "fps": 60
+  },
+  {
+    "id": "Physical-AI-G3-2026-Fall/cup_stacking_3",
+    "sha": "5bf0b8f79731f4e3262879b02eb3cacd1463cb40",
+    "modified": "2026-12-18T15:09:16.000Z",
+    "status": "matched",
+    "episodes": 121,
+    "frames": 101035,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 9890419,
+        "sha256": "d0d9f217c47eb374fea8fb12d49f70f6d64a076a9fc753447679ed1447187d1d"
+      }
+    ]
+  },
+  {
+    "id": "Physical-AI-G3-2026-Fall/cup_stacking_4A",
+    "sha": "72b4ed24f5349ec4c3253f1e91c28bb921e477f5",
+    "modified": "2026-12-19T05:54:49.000Z",
+    "status": "matched",
+    "episodes": 106,
+    "frames": 67303,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 7172459,
+        "sha256": "c6dd6c761685a8fc35d83a5ef7d8d9261f6751d3456efbd91847123b87d1cdff"
+      }
+    ]
+  },
+  {
+    "id": "PiXelManKao/cup_stacking_r4",
+    "sha": "98d9251532905dfabca7d3e5cc04ca92f1c2023a",
+    "modified": "2026-12-19T17:41:25.000Z",
+    "status": "matched",
+    "episodes": 9,
+    "frames": 6189,
+    "fps": 60
+  },
+  {
+    "id": "Qian0203/cup_stacking_r1",
+    "sha": "8e0a5049d54af6da9b132b89b2e0780ed8a719d8",
+    "modified": "2026-12-13T03:14:05.000Z",
+    "status": "matched",
+    "episodes": 125,
+    "frames": 74375,
+    "fps": 60
+  },
+  {
+    "id": "Qian0203/cup_stacking_r12",
+    "sha": "c151349df2ce1efc3e4158f07853f322551bed53",
+    "modified": "2026-12-15T20:09:35.000Z",
+    "status": "matched",
+    "episodes": 369,
+    "frames": 219555,
+    "fps": 60
+  },
+  {
+    "id": "Qian0203/cup_stacking_r123b",
+    "sha": "8d7522b03842839d0beb07cb2f014493c467840e",
+    "modified": "2026-12-16T18:01:09.000Z",
+    "status": "matched",
+    "episodes": 538,
+    "frames": 327468,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 28751739,
+        "sha256": "195082dae4398cb94cb3bbfac0b9ad796d6f05c82aef3b804241539c5dc0282b"
+      }
+    ]
+  },
+  {
+    "id": "Qian0203/cup_stacking_r3",
+    "sha": "8a0be84e5fa797f4632ab472241e52517770c8f0",
+    "modified": "2026-12-16T15:11:30.000Z",
+    "status": "matched",
+    "episodes": 169,
+    "frames": 107913,
+    "fps": 60
+  },
+  {
+    "id": "Raymond0330/cup_stacking_iter2",
+    "sha": "807daaba2547110d732870ba279e9cc955392179",
+    "modified": "2026-12-17T07:33:58.000Z",
+    "status": "matched",
+    "episodes": 402,
+    "frames": 311550,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 27670245,
+        "sha256": "30302569c48e288dc2dcca2b8c9f5577a8cd0679b085adce82b411d3b9c59aef"
+      }
+    ]
+  },
+  {
+    "id": "Raymond0330/cup_stacking_iter2a",
+    "sha": "e94c68b6646e26c0692e094e789a263d1bcb1e87",
+    "modified": "2026-12-16T12:27:59.000Z",
+    "status": "matched",
+    "episodes": 195,
+    "frames": 151125,
+    "fps": 60
+  },
+  {
+    "id": "Sunnyshineshow/cup-stacking-entry-v2",
+    "sha": "7db39277cc1620741aa8288bc4c8868bb584df4d",
+    "modified": "2026-12-17T11:13:55.000Z",
+    "status": "matched",
+    "episodes": 84,
+    "frames": 49980,
+    "fps": 60
+  },
+  {
+    "id": "YoyoWu/cup_stacking_v1",
+    "sha": "384eea449e202a542981eb4b300740b195ee5d2b",
+    "modified": "2026-12-06T07:16:51.000Z",
+    "status": "matched",
+    "episodes": 70,
+    "frames": 41650,
+    "fps": 60
+  },
+  {
+    "id": "YoyoWu/cup_stacking_v2",
+    "sha": "2d94c7c9293d1845c7caae49c8864384df46b659",
+    "modified": "2026-12-10T14:07:30.000Z",
+    "status": "matched",
+    "episodes": 105,
+    "frames": 62475,
+    "fps": 60
+  },
+  {
+    "id": "YoyoWu/cup_stacking_v3",
+    "sha": "e7d9b1d8fe1e977c32768219e209bf7bb7cda5e0",
+    "modified": "2026-12-14T05:14:31.000Z",
+    "status": "matched",
+    "episodes": 282,
+    "frames": 218550,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 26474448,
+        "sha256": "b0a803d35ebcc339b6ae83aa1fb41c1405665e55d83a257ccd628524c9ca0e8d"
+      }
+    ]
+  },
+  {
+    "id": "bincu008/cup_stacking_1",
+    "sha": "85046762c10a890e6a81c98ab49ecb111f317743",
+    "modified": "2026-12-12T10:20:42.000Z",
+    "status": "matched",
+    "episodes": 68,
+    "frames": 41630,
+    "fps": 60
+  },
+  {
+    "id": "daiyunwei1998/cup_stacking_r0",
+    "sha": "10174ac8e9fed890c4f18357ee91756f951f1189",
+    "modified": "2026-12-15T10:20:15.000Z",
+    "status": "matched",
+    "episodes": 38,
+    "frames": 22610,
+    "fps": 60
+  },
+  {
+    "id": "daiyunwei1998/cup_stacking_r1",
+    "sha": "0a88d7e7777784d762ac882a31afe2a902bc98f7",
+    "modified": "2026-12-15T12:29:46.000Z",
+    "status": "matched",
+    "episodes": 141,
+    "frames": 83895,
+    "fps": 60
+  },
+  {
+    "id": "faikur/cup-stacking-v1",
+    "sha": "c803a633325a3c59a7dd7989719ba561ed15b0bd",
+    "modified": "2026-12-17T15:06:28.000Z",
+    "status": "matched",
+    "episodes": 83,
+    "frames": 49385,
+    "fps": 60
+  },
+  {
+    "id": "faikur/cup-stacking-v2",
+    "sha": "81bf2900664d8d2092726a1a57e023426c981621",
+    "modified": "2026-12-18T12:37:51.000Z",
+    "status": "matched",
+    "episodes": 93,
+    "frames": 55335,
+    "fps": 60
+  },
+  {
+    "id": "faikur/cup-stacking-v2.1",
+    "sha": "9d82e50f07131141ed52038e7bfbf8b36674eb0d",
+    "modified": "2026-12-19T14:42:50.000Z",
+    "status": "matched",
+    "episodes": 193,
+    "frames": 114835,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 6101491,
+        "sha256": "35db24addd5df276293fbeb9aa1114602c0c4be939a2136805aa545ab0706632"
+      },
+      {
+        "path": "data/chunk-000/file-001.parquet",
+        "size": 744796,
+        "sha256": "4143b67f6d17cdfc2cae4d8ba6a49e36496f892421494d09dd022892e62e7b86"
+      },
+      {
+        "path": "data/chunk-000/file-002.parquet",
+        "size": 6947428,
+        "sha256": "09a5be4f0463e92b1fbb7c0e3f5dff92a3b433cdc2c5856427dc7b93b323aa00"
+      },
+      {
+        "path": "data/chunk-000/file-003.parquet",
+        "size": 372531,
+        "sha256": "7dd457246db78052aa8e76972cd0f6f62cb6a41fc04964dfd037f85049514f7a"
+      },
+      {
+        "path": "data/chunk-000/file-004.parquet",
+        "size": 78915,
+        "sha256": "0c1218af5ef4b579f1d1f727366f3f20e43135eb57c187d75eb1db81dd265cd1"
+      }
+    ]
+  },
+  {
+    "id": "ianFeng/cup_stacking_analysis",
+    "sha": "1f9dd6220a720f2b0ffe4653219a4342de1748f7",
+    "modified": "2026-12-14T11:40:12.000Z",
+    "status": "no root info retrieved"
+  },
+  {
+    "id": "ianFeng/cup_stacking_r1",
+    "sha": "322dfa9b180cb62135ef40987aec1577eb350b8c",
+    "modified": "2026-12-14T05:49:15.000Z",
+    "status": "matched",
+    "episodes": 41,
+    "frames": 24395,
+    "fps": 60
+  },
+  {
+    "id": "ianFeng/cup_stacking_r2",
+    "sha": "f1339183cb56163d7cf9de7b1d9f6c7474f3ef3d",
+    "modified": "2026-12-14T09:49:20.000Z",
+    "status": "matched",
+    "episodes": 63,
+    "frames": 37485,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 2446584,
+        "sha256": "4c5073278b3413d39758830e2b711a48942e06b655329ca281f48a070169efe4"
+      },
+      {
+        "path": "data/chunk-000/file-001.parquet",
+        "size": 2217743,
+        "sha256": "77200cbeaafea37cad9681f0b6520e37261ceb9beff7eb92891dd756e4002a6f"
+      }
+    ]
+  },
+  {
+    "id": "joewoo/cup-stacking-r1",
+    "sha": "c4da032aec52610c9ad0d77e332c76cd79b8433b",
+    "modified": "2026-12-15T14:04:37.000Z",
+    "status": "matched",
+    "episodes": 43,
+    "frames": 25585,
+    "fps": 60
+  },
+  {
+    "id": "joewoo/cup-stacking-r2",
+    "sha": "9f33d8dcafdf14ebd0558c28ad293716db3aa6d8",
+    "modified": "2026-12-15T14:05:37.000Z",
+    "status": "matched",
+    "episodes": 44,
+    "frames": 26180,
+    "fps": 60
+  },
+  {
+    "id": "joewoo/cup-stacking-r3",
+    "sha": "a4daae496688cf52cdeac36af7b82b5c0636bbdb",
+    "modified": "2026-12-15T14:07:09.000Z",
+    "status": "matched",
+    "episodes": 178,
+    "frames": 105910,
+    "fps": 60
+  },
+  {
+    "id": "joewoo/cup-stacking-r4-outer",
+    "sha": "1c192f112c8e9b21c7aee46981469aedde030729",
+    "modified": "2026-12-19T00:20:04.000Z",
+    "status": "matched",
+    "episodes": 208,
+    "frames": 123760,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 15406102,
+        "sha256": "4ff1734e35ef2d92c74ee061440f95f710f4868965bd9d72f95d1febe108e65f"
+      }
+    ]
+  },
+  {
+    "id": "juby0223/cupstacking_sm_v1",
+    "sha": "806fea3158b712c4d1aedd2055484a96e0682e4e",
+    "modified": "2026-12-07T08:15:55.000Z",
+    "status": "matched",
+    "episodes": 40,
+    "frames": 23800,
+    "fps": 60
+  },
+  {
+    "id": "juby0223/cupstacking_sm_v2",
+    "sha": "b314ba3b9d44f1ac846cc539091ae58bc5a953da",
+    "modified": "2026-12-09T11:20:54.000Z",
+    "status": "matched",
+    "episodes": 140,
+    "frames": 83300,
+    "fps": 60
+  },
+  {
+    "id": "juby0223/cupstacking_sm_v3",
+    "sha": "f6cab2885a981163f0ccb8610b532fb695c0bb96",
+    "modified": "2026-12-12T02:22:28.000Z",
+    "status": "matched",
+    "episodes": 217,
+    "frames": 129115,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 10283041,
+        "sha256": "1daf215dca13ce216e5d6d50505522567efdc46e7be1152fa0de713afdec3b54"
+      },
+      {
+        "path": "data/chunk-000/file-001.parquet",
+        "size": 3824354,
+        "sha256": "61cc7a5f8cce7b0ea370afed9c925bb989b93979c3832d4a44ada73182160e14"
+      },
+      {
+        "path": "data/chunk-000/file-002.parquet",
+        "size": 1842772,
+        "sha256": "c731e524768f6c407a85534abac54e2d242ade28d693cf10311bec0fd5cacd86"
+      }
+    ]
+  },
+  {
+    "id": "kantipTH/physical-ai26-cup-baseline",
+    "sha": "7940a0aa6c9de8754ef2dffad39a2977aad7605b",
+    "modified": "2026-12-04T14:57:50.000Z",
+    "status": "matched",
+    "episodes": 37,
+    "frames": 22015,
+    "fps": 60
+  },
+  {
+    "id": "kantipTH/physical-ai26-cup-baseline-50",
+    "sha": "ad5e5435e014ef2ab0b0fa86a6a78f108e563a2a",
+    "modified": "2026-12-08T13:53:16.000Z",
+    "status": "matched",
+    "episodes": 50,
+    "frames": 34933,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 3936443,
+        "sha256": "a39ebc2bf43529f6a6af65800a855ac29e7d590e2475248809e77a80bd3a5533"
+      }
+    ]
+  },
+  {
+    "id": "kantipTH/physical-ai26-cup-broader",
+    "sha": "dbb2beac40a1494ff39e1bb0c9064402f1c604dd",
+    "modified": "2026-12-04T14:57:52.000Z",
+    "status": "matched",
+    "episodes": 26,
+    "frames": 15470,
+    "fps": 60
+  },
+  {
+    "id": "kantipTH/physical-ai26-cup-broader-50",
+    "sha": "5093dea5f046ea89b9b3b52310b4eb9b5277f29b",
+    "modified": "2026-12-08T13:53:49.000Z",
+    "status": "matched",
+    "episodes": 50,
+    "frames": 42822,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 4327915,
+        "sha256": "b7ccb04598ae344cbbbf275656336340ee92fce8db0f802ead5e841839b6dfab"
+      }
+    ]
+  },
+  {
+    "id": "kantipTH/physical-ai26-cup-random-50-1",
+    "sha": "c3302bd4ba4b5f8a37ca6c1048fc6ffac2f4f132",
+    "modified": "2026-12-12T08:06:43.000Z",
+    "status": "matched",
+    "episodes": 50,
+    "frames": 29750,
+    "fps": 60
+  },
+  {
+    "id": "kantipTH/physical-ai26-cup-random-50-2",
+    "sha": "46ff261d6d9aeaf2bc0e2bc81f51a83bfd882c46",
+    "modified": "2026-12-12T08:08:17.000Z",
+    "status": "matched",
+    "episodes": 50,
+    "frames": 29750,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 3634679,
+        "sha256": "a0b0d2823e5e7c1bb205381043dffdd9816a781a287ed70c8e64caa9222dc96c"
+      }
+    ]
+  },
+  {
+    "id": "kantipTH/physical-ai26-cup-random-50-3",
+    "sha": "e6a29b8961851284456e4f84fe6fbf0eee447a97",
+    "modified": "2026-12-12T08:10:06.000Z",
+    "status": "matched",
+    "episodes": 50,
+    "frames": 29750,
+    "fps": 60
+  },
+  {
+    "id": "kantipTH/physical-ai26-cup-targeted-50-1",
+    "sha": "29ef641dd151c4df6a810337af80c727c2e6201b",
+    "modified": "2026-12-12T08:07:42.000Z",
+    "status": "matched",
+    "episodes": 50,
+    "frames": 29750,
+    "fps": 60
+  },
+  {
+    "id": "kantipTH/physical-ai26-cup-targeted-50-2",
+    "sha": "18721cedb665f32038495a627bec6b695975327f",
+    "modified": "2026-12-12T08:09:24.000Z",
+    "status": "matched",
+    "episodes": 50,
+    "frames": 29750,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 3638939,
+        "sha256": "cb0460145089afb1cbafecc97cda53b749f8e315b680e6f8f9bdadcfee360689"
+      }
+    ]
+  },
+  {
+    "id": "kantipTH/physical-ai26-cup-targeted-50-3",
+    "sha": "8b542ca295656fbfd6110232f9a20fa0ded8a08f",
+    "modified": "2026-12-12T08:11:02.000Z",
+    "status": "matched",
+    "episodes": 50,
+    "frames": 29750,
+    "fps": 60
+  },
+  {
+    "id": "leolin65/cup-stacking-b2-balanced",
+    "sha": "5e41280ed14831ac9c68f1d6f8d42fadfa322ef4",
+    "modified": "2026-12-19T10:59:00.000Z",
+    "status": "matched",
+    "episodes": 500,
+    "frames": 297500,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 26424502,
+        "sha256": "32466e62575919af5e72e6e453b904b297ce643d591b92d30975b3424a03017d"
+      }
+    ]
+  },
+  {
+    "id": "leolin65/cup-stacking-r3-outer2x",
+    "sha": "6124590282c1f8ff9434cdd5996e5414a18a79eb",
+    "modified": "2026-12-17T15:08:42.000Z",
+    "status": "matched",
+    "episodes": 242,
+    "frames": 143990,
+    "fps": 60
+  },
+  {
+    "id": "leolin65/cup-stacking-r3outer2x-r4",
+    "sha": "4e3ee581e777404d351581eea69a2c3b6f4f227a",
+    "modified": "2026-12-19T03:11:57.000Z",
+    "status": "matched",
+    "episodes": 450,
+    "frames": 267750,
+    "fps": 60
+  },
+  {
+    "id": "leolin65/cup-stacking-r3r4",
+    "sha": "5cdf84509bd5bf9155496834da482b856b327d72",
+    "modified": "2026-12-19T01:33:27.000Z",
+    "status": "matched",
+    "episodes": 386,
+    "frames": 229670,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 20957706,
+        "sha256": "b167dd979910d035d1e8c64f6a2d8e0a7b88fc08f87d7e3516759f78dbe10dcd"
+      }
+    ]
+  },
+  {
+    "id": "ling1126/cup_stacking_iter2b_p1",
+    "sha": "e1b7095201c2ecdbc223294944d07a3ca720582e",
+    "modified": "2026-12-17T04:38:55.000Z",
+    "status": "matched",
+    "episodes": 71,
+    "frames": 55025,
+    "fps": 60
+  },
+  {
+    "id": "ling1126/cup_stacking_iter2b_p2",
+    "sha": "8805ddfbf3bbe46646dcfbcb076236ecbac8c12c",
+    "modified": "2026-12-17T04:43:13.000Z",
+    "status": "matched",
+    "episodes": 66,
+    "frames": 51150,
+    "fps": 60
+  },
+  {
+    "id": "ling1126/cup_stacking_iter2b_p3",
+    "sha": "a2ae5613b8014b941a776bb54b01ee1edb06ec81",
+    "modified": "2026-12-17T04:47:49.000Z",
+    "status": "matched",
+    "episodes": 70,
+    "frames": 54250,
+    "fps": 60
+  },
+  {
+    "id": "luikdb/cup-stacking-demos",
+    "sha": "1e4808fc25e0b6b09c58c139ab3db0b58918cf05",
+    "modified": "2026-12-16T07:55:44.000Z",
+    "status": "matched",
+    "episodes": 70,
+    "frames": 41650,
+    "fps": 60
+  },
+  {
+    "id": "luikdb/cup-stacking-v2",
+    "sha": "7f0c9bab2bd6450d6734a881be32f1a80e7e08fc",
+    "modified": "2026-12-17T11:48:20.000Z",
+    "status": "matched",
+    "episodes": 171,
+    "frames": 101745,
+    "fps": 60
+  },
+  {
+    "id": "peggychentw/cup_stacking_v1",
+    "sha": "984155e781d9e01cdc2d6b30105a40621317e96b",
+    "modified": "2026-11-09T15:05:04.000Z",
+    "status": "30 Hz, no cup positions",
+    "episodes": 100,
+    "frames": 46133,
+    "fps": 30
+  },
+  {
+    "id": "physicalai26-123/cup_stacking_v1",
+    "sha": "1d19bda8fb91e46ce64b9a363cd291836fb88ac7",
+    "modified": "2026-12-18T10:05:16.000Z",
+    "status": "matched",
+    "episodes": 50,
+    "frames": 29750,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 3678883,
+        "sha256": "abf9e5fc4f89d902dbd29414d5a5d71009a6541e2de6683f4aa53bca38737263"
+      }
+    ]
+  },
+  {
+    "id": "physicalai26-123/cup_stacking_v2",
+    "sha": "9b7285e36b3546d4ebecde7e6280bc3fdd2c32b9",
+    "modified": "2026-12-18T10:05:34.000Z",
+    "status": "matched",
+    "episodes": 24,
+    "frames": 14280,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 1764583,
+        "sha256": "dc32ef2f8be5d62e980003fe668b4446a2a8d8c039a4f81fbdb65e8341155707"
+      }
+    ]
+  },
+  {
+    "id": "stevenchen0405/cup-stacking-c6-iter1",
+    "sha": "4ab1363ef0c6c7431f21254b437eae36ff7d2385",
+    "modified": "2026-12-16T15:55:47.000Z",
+    "status": "no root info retrieved"
+  },
+  {
+    "id": "stevenchen0405/cup-stacking-c6-iter2",
+    "sha": "62e9d53803911b7b0b84553c1e380a65504032cb",
+    "modified": "2026-12-19T05:24:47.000Z",
+    "status": "no root info retrieved"
+  },
+  {
+    "id": "sys43115/cup_stacking_0",
+    "sha": "50e9b9b347f8a6ec8e55d88fa851df7be702e63d",
+    "modified": "2026-12-12T14:06:11.000Z",
+    "status": "matched",
+    "episodes": 81,
+    "frames": 48195,
+    "fps": 60
+  },
+  {
+    "id": "tmu-physicalai26/cup-stacking-pilot-1214-2040",
+    "sha": "8f73581aea897bb4b1e4710088d7287c754944f7",
+    "modified": "2026-12-15T02:35:13.000Z",
+    "status": "matched",
+    "episodes": 1,
+    "frames": 595,
+    "fps": 60
+  },
+  {
+    "id": "tmu-physicalai26/cup-stacking-pilot-1214-2056",
+    "sha": "81b79ba834f467f8ac6ff052d34d36693c6d49c3",
+    "modified": "2026-12-15T02:36:28.000Z",
+    "status": "matched",
+    "episodes": 9,
+    "frames": 5355,
+    "fps": 60
+  },
+  {
+    "id": "tmu-physicalai26/cup-stacking-r1",
+    "sha": "5b670910d324f2ab3815049138b17c9b635be81d",
+    "modified": "2026-12-15T02:25:28.000Z",
+    "status": "matched",
+    "episodes": 149,
+    "frames": 88655,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 11008877,
+        "sha256": "d4bf2f964bc08db50d09a88cc8cc1dfd96b8e39b602554a4cc0387bc8de0347b"
+      }
+    ]
+  },
+  {
+    "id": "tmu-physicalai26/cup-stacking-r2",
+    "sha": "bf845344bf7512d236c35211f14d250185d58f94",
+    "modified": "2026-12-17T14:50:57.000Z",
+    "status": "matched",
+    "episodes": 27,
+    "frames": 16065,
+    "fps": 60,
+    "files": [
+      {
+        "path": "data/chunk-000/file-000.parquet",
+        "size": 2002278,
+        "sha256": "9cc1214ea6143f2c857585d74a1367862ff0aefcc70bedc9fc8df14f553cad05"
+      }
+    ]
+  }
+]

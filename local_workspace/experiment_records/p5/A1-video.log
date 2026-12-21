@@ -1,0 +1,4 @@
+/home/cheng/桌面/phyai_team/physical-ai26-course-project/datasets/local/cup_v5_eval
+PASS V5 episodes=50 frames per camera=44935 samples=300
+{'camera': 'observation.images.front', 'episode': 0, 'frame': 0, 'rgb_mean': [149.15, 129.8, 103.97]}
+{'camera': 'observation.images.wrist', 'episode': 49, 'frame': 880, 'rgb_mean': [117.35, 97.33, 78.05]}

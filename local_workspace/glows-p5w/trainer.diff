@@ -1,0 +1,34 @@
+--- lerobot_train.py
++++ train_weighted.py
+@@ -338,19 +338,10 @@
+         logging.info(f"{num_learnable_params=} ({format_big_number(num_learnable_params)})")
+         logging.info(f"{num_total_params=} ({format_big_number(num_total_params)})")
+ 
+-    # create dataloader for offline training
+-    if hasattr(cfg.policy, "drop_n_last_frames"):
+-        shuffle = False
+-        sampler = EpisodeAwareSampler(
+-            dataset.meta.episodes["dataset_from_index"],
+-            dataset.meta.episodes["dataset_to_index"],
+-            episode_indices_to_use=dataset.episodes,
+-            drop_n_last_frames=cfg.policy.drop_n_last_frames,
+-            shuffle=True,
+-        )
+-    else:
+-        shuffle = True
+-        sampler = None
++    # P5-W modification: use the frozen per-episode phase quotas.
++    from phase_sampler import PhaseSchedule
++    sampler = PhaseSchedule(dataset, cfg, accelerator.num_processes, step)
++    shuffle = False
+ 
+     dataloader = torch.utils.data.DataLoader(
+         dataset,
+@@ -407,6 +398,7 @@
+     for _ in range(step, cfg.steps):
+         start_time = time.perf_counter()
+         batch = next(dl_iter)
++        sampler.observe(batch)
+         batch = preprocessor(batch)
+         train_tracker.dataloading_s = time.perf_counter() - start_time
+ 

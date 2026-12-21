@@ -1,0 +1,6 @@
+v5 validated 18 /50
+hybrid validated 14 /50
+weighted validated 12 /50
+weighted_vs_hybrid {'success': {'matched': 50, 'both': 5, 'only_weighted': 7, 'only_hybrid': 9, 'neither': 29, 'difference': -0.04, 'mcnemar_two_sided': 0.803619384765625, 'verdict': 'insufficient evidence'}, 'lift': {'matched': 50, 'both': 17, 'only_weighted': 7, 'only_hybrid': 4, 'neither': 22, 'difference': 0.06, 'mcnemar_two_sided': 0.548828125, 'verdict': 'insufficient evidence'}}
+weighted_vs_v5 {'success': {'matched': 50, 'both': 4, 'only_weighted': 8, 'only_v5': 14, 'neither': 24, 'difference': -0.12, 'mcnemar_two_sided': 0.28627872467041016, 'verdict': 'insufficient evidence'}, 'lift': {'matched': 50, 'both': 22, 'only_weighted': 2, 'only_v5': 12, 'neither': 14, 'difference': -0.2, 'mcnemar_two_sided': 0.012939453125, 'verdict': 'supports v5 better'}}
+hybrid_vs_v5 {'success': {'matched': 50, 'both': 11, 'only_hybrid': 3, 'only_v5': 7, 'neither': 29, 'difference': -0.08, 'mcnemar_two_sided': 0.34375, 'verdict': 'insufficient evidence'}, 'lift': {'matched': 50, 'both': 19, 'only_hybrid': 2, 'only_v5': 15, 'neither': 14, 'difference': -0.26, 'mcnemar_two_sided': 0.002349853515625, 'verdict': 'supports v5 better'}}

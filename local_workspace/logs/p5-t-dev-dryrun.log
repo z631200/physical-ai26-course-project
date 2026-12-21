@@ -1,0 +1,23 @@
+checks ok: evaluator, rollout.py, display :1, seed 20261225 unused, sources, output dirs free
+NVIDIA GeForce RTX 5070 Ti, 14370 MiB
+disk free: 695G
+[dry-run] v5 (V5 056170): source /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/train/cup_v5_eval/checkpoints/056170/pretrained_model
+[dry-run]   sha ok 963cbf4ed7aa; run dir /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/t-dev/v5
+[dry-run]   config n_action_steps 100 chunk 100 temporal_ensemble_coeff None
+[dry-run]   (cd /home/cheng/桌面/phyai_team/physical-ai26-course-project; source /home/cheng/桌面/phyai_team/activate-sim.sh; python -u ../rollout-p5w.py --diag-out /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/t-dev/v5/diag.jsonl --task=eval/cup_stacking_eval.py --policy_type=lerobot-act --policy_checkpoint_path=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/t-dev/v5/pretrained_model --device=cuda --enable_cameras --eval_rounds=20 --seed=20261225 --num_envs=1 --policy_action_horizon=100 --episode_length_s=20)
+[dry-run]   shots: front + wrist every 100 steps
+[dry-run] t10 (T10 112340): source /home/cheng/桌面/phyai_team/glows-results/p5t/physical-ai26-course-project/outputs/train/cup_p5t_r1/checkpoints/112340/pretrained_model
+[dry-run]   sha ok a1b4aa1f840a; run dir /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/t-dev/t10
+[dry-run]   config n_action_steps 100 chunk 100 temporal_ensemble_coeff None
+[dry-run]   (cd /home/cheng/桌面/phyai_team/physical-ai26-course-project; source /home/cheng/桌面/phyai_team/activate-sim.sh; python -u ../rollout-p5w.py --diag-out /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/t-dev/t10/diag.jsonl --task=eval/cup_stacking_eval.py --policy_type=lerobot-act --policy_checkpoint_path=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/t-dev/t10/pretrained_model --device=cuda --enable_cameras --eval_rounds=20 --seed=20261225 --num_envs=1 --policy_action_horizon=100 --episode_length_s=20)
+[dry-run]   shots: front + wrist every 100 steps
+[dry-run] t15 (T15 168510): source /home/cheng/桌面/phyai_team/glows-results/p5t/physical-ai26-course-project/outputs/train/cup_p5t_r1/checkpoints/168510/pretrained_model
+[dry-run]   sha ok f21ef295e33e; run dir /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/t-dev/t15
+[dry-run]   config n_action_steps 100 chunk 100 temporal_ensemble_coeff None
+[dry-run]   (cd /home/cheng/桌面/phyai_team/physical-ai26-course-project; source /home/cheng/桌面/phyai_team/activate-sim.sh; python -u ../rollout-p5w.py --diag-out /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/t-dev/t15/diag.jsonl --task=eval/cup_stacking_eval.py --policy_type=lerobot-act --policy_checkpoint_path=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/t-dev/t15/pretrained_model --device=cuda --enable_cameras --eval_rounds=20 --seed=20261225 --num_envs=1 --policy_action_horizon=100 --episode_length_s=20)
+[dry-run]   shots: front + wrist every 100 steps
+[dry-run] t20 (T20 224680): source /home/cheng/桌面/phyai_team/glows-results/p5t/physical-ai26-course-project/outputs/train/cup_p5t_r1/checkpoints/224680/pretrained_model
+[dry-run]   sha ok 189a09d209c9; run dir /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/t-dev/t20
+[dry-run]   config n_action_steps 100 chunk 100 temporal_ensemble_coeff None
+[dry-run]   (cd /home/cheng/桌面/phyai_team/physical-ai26-course-project; source /home/cheng/桌面/phyai_team/activate-sim.sh; python -u ../rollout-p5w.py --diag-out /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/t-dev/t20/diag.jsonl --task=eval/cup_stacking_eval.py --policy_type=lerobot-act --policy_checkpoint_path=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/t-dev/t20/pretrained_model --device=cuda --enable_cameras --eval_rounds=20 --seed=20261225 --num_envs=1 --policy_action_horizon=100 --episode_length_s=20)
+[dry-run]   shots: front + wrist every 100 steps

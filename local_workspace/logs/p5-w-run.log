@@ -1,0 +1,37 @@
+checks ok: evaluator, rollout.py, display :1, seed 20261224 unused, sources, output dirs free
+NVIDIA GeForce RTX 5070 Ti, 14314 MiB
+disk free: 699G
+=== v5 (V5 056170) start 2026-12-20 17:19:20 run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/w/v5
+=== v5 end 2026-12-20 17:52:33 rc=0 official=[20261220-171939.jsonl] shots=538
+[Evaluation] Final success rate: 0.360  [18/50]
+    official log ok: 50 episodes, 18 succeeded
+      covered: 9/9 sampled cells, 50/50 runs (100%)
+      success: 18/50 covered vs 0/0 not covered
+      covered: 9/9 sampled cells, 50/50 runs (100%)
+      success: 18/50 covered vs 0/0 not covered
+    In distribution (covered on every axis: object_pose): 50/50 runs (100%)
+    RESULT: the dataset covers every rollout run
+v5 validated 18 /50
+=== hybrid (Hybrid R1 056170) start 2026-12-20 17:52:35 run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/w/hybrid
+=== hybrid end 2026-12-20 18:25:34 rc=0 official=[20261220-175254.jsonl] shots=559
+[Evaluation] Final success rate: 0.280  [14/50]
+    official log ok: 50 episodes, 14 succeeded
+      covered: 9/9 sampled cells, 50/50 runs (100%)
+      success: 14/50 covered vs 0/0 not covered
+      covered: 9/9 sampled cells, 50/50 runs (100%)
+      success: 14/50 covered vs 0/0 not covered
+    In distribution (covered on every axis: object_pose): 50/50 runs (100%)
+    RESULT: the dataset covers every rollout run
+hybrid validated 14 /50
+=== weighted (Weighted Hybrid 056170) start 2026-12-20 18:25:37 run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/w/weighted
+=== weighted end 2026-12-20 18:59:52 rc=0 official=[20261220-182554.jsonl] shots=560
+[Evaluation] Final success rate: 0.240  [12/50]
+    official log ok: 50 episodes, 12 succeeded
+      covered: 9/9 sampled cells, 50/50 runs (100%)
+      success: 12/50 covered vs 0/0 not covered
+      covered: 9/9 sampled cells, 50/50 runs (100%)
+      success: 12/50 covered vs 0/0 not covered
+    In distribution (covered on every axis: object_pose): 50/50 runs (100%)
+    RESULT: the dataset covers every rollout run
+weighted validated 12 /50
+=== P5 runs finished 2026-12-20 18:59:54; next: python -I offline-checks/p5w_check.py --stage w --seed 20261224

@@ -1,0 +1,46 @@
+p5t.tar: OK
+physical-ai26-course-project/datasets/local/cup_v5_eval/data/chunk-000/file-000.parquet: OK
+physical-ai26-course-project/datasets/local/cup_v5_eval/meta/episodes/chunk-000/file-000.parquet: OK
+physical-ai26-course-project/datasets/local/cup_v5_eval/meta/info.json: OK
+physical-ai26-course-project/datasets/local/cup_v5_eval/meta/stats.json: OK
+physical-ai26-course-project/datasets/local/cup_v5_eval/meta/tasks.parquet: OK
+physical-ai26-course-project/datasets/local/cup_v5_eval/videos/observation.images.front/chunk-000/file-000.mp4: OK
+physical-ai26-course-project/datasets/local/cup_v5_eval/videos/observation.images.front/chunk-000/file-001.mp4: OK
+physical-ai26-course-project/datasets/local/cup_v5_eval/videos/observation.images.wrist/chunk-000/file-000.mp4: OK
+physical-ai26-course-project/datasets/local/cup_v5_eval/videos/observation.images.wrist/chunk-000/file-001.mp4: OK
+physical-ai26-course-project/outputs/train/cup_v5_eval/checkpoints/056170/pretrained_model/config.json: OK
+physical-ai26-course-project/outputs/train/cup_v5_eval/checkpoints/056170/pretrained_model/model.safetensors: OK
+physical-ai26-course-project/outputs/train/cup_v5_eval/checkpoints/056170/pretrained_model/policy_postprocessor.json: OK
+physical-ai26-course-project/outputs/train/cup_v5_eval/checkpoints/056170/pretrained_model/policy_postprocessor_step_0_unnormalizer_processor.safetensors: OK
+physical-ai26-course-project/outputs/train/cup_v5_eval/checkpoints/056170/pretrained_model/policy_preprocessor.json: OK
+physical-ai26-course-project/outputs/train/cup_v5_eval/checkpoints/056170/pretrained_model/policy_preprocessor_step_3_normalizer_processor.safetensors: OK
+physical-ai26-course-project/outputs/train/cup_v5_eval/checkpoints/056170/pretrained_model/train_config.json: OK
+physical-ai26-course-project/outputs/train/cup_v5_eval/checkpoints/056170/training_state/optimizer_param_groups.json: OK
+physical-ai26-course-project/outputs/train/cup_v5_eval/checkpoints/056170/training_state/optimizer_state.safetensors: OK
+physical-ai26-course-project/outputs/train/cup_v5_eval/checkpoints/056170/training_state/rng_state.safetensors: OK
+physical-ai26-course-project/outputs/train/cup_v5_eval/checkpoints/056170/training_state/training_step.json: OK
+run-t.sh: OK
+resume.py: OK
+verify-t.py: OK
+torch/hub/checkpoints/resnet18-f37072fd.pth: OK
+python -u ../resume.py fit --config_path=outputs/train/cup_v5_eval/checkpoints/056170/pretrained_model/train_config.json --resume=true --output_dir=outputs/train/cup_p5t_r1 --job_name=cup_p5t_r1 --steps=224680 --save_freq=56170 --log_freq=500 
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+CONFIG PASS outputs/train/cup_p5t_r1 224680 56170 500
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+CONFIG PASS outputs/train/p5t_smoke 56190 56190 5
+python -u ../resume.py fit --config_path=outputs/train/cup_v5_eval/checkpoints/056170/pretrained_model/train_config.json --resume=true --output_dir=outputs/train/cup_p5t_r1 --job_name=cup_p5t_r1 --steps=224680 --save_freq=56170 --log_freq=500 
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+CONFIG PASS outputs/train/cup_p5t_r1 224680 56170 500
+Loading weights from local directory
+RESTORE PASS step=56170 AdamW=153 rng= ['np_rng_cached_gaussian', 'np_rng_has_gauss', 'np_rng_state_index', 'np_rng_state_values', 'py_rng_state', 'py_rng_version', 'torch_rng_state']
+INFERENCE PASS cpu 0 (1, 100, 8)
+INFERENCE PASS cpu 25 (1, 100, 8)
+INFERENCE PASS cpu 49 (1, 100, 8)
+OFFLINE CHECK PASS 2.7.0+cu128 0.4.4
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+CONFIG PASS outputs/train/p5t_smoke 56190 56190 5
+PACKAGE PASS, no training outputs

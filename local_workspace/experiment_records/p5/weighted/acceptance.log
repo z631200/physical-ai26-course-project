@@ -1,0 +1,7 @@
+p5w.tar: OK
+Training adapter prepared 80c3b63f0cba382062383143d142f822a1a235ad557432fe56deefaeffd8e7dc
+python -u ../train_weighted.py --dataset.repo_id=local/cup_p5a_hybrid_r1 --dataset.root=datasets/local/cup_p5a_hybrid_r1 --policy.type=act --policy.device=cuda --policy.chunk_size=100 --policy.n_action_steps=100 --policy.optimizer_lr=1e-5 --policy.optimizer_lr_backbone=1e-5 --dataset.image_transforms.enable=false --policy.push_to_hub=false --wandb.enable=false --seed=123 --batch_size=4 --num_workers=4 --steps=56170 --save_freq=11234 --log_freq=500 --output_dir=outputs/train/cup_p5w_r1 --job_name=cup_p5w_r1
+Training adapter prepared 80c3b63f0cba382062383143d142f822a1a235ad557432fe56deefaeffd8e7dc
+P5W verified starts=224680 phase_counts=[58042, 38000, 7750, 38236, 42215, 13686, 6750, 20001]
+P5W verified starts=80 phase_counts=[24, 16, 2, 13, 15, 2, 5, 3]
+{"status": "PASS", "frames": 48781, "episodes": 50, "starts": 224680, "distinct": 48714, "original": [11608, 7600, 1550, 7647, 12289, 2737, 1350, 4000], "target": [11608, 7600, 1550, 7647, 8443, 2737, 1350, 4000], "actual": [58042, 38000, 7750, 38236, 42215, 13686, 6750, 20001], "prefix_share": 0.6321345914189069, "carry_share": 0.18788944276304076, "decoded_starts": 80, "checked_episode_ends": 3, "resume_offsets": 4, "corrupt_order_rejected": true}

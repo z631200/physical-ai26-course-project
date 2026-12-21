@@ -1,0 +1,8 @@
+PASS CLI defaults, official/v2-v7, P2 V78, P5-A 10/50, 5 invalid combinations
+PASS P2 V7.8-C2 header, H=4 dec=150 Ki=0.10 tail=0.03
+PASS torch.float32 V5 off=914 steps, hybrid=983 exact actions and timing, phases=[232, 152, 31, 153, 254, 54, 27, 80], boundary mm=[0.000954, 1.000047]
+PASS torch.float64 V5 off=866 steps, hybrid=918 exact actions and timing, phases=[232, 153, 31, 153, 187, 54, 27, 81], boundary mm=[0.00063, 1.0]
+PASS consecutive resets, zero/0.5 mm, 400-step cap, missing readings, held guard, vh/da, 3-step C2
+PASS archive reader V5=50/44935 frames, V78 saved=36/50, 36 matched by attempt, reset/first frame/light/task
+PASS rejected corrupted task, light and first position
+A1 PASS (offline only; no P5 recordings)

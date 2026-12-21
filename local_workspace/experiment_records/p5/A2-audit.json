@@ -1,0 +1,1819 @@
+{
+  "dataset": "/tmp/phyai-p5a.elHLbXS5/lerobot/local/p5a_trial",
+  "episodes": [
+    {
+      "attempt": 1,
+      "prefix_steps": 579,
+      "pre_carry_log_equal": true,
+      "carry_hand_peak_mm": -0.2211,
+      "carry_command_violated": false,
+      "warnings": [],
+      "place_distance_mm": 2.8127,
+      "over3": false,
+      "p5a": {
+        "reset": {
+          "blue": [
+            8.8697,
+            6.4971,
+            1.0
+          ],
+          "pink": [
+            9.1817,
+            6.5412,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 503,
+        "carry_peak_mm": -0.2244,
+        "crossings": 0,
+        "before_place_mm": 2.8098,
+        "after_place_mm": 3.1655,
+        "gripper": [
+          [
+            "close",
+            396,
+            0.0715
+          ],
+          [
+            "open",
+            916,
+            0.0598
+          ]
+        ],
+        "min_closed_width": 0.0503,
+        "steps": 1022,
+        "seconds": 17.033333333333335,
+        "wall_seconds": 59.690469920002215,
+        "phase_steps": [
+          243,
+          152,
+          31,
+          153,
+          281,
+          55,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": "saved",
+        "warnings": [],
+        "over_3mm": false
+      },
+      "v5": {
+        "reset": {
+          "blue": [
+            8.8697,
+            6.4971,
+            1.0
+          ],
+          "pink": [
+            9.1817,
+            6.5412,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 503,
+        "carry_peak_mm": 8.2219,
+        "crossings": 1,
+        "before_place_mm": 5.3272,
+        "after_place_mm": 1.5421,
+        "gripper": [
+          [
+            "close",
+            396,
+            0.0715
+          ],
+          [
+            "open",
+            850,
+            0.0598
+          ]
+        ],
+        "min_closed_width": 0.0504,
+        "steps": 956,
+        "seconds": 15.933333333333334,
+        "wall_seconds": null,
+        "phase_steps": [
+          243,
+          152,
+          31,
+          153,
+          215,
+          55,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": null,
+        "warnings": null,
+        "over_3mm": null
+      },
+      "action_equal": true,
+      "action_maxdiff": 0.0,
+      "observation.state_equal": true,
+      "observation.state_maxdiff": 0.0
+    },
+    {
+      "attempt": 2,
+      "prefix_steps": 565,
+      "pre_carry_log_equal": true,
+      "carry_hand_peak_mm": 0.3344,
+      "carry_command_violated": false,
+      "warnings": [
+        "overshoot phase 5: ref 0.0 mm, hand 0.3344 mm"
+      ],
+      "place_distance_mm": 2.4301,
+      "over3": false,
+      "p5a": {
+        "reset": {
+          "blue": [
+            8.9803,
+            6.4876,
+            1.0
+          ],
+          "pink": [
+            9.1854,
+            6.3992,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 488,
+        "carry_peak_mm": 0.3255,
+        "crossings": 2,
+        "before_place_mm": 2.433,
+        "after_place_mm": 4.1509,
+        "gripper": [
+          [
+            "close",
+            382,
+            0.0715
+          ],
+          [
+            "open",
+            867,
+            0.0594
+          ]
+        ],
+        "min_closed_width": 0.0509,
+        "steps": 973,
+        "seconds": 16.216666666666665,
+        "wall_seconds": 56.83662383300543,
+        "phase_steps": [
+          229,
+          152,
+          31,
+          153,
+          246,
+          55,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": "saved",
+        "warnings": [
+          "overshoot phase 5: ref 0.0 mm, hand 0.3344 mm"
+        ],
+        "over_3mm": false
+      },
+      "v5": {
+        "reset": {
+          "blue": [
+            8.9803,
+            6.4876,
+            1.0
+          ],
+          "pink": [
+            9.1854,
+            6.3992,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 488,
+        "carry_peak_mm": 8.1664,
+        "crossings": 1,
+        "before_place_mm": 3.2144,
+        "after_place_mm": 1.5207,
+        "gripper": [
+          [
+            "close",
+            382,
+            0.0715
+          ],
+          [
+            "open",
+            787,
+            0.0594
+          ]
+        ],
+        "min_closed_width": 0.0509,
+        "steps": 893,
+        "seconds": 14.883333333333333,
+        "wall_seconds": null,
+        "phase_steps": [
+          229,
+          152,
+          31,
+          153,
+          166,
+          55,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": null,
+        "warnings": null,
+        "over_3mm": null
+      },
+      "action_equal": true,
+      "action_maxdiff": 0.0,
+      "observation.state_equal": true,
+      "observation.state_maxdiff": 0.0
+    },
+    {
+      "attempt": 3,
+      "prefix_steps": 594,
+      "pre_carry_log_equal": true,
+      "carry_hand_peak_mm": 0.5694,
+      "carry_command_violated": false,
+      "warnings": [
+        "overshoot phase 5: ref 0.0 mm, hand 0.5694 mm"
+      ],
+      "place_distance_mm": 2.4492,
+      "over3": false,
+      "p5a": {
+        "reset": {
+          "blue": [
+            8.9044,
+            6.5626,
+            1.0
+          ],
+          "pink": [
+            9.1579,
+            6.4531,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 518,
+        "carry_peak_mm": 0.5654,
+        "crossings": 2,
+        "before_place_mm": 2.449,
+        "after_place_mm": 0.7225,
+        "gripper": [
+          [
+            "close",
+            411,
+            0.0715
+          ],
+          [
+            "open",
+            959,
+            0.0606
+          ]
+        ],
+        "min_closed_width": 0.052,
+        "steps": 1065,
+        "seconds": 17.75,
+        "wall_seconds": 62.598832899995614,
+        "phase_steps": [
+          258,
+          152,
+          31,
+          153,
+          310,
+          54,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": "saved",
+        "warnings": [
+          "overshoot phase 5: ref 0.0 mm, hand 0.5694 mm"
+        ],
+        "over_3mm": false
+      },
+      "v5": {
+        "reset": {
+          "blue": [
+            8.9044,
+            6.5626,
+            1.0
+          ],
+          "pink": [
+            9.1579,
+            6.4531,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 518,
+        "carry_peak_mm": 9.4,
+        "crossings": 1,
+        "before_place_mm": 3.574,
+        "after_place_mm": 1.187,
+        "gripper": [
+          [
+            "close",
+            411,
+            0.0715
+          ],
+          [
+            "open",
+            845,
+            0.0606
+          ]
+        ],
+        "min_closed_width": 0.052,
+        "steps": 951,
+        "seconds": 15.85,
+        "wall_seconds": null,
+        "phase_steps": [
+          258,
+          152,
+          31,
+          153,
+          196,
+          54,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": null,
+        "warnings": null,
+        "over_3mm": null
+      },
+      "action_equal": true,
+      "action_maxdiff": 0.0,
+      "observation.state_equal": true,
+      "observation.state_maxdiff": 0.0
+    },
+    {
+      "attempt": 4,
+      "prefix_steps": 591,
+      "pre_carry_log_equal": true,
+      "carry_hand_peak_mm": 0.9413,
+      "carry_command_violated": false,
+      "warnings": [
+        "capped phase 5 (reference not arrived)",
+        "overshoot phase 5: ref -0.0013 mm, hand 0.9413 mm"
+      ],
+      "place_distance_mm": 2.0613,
+      "over3": false,
+      "p5a": {
+        "reset": {
+          "blue": [
+            8.9461,
+            6.5665,
+            1.0
+          ],
+          "pink": [
+            9.0666,
+            6.3997,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 515,
+        "carry_peak_mm": 0.9383,
+        "crossings": 1,
+        "before_place_mm": 2.0535,
+        "after_place_mm": 1.9676,
+        "gripper": [
+          [
+            "close",
+            408,
+            0.0715
+          ],
+          [
+            "open",
+            1046,
+            0.0595
+          ]
+        ],
+        "min_closed_width": 0.051,
+        "steps": 1152,
+        "seconds": 19.2,
+        "wall_seconds": 67.49415468600637,
+        "phase_steps": [
+          255,
+          152,
+          31,
+          153,
+          400,
+          54,
+          27,
+          80
+        ],
+        "capped": [
+          4
+        ],
+        "saved": true,
+        "label": "success",
+        "save_reason": "saved",
+        "warnings": [
+          "capped phase 5 (reference not arrived)",
+          "overshoot phase 5: ref -0.0013 mm, hand 0.9413 mm"
+        ],
+        "over_3mm": false
+      },
+      "v5": {
+        "reset": {
+          "blue": [
+            8.9461,
+            6.5665,
+            1.0
+          ],
+          "pink": [
+            9.0666,
+            6.3997,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 515,
+        "carry_peak_mm": 5.0033,
+        "crossings": 1,
+        "before_place_mm": 3.1189,
+        "after_place_mm": 2.734,
+        "gripper": [
+          [
+            "close",
+            408,
+            0.0715
+          ],
+          [
+            "open",
+            803,
+            0.0595
+          ]
+        ],
+        "min_closed_width": 0.0509,
+        "steps": 909,
+        "seconds": 15.15,
+        "wall_seconds": null,
+        "phase_steps": [
+          255,
+          152,
+          31,
+          153,
+          157,
+          54,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": null,
+        "warnings": null,
+        "over_3mm": null
+      },
+      "action_equal": true,
+      "action_maxdiff": 0.0,
+      "observation.state_equal": true,
+      "observation.state_maxdiff": 0.0
+    },
+    {
+      "attempt": 5,
+      "prefix_steps": 592,
+      "pre_carry_log_equal": true,
+      "carry_hand_peak_mm": 0.3541,
+      "carry_command_violated": false,
+      "warnings": [
+        "overshoot phase 5: ref 0.0 mm, hand 0.3541 mm"
+      ],
+      "place_distance_mm": 2.6238,
+      "over3": false,
+      "p5a": {
+        "reset": {
+          "blue": [
+            8.9019,
+            6.5556,
+            1.0
+          ],
+          "pink": [
+            9.0938,
+            6.5276,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 516,
+        "carry_peak_mm": 0.3543,
+        "crossings": 2,
+        "before_place_mm": 2.6306,
+        "after_place_mm": 0.9559,
+        "gripper": [
+          [
+            "close",
+            409,
+            0.0715
+          ],
+          [
+            "open",
+            885,
+            0.0602
+          ]
+        ],
+        "min_closed_width": 0.0517,
+        "steps": 991,
+        "seconds": 16.516666666666666,
+        "wall_seconds": 60.25613711400365,
+        "phase_steps": [
+          256,
+          152,
+          31,
+          153,
+          238,
+          54,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": "saved",
+        "warnings": [
+          "overshoot phase 5: ref 0.0 mm, hand 0.3541 mm"
+        ],
+        "over_3mm": false
+      },
+      "v5": {
+        "reset": {
+          "blue": [
+            8.9019,
+            6.5556,
+            1.0
+          ],
+          "pink": [
+            9.0938,
+            6.5276,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 516,
+        "carry_peak_mm": 10.1019,
+        "crossings": 1,
+        "before_place_mm": 4.2769,
+        "after_place_mm": 0.507,
+        "gripper": [
+          [
+            "close",
+            409,
+            0.0715
+          ],
+          [
+            "open",
+            796,
+            0.0604
+          ]
+        ],
+        "min_closed_width": 0.0517,
+        "steps": 902,
+        "seconds": 15.033333333333333,
+        "wall_seconds": null,
+        "phase_steps": [
+          256,
+          152,
+          31,
+          153,
+          149,
+          54,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": null,
+        "warnings": null,
+        "over_3mm": null
+      },
+      "action_equal": true,
+      "action_maxdiff": 0.0,
+      "observation.state_equal": true,
+      "observation.state_maxdiff": 0.0
+    },
+    {
+      "attempt": 6,
+      "prefix_steps": 595,
+      "pre_carry_log_equal": true,
+      "carry_hand_peak_mm": 0.592,
+      "carry_command_violated": false,
+      "warnings": [
+        "overshoot phase 5: ref 0.0 mm, hand 0.592 mm"
+      ],
+      "place_distance_mm": 2.4634,
+      "over3": false,
+      "p5a": {
+        "reset": {
+          "blue": [
+            8.9285,
+            6.5729,
+            1.0
+          ],
+          "pink": [
+            9.098,
+            6.4849,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 519,
+        "carry_peak_mm": 0.5932,
+        "crossings": 2,
+        "before_place_mm": 2.4633,
+        "after_place_mm": 1.1355,
+        "gripper": [
+          [
+            "close",
+            412,
+            0.0715
+          ],
+          [
+            "open",
+            912,
+            0.0602
+          ]
+        ],
+        "min_closed_width": 0.0516,
+        "steps": 1018,
+        "seconds": 16.966666666666665,
+        "wall_seconds": 59.818327460001456,
+        "phase_steps": [
+          259,
+          152,
+          31,
+          153,
+          262,
+          54,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": "saved",
+        "warnings": [
+          "overshoot phase 5: ref 0.0 mm, hand 0.592 mm"
+        ],
+        "over_3mm": false
+      },
+      "v5": {
+        "reset": {
+          "blue": [
+            8.9285,
+            6.5729,
+            1.0
+          ],
+          "pink": [
+            9.098,
+            6.4849,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 519,
+        "carry_peak_mm": 8.94,
+        "crossings": 1,
+        "before_place_mm": 3.7844,
+        "after_place_mm": 2.4535,
+        "gripper": [
+          [
+            "close",
+            412,
+            0.0715
+          ],
+          [
+            "open",
+            798,
+            0.0602
+          ]
+        ],
+        "min_closed_width": 0.0516,
+        "steps": 904,
+        "seconds": 15.066666666666666,
+        "wall_seconds": null,
+        "phase_steps": [
+          259,
+          152,
+          31,
+          153,
+          148,
+          54,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": null,
+        "warnings": null,
+        "over_3mm": null
+      },
+      "action_equal": true,
+      "action_maxdiff": 0.0,
+      "observation.state_equal": true,
+      "observation.state_maxdiff": 0.0
+    },
+    {
+      "attempt": 7,
+      "prefix_steps": 597,
+      "pre_carry_log_equal": true,
+      "carry_hand_peak_mm": 0.0968,
+      "carry_command_violated": false,
+      "warnings": [
+        "overshoot phase 5: ref 0.0 mm, hand 0.0968 mm"
+      ],
+      "place_distance_mm": 2.5135,
+      "over3": false,
+      "p5a": {
+        "reset": {
+          "blue": [
+            8.8209,
+            6.5255,
+            1.0
+          ],
+          "pink": [
+            9.1744,
+            6.4628,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 521,
+        "carry_peak_mm": 0.1007,
+        "crossings": 1,
+        "before_place_mm": 2.5078,
+        "after_place_mm": 3.5336,
+        "gripper": [
+          [
+            "close",
+            414,
+            0.0715
+          ],
+          [
+            "open",
+            978,
+            0.0609
+          ]
+        ],
+        "min_closed_width": 0.0518,
+        "steps": 1084,
+        "seconds": 18.066666666666666,
+        "wall_seconds": 64.83540720800374,
+        "phase_steps": [
+          261,
+          152,
+          31,
+          153,
+          325,
+          55,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": "saved",
+        "warnings": [
+          "overshoot phase 5: ref 0.0 mm, hand 0.0968 mm"
+        ],
+        "over_3mm": false
+      },
+      "v5": {
+        "reset": {
+          "blue": [
+            8.8209,
+            6.5255,
+            1.0
+          ],
+          "pink": [
+            9.1744,
+            6.4628,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 521,
+        "carry_peak_mm": 9.0101,
+        "crossings": 1,
+        "before_place_mm": 3.9444,
+        "after_place_mm": 1.883,
+        "gripper": [
+          [
+            "close",
+            414,
+            0.0715
+          ],
+          [
+            "open",
+            894,
+            0.0608
+          ]
+        ],
+        "min_closed_width": 0.0518,
+        "steps": 1000,
+        "seconds": 16.666666666666668,
+        "wall_seconds": null,
+        "phase_steps": [
+          261,
+          152,
+          31,
+          153,
+          241,
+          55,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": null,
+        "warnings": null,
+        "over_3mm": null
+      },
+      "action_equal": true,
+      "action_maxdiff": 0.0,
+      "observation.state_equal": true,
+      "observation.state_maxdiff": 0.0
+    },
+    {
+      "attempt": 8,
+      "prefix_steps": 565,
+      "pre_carry_log_equal": true,
+      "carry_hand_peak_mm": -1.6032,
+      "carry_command_violated": false,
+      "warnings": [],
+      "place_distance_mm": 3.2083,
+      "over3": true,
+      "p5a": {
+        "reset": {
+          "blue": [
+            8.8463,
+            6.4168,
+            1.0
+          ],
+          "pink": [
+            9.014,
+            6.5713,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 487,
+        "carry_peak_mm": -1.6035,
+        "crossings": 0,
+        "before_place_mm": 3.2101,
+        "after_place_mm": 0.628,
+        "gripper": [
+          [
+            "close",
+            382,
+            0.0715
+          ],
+          [
+            "open",
+            848,
+            0.0606
+          ]
+        ],
+        "min_closed_width": 0.0519,
+        "steps": 954,
+        "seconds": 15.9,
+        "wall_seconds": 56.87883280999813,
+        "phase_steps": [
+          229,
+          152,
+          31,
+          153,
+          227,
+          55,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": "saved",
+        "warnings": [],
+        "over_3mm": true
+      },
+      "v5": {
+        "reset": {
+          "blue": [
+            8.8463,
+            6.4168,
+            1.0
+          ],
+          "pink": [
+            9.014,
+            6.5713,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 487,
+        "carry_peak_mm": 4.0707,
+        "crossings": 1,
+        "before_place_mm": 4.4522,
+        "after_place_mm": 1.3298,
+        "gripper": [
+          [
+            "close",
+            382,
+            0.0715
+          ],
+          [
+            "open",
+            787,
+            0.0606
+          ]
+        ],
+        "min_closed_width": 0.0521,
+        "steps": 893,
+        "seconds": 14.883333333333333,
+        "wall_seconds": null,
+        "phase_steps": [
+          229,
+          152,
+          31,
+          153,
+          166,
+          55,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": null,
+        "warnings": null,
+        "over_3mm": null
+      },
+      "action_equal": true,
+      "action_maxdiff": 0.0,
+      "observation.state_equal": true,
+      "observation.state_maxdiff": 0.0
+    },
+    {
+      "attempt": 9,
+      "prefix_steps": 608,
+      "pre_carry_log_equal": true,
+      "carry_hand_peak_mm": 0.8287,
+      "carry_command_violated": false,
+      "warnings": [
+        "overshoot phase 5: ref 0.0 mm, hand 0.8287 mm"
+      ],
+      "place_distance_mm": 2.6059,
+      "over3": false,
+      "p5a": {
+        "reset": {
+          "blue": [
+            8.8248,
+            6.5639,
+            1.0
+          ],
+          "pink": [
+            9.1783,
+            6.5071,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 532,
+        "carry_peak_mm": 0.8259,
+        "crossings": 2,
+        "before_place_mm": 2.6027,
+        "after_place_mm": 1.3963,
+        "gripper": [
+          [
+            "close",
+            425,
+            0.0715
+          ],
+          [
+            "open",
+            1023,
+            0.06
+          ]
+        ],
+        "min_closed_width": 0.0514,
+        "steps": 1129,
+        "seconds": 18.816666666666666,
+        "wall_seconds": 67.4474591420003,
+        "phase_steps": [
+          272,
+          152,
+          31,
+          153,
+          360,
+          54,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": "saved",
+        "warnings": [
+          "overshoot phase 5: ref 0.0 mm, hand 0.8287 mm"
+        ],
+        "over_3mm": false
+      },
+      "v5": {
+        "reset": {
+          "blue": [
+            8.8248,
+            6.5639,
+            1.0
+          ],
+          "pink": [
+            9.1783,
+            6.5071,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 532,
+        "carry_peak_mm": 10.8197,
+        "crossings": 1,
+        "before_place_mm": 5.3087,
+        "after_place_mm": 2.7183,
+        "gripper": [
+          [
+            "close",
+            425,
+            0.0715
+          ],
+          [
+            "open",
+            903,
+            0.06
+          ]
+        ],
+        "min_closed_width": 0.0511,
+        "steps": 1009,
+        "seconds": 16.816666666666666,
+        "wall_seconds": null,
+        "phase_steps": [
+          272,
+          152,
+          31,
+          153,
+          240,
+          54,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": null,
+        "warnings": null,
+        "over_3mm": null
+      },
+      "action_equal": true,
+      "action_maxdiff": 0.0,
+      "observation.state_equal": true,
+      "observation.state_maxdiff": 0.0
+    },
+    {
+      "attempt": 10,
+      "prefix_steps": 552,
+      "pre_carry_log_equal": true,
+      "carry_hand_peak_mm": -2.2026,
+      "carry_command_violated": false,
+      "warnings": [],
+      "place_distance_mm": 3.3431,
+      "over3": true,
+      "p5a": {
+        "reset": {
+          "blue": [
+            8.9353,
+            6.4306,
+            1.0
+          ],
+          "pink": [
+            9.0146,
+            6.5743,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 475,
+        "carry_peak_mm": -2.2038,
+        "crossings": 0,
+        "before_place_mm": 3.3347,
+        "after_place_mm": 1.0224,
+        "gripper": [
+          [
+            "close",
+            370,
+            0.0715
+          ],
+          [
+            "open",
+            789,
+            0.0601
+          ]
+        ],
+        "min_closed_width": 0.0513,
+        "steps": 895,
+        "seconds": 14.916666666666666,
+        "wall_seconds": 52.76076799399743,
+        "phase_steps": [
+          217,
+          152,
+          31,
+          152,
+          181,
+          55,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": "saved",
+        "warnings": [],
+        "over_3mm": true
+      },
+      "v5": {
+        "reset": {
+          "blue": [
+            8.9353,
+            6.4306,
+            1.0
+          ],
+          "pink": [
+            9.0146,
+            6.5743,
+            1.0
+          ]
+        },
+        "lifted": true,
+        "lift_step": 475,
+        "carry_peak_mm": 0.2032,
+        "crossings": 1,
+        "before_place_mm": 4.2495,
+        "after_place_mm": 1.6996,
+        "gripper": [
+          [
+            "close",
+            370,
+            0.0715
+          ],
+          [
+            "open",
+            738,
+            0.0601
+          ]
+        ],
+        "min_closed_width": 0.0513,
+        "steps": 844,
+        "seconds": 14.066666666666666,
+        "wall_seconds": null,
+        "phase_steps": [
+          217,
+          152,
+          31,
+          152,
+          130,
+          55,
+          27,
+          80
+        ],
+        "capped": [],
+        "saved": true,
+        "label": "success",
+        "save_reason": null,
+        "warnings": null,
+        "over_3mm": null
+      },
+      "action_equal": true,
+      "action_maxdiff": 0.0,
+      "observation.state_equal": true,
+      "observation.state_maxdiff": 0.0
+    }
+  ],
+  "video_samples": [
+    {
+      "camera": "observation.images.front",
+      "episode": 0,
+      "frame": 0,
+      "rgb_mean": [
+        149.07,
+        129.56,
+        103.62
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 0,
+      "frame": 508,
+      "rgb_mean": [
+        147.93,
+        128.23,
+        101.54
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 0,
+      "frame": 1016,
+      "rgb_mean": [
+        147.67,
+        127.96,
+        101.37
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 1,
+      "frame": 0,
+      "rgb_mean": [
+        144.87,
+        133.08,
+        115.96
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 1,
+      "frame": 484,
+      "rgb_mean": [
+        143.5,
+        132.01,
+        114.96
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 1,
+      "frame": 967,
+      "rgb_mean": [
+        143.12,
+        131.54,
+        114.45
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 2,
+      "frame": 0,
+      "rgb_mean": [
+        136.26,
+        130.7,
+        122.04
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 2,
+      "frame": 530,
+      "rgb_mean": [
+        135.07,
+        129.51,
+        120.9
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 2,
+      "frame": 1059,
+      "rgb_mean": [
+        134.82,
+        129.24,
+        120.57
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 3,
+      "frame": 0,
+      "rgb_mean": [
+        127.77,
+        119.2,
+        106.15
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 3,
+      "frame": 573,
+      "rgb_mean": [
+        126.86,
+        118.31,
+        105.45
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 3,
+      "frame": 1146,
+      "rgb_mean": [
+        126.53,
+        118.02,
+        105.15
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 4,
+      "frame": 0,
+      "rgb_mean": [
+        130.43,
+        119.02,
+        102.21
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 4,
+      "frame": 493,
+      "rgb_mean": [
+        129.51,
+        118.36,
+        101.67
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 4,
+      "frame": 985,
+      "rgb_mean": [
+        129.37,
+        117.99,
+        101.65
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 5,
+      "frame": 0,
+      "rgb_mean": [
+        129.6,
+        116.05,
+        97.29
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 5,
+      "frame": 506,
+      "rgb_mean": [
+        128.64,
+        115.3,
+        96.87
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 5,
+      "frame": 1012,
+      "rgb_mean": [
+        128.48,
+        115.01,
+        96.79
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 6,
+      "frame": 0,
+      "rgb_mean": [
+        144.97,
+        130.47,
+        109.9
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 6,
+      "frame": 539,
+      "rgb_mean": [
+        143.56,
+        129.41,
+        109.13
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 6,
+      "frame": 1078,
+      "rgb_mean": [
+        143.43,
+        129.13,
+        108.82
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 7,
+      "frame": 0,
+      "rgb_mean": [
+        132.49,
+        126.49,
+        117.26
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 7,
+      "frame": 474,
+      "rgb_mean": [
+        131.59,
+        125.58,
+        116.41
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 7,
+      "frame": 948,
+      "rgb_mean": [
+        131.47,
+        125.31,
+        116.2
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 8,
+      "frame": 0,
+      "rgb_mean": [
+        139.47,
+        130.64,
+        117.47
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 8,
+      "frame": 562,
+      "rgb_mean": [
+        138.88,
+        130.08,
+        116.84
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 8,
+      "frame": 1123,
+      "rgb_mean": [
+        138.82,
+        129.96,
+        116.67
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 9,
+      "frame": 0,
+      "rgb_mean": [
+        121.46,
+        114.56,
+        103.41
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 9,
+      "frame": 445,
+      "rgb_mean": [
+        120.71,
+        113.87,
+        102.72
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 9,
+      "frame": 889,
+      "rgb_mean": [
+        120.62,
+        113.73,
+        102.66
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 0,
+      "frame": 0,
+      "rgb_mean": [
+        130.38,
+        104.6,
+        80.58
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 0,
+      "frame": 508,
+      "rgb_mean": [
+        119.5,
+        98.63,
+        79.4
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 0,
+      "frame": 1016,
+      "rgb_mean": [
+        119.23,
+        97.8,
+        77.49
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 1,
+      "frame": 0,
+      "rgb_mean": [
+        130.02,
+        105.08,
+        81.5
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 1,
+      "frame": 484,
+      "rgb_mean": [
+        118.72,
+        98.75,
+        80.02
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 1,
+      "frame": 967,
+      "rgb_mean": [
+        119.37,
+        98.46,
+        78.36
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 2,
+      "frame": 0,
+      "rgb_mean": [
+        126.04,
+        102.74,
+        80.97
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 2,
+      "frame": 530,
+      "rgb_mean": [
+        117.94,
+        98.29,
+        79.76
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 2,
+      "frame": 1059,
+      "rgb_mean": [
+        117.89,
+        97.79,
+        78.56
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 3,
+      "frame": 0,
+      "rgb_mean": [
+        127.05,
+        103.4,
+        80.72
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 3,
+      "frame": 573,
+      "rgb_mean": [
+        117.58,
+        97.93,
+        79.44
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 3,
+      "frame": 1146,
+      "rgb_mean": [
+        117.92,
+        97.59,
+        78.09
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 4,
+      "frame": 0,
+      "rgb_mean": [
+        125.8,
+        101.74,
+        79.01
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 4,
+      "frame": 493,
+      "rgb_mean": [
+        117.8,
+        97.8,
+        79.52
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 4,
+      "frame": 985,
+      "rgb_mean": [
+        117.92,
+        97.38,
+        77.73
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 5,
+      "frame": 0,
+      "rgb_mean": [
+        126.79,
+        101.89,
+        78.24
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 5,
+      "frame": 506,
+      "rgb_mean": [
+        117.48,
+        97.75,
+        79.18
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 5,
+      "frame": 1012,
+      "rgb_mean": [
+        117.78,
+        97.26,
+        77.4
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 6,
+      "frame": 0,
+      "rgb_mean": [
+        128.03,
+        102.99,
+        79.47
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 6,
+      "frame": 539,
+      "rgb_mean": [
+        118.72,
+        98.44,
+        79.54
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 6,
+      "frame": 1078,
+      "rgb_mean": [
+        118.38,
+        97.73,
+        77.97
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 7,
+      "frame": 0,
+      "rgb_mean": [
+        125.68,
+        102.15,
+        80.39
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 7,
+      "frame": 474,
+      "rgb_mean": [
+        119.18,
+        97.5,
+        81.76
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 7,
+      "frame": 948,
+      "rgb_mean": [
+        117.51,
+        97.61,
+        78.57
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 8,
+      "frame": 0,
+      "rgb_mean": [
+        128.93,
+        104.8,
+        82.38
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 8,
+      "frame": 562,
+      "rgb_mean": [
+        118.62,
+        98.74,
+        80.0
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 8,
+      "frame": 1123,
+      "rgb_mean": [
+        118.89,
+        98.02,
+        78.1
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 9,
+      "frame": 0,
+      "rgb_mean": [
+        124.07,
+        100.42,
+        78.28
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 9,
+      "frame": 445,
+      "rgb_mean": [
+        118.97,
+        95.74,
+        81.98
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 9,
+      "frame": 889,
+      "rgb_mean": [
+        117.28,
+        97.12,
+        77.87
+      ]
+    }
+  ]
+}

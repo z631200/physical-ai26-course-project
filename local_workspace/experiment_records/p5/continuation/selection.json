@@ -1,0 +1,17 @@
+{
+  "dev_seed": 20261225,
+  "successes": {
+    "v5": 14,
+    "t10": 13,
+    "t15": 13,
+    "t20": 12
+  },
+  "official_sha256": {
+    "v5": "4f3be30ae23db147f744d0f225de6403f4051f32c6c01dc6921d4e34bd4b5bb0",
+    "t10": "56d9b04b8e0ca2d6d8c149a005b45513d2b6b4d318fda97902a72a88637ef10e",
+    "t15": "b63154eace211ed3ab07dfff642966e56045fd8e370f6ea790f5ff4c261cff7a",
+    "t20": "a6a6b15ce70f91ec3a71be03c1c4be711903be3eebb6b762342c42426bd9e63a"
+  },
+  "selected": "t10",
+  "formal_seed": 20261226
+}
