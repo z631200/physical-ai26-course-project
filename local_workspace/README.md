@@ -8,6 +8,8 @@
 
 [交接](PROJECT_HANDOFF.md) · [英文報告](report/report_draft.md) · [個人成果包](report/contribution/README.md) · [交付清單](report/REQUIREMENTS.md)
 
+**公開資源（2026-12-22）**　資料集 [`edu631200/cup_v5_p6_150`](https://huggingface.co/datasets/edu631200/cup_v5_p6_150) revision `647d6b9d9b7ddd69b2efff692d7b504a0502a9d4`；V5-150 權重 [`edu631200/act_cup_v5_p6_150`](https://huggingface.co/edu631200/act_cup_v5_p6_150) revision `efb6f0cda083ca2a2715396dad7b0e49781dd83a`；團隊分支 [`b_M144020014`](https://github.com/MegaChenTW/PHYAI-final/tree/b_M144020014/M144020014)。
+
 原始腳本預期與 `physical-ai26-course-project/` 並列，請從上一層啟動。
 
 還原後從工作區根目錄執行 `sha256sum -c experiment_records/p5/A2R.sha256` 複核 [A2 修訂版](experiment_records/p5/A2R.md)。暫存資料集不在快照內。自測需要本機資料集 `cup_v5_eval` 與 `cup_v78_c2_act_b505` 及對應診斷。詳見 [P5 派工手冊](P5_RUNBOOK.md)。

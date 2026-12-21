@@ -2,6 +2,8 @@
 
 **[Cup Stacking · P6 results](local_workspace/experiment_records/p6/eval-v150/README.md)** — M144020014 selected V5-150 `168510` (45/50, seed 20261230). [Report](local_workspace/report/report_draft.md) · [Evidence and figures](local_workspace/report/contribution/README.md)
 
+Dataset: [`edu631200/cup_v5_p6_150`](https://huggingface.co/datasets/edu631200/cup_v5_p6_150) (revision `647d6b9d9b7ddd69b2efff692d7b504a0502a9d4`) · Checkpoint: [`edu631200/act_cup_v5_p6_150`](https://huggingface.co/edu631200/act_cup_v5_p6_150) (revision `efb6f0cda083ca2a2715396dad7b0e49781dd83a`) · Team branch: [`b_M144020014`](https://github.com/MegaChenTW/PHYAI-final/tree/b_M144020014/M144020014)
+
 This repository provides a simulation-based learning framework for robot manipulation, covering three pick-and-place tasks. It includes tools for recording demonstrations in Isaac Lab using a provided state machine or keyboard teleoperation, verifying collected datasets, training imitation-learning policies with LeRobot, and evaluating trained policies using a provided rollout script.
 
 > **Platform:** Linux with an NVIDIA GPU. Simulation runs on the host in the
