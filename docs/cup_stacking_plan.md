@@ -1,21 +1,30 @@
-# Cup Stacking · Entry Level
+# Cup Stacking · Entry Level · 2026-12-21
 
-Use the provided state machine to collect LeRobot v3 demonstrations for
-`HCIS-CupStacking-SingleArm-v0`. Train ACT using the front and wrist cameras
-and joint state. Evaluate with the unchanged `eval/cup_stacking_eval.py`.
+[Research decisions](../local_workspace/CUP_STACKING_PROPOSAL.md) · [Assignment checklist](../local_workspace/report/REQUIREMENTS.md) · [P5 commands](../local_workspace/P5_RUNBOOK.md) · [Report draft](../local_workspace/report/report_draft.md)
 
-## Experiment plan
+## Completed comparison
 
-| Run | Collection attempts | Collection seed | ACT steps | Evaluation episodes |
-|---|---:|---:|---:|---:|
-| cup_smoke | 3 | 101 | 100 | 2 |
-| cup_a | 50 | 202 | 5,000 | 50 |
-| cup_b | 50 | 202 | 5,000 | 50 |
+The task is `HCIS-CupStacking-SingleArm-v0`. ACT observes front and wrist RGB and the nine joint states. The official evaluator checks the first qualifying stack within 20 seconds. The P4 runs used seed 20261217, 50 matched trials per policy, horizon 100 and no temporal ensembling.
 
-These are starting budgets. Keep the training seed (123), batch size (start at
-4), action chunk and execution horizon (100), and evaluation seed (42) fixed
-between A and B. Use one environment and a 20-second timeout. Log successful
-demonstrations separately from attempts.
+| Demonstrations | Saved frames | Updates | Official success |
+|---|---:|---:|---:|
+| V3, 50 | 46,901 | 58,630 | 8/50 |
+| V5, 50 | 44,935 | 56,170 | 18/50 |
+| V7.8-C2, 50 | 47,133 | 56,170 | 17/50 |
+
+The paired difference for V7.8-C2 versus V5 was −2 percentage points (exact McNemar p = 1.0). Keep V5 056170 as the baseline. All P4 trials were within each model’s per-cup coverage. Out-of-coverage success is N/A.
+
+## P5 status
+
+P5-A is complete. With seed 20261221, V5 056170 succeeded on 20/50 matched trials and Hybrid R1 056170 on 14/50. The paired difference was −12 percentage points (exact McNemar p = 0.263). Both policies were evaluated entirely within their respective position coverage. We retained V5 056170. See the [A5 acceptance record](../local_workspace/experiment_records/p5/A5.md) and [A6 analysis](../local_workspace/experiment_records/p5/A6.md).
+
+## P5-W sampling experiment
+
+The offline loader passed validation for 224,680 planned starts. Each full pass samples the same number of carry starts per episode as V5. The remaining phases keep all starts. After 56,170 updates, Weighted Hybrid succeeded in 12/50 matched trials, Hybrid in 14/50 and V5 in 18/50 (seed 20261224). The primary paired difference was −4 percentage points (exact McNemar p = 0.804). Keep V5. See the [E65 results](../local_workspace/experiment_records/p5/weighted/RESULTS.md). See the [sampling protocol](../local_workspace/experiment_records/p5/weighted/README.md) and [VM instructions](../local_workspace/experiment_records/GLOWS_AI_P5W.md).
+
+## P5-T independent confirmation
+
+The [V5 continuation protocol](../local_workspace/experiment_records/p5/continuation/README.md) passed CPU and CUDA restore checks without parameter updates. The [VM runbook](../local_workspace/experiment_records/GLOWS_AI_P5T.md) separates smoke and formal runs. T10 won the tie among the continuation checkpoints on 20 development scenes. In 50 independent matched scenes T10 scored 26/50 and V5 scored 24/50 (two-sided exact McNemar p = 0.804). Retain V5 056170. See [E66–E68](../local_workspace/experiment_records/p5/continuation/RESULTS.md).
 
 ## Position coverage
 
@@ -23,12 +32,6 @@ demonstrations separately from attempts.
 20 cm × 20 cm start area into nine cells. Two saved examples per cell test
 repeated sampling with a small collection budget. Both cups must start in
 covered cells for a rollout to count as covered. Report empty groups as N/A.
-
-Use default collection settings for A. Compare failures with underrepresented
-cells, then adjust only the collection position ranges for B if supported by
-the evidence. Keep separate datasets, stores and checkpoints. Check that the
-initial factors match by episode in the two rollout logs before comparing
-success rates. Report differences in saved dataset size and other limitations.
 
 Follow [setup](getting_started.md) and [ACT training](lerobot_training.md).
 From the general environment, set HF_USER, RUN and LOG to the dataset owner,
@@ -40,5 +43,3 @@ uv run python scripts/store.py ingest --dataset "datasets/$HF_USER/$RUN"
 uv run python scripts/store.py verify --store "stores/$RUN" --spec my_specs/object_pose.ttl
 uv run python scripts/store.py compare --store "stores/$RUN" --spec my_specs/object_pose.ttl --rollout-log "$LOG"
 ```
-
-No training or evaluation results have been collected yet.

@@ -28,6 +28,18 @@ DATASETS = [
     ("cup_v3_wide", "cup_v3_wide.jsonl", "record-cup_v3_wide.log", "v3", "eval-size range but default centre (offset)"),
     ("cup_v3_eval", "cup_v3_eval.jsonl", "record-cup_v3_eval.log", "v3", "eval ranges and centres"),
     ("cup_v5_eval", "cup_v5_eval.jsonl", "record-cup_v5_eval.log", "v5", "eval ranges and centres; current baseline"),
+    ("cup_v78_c2_act_b505", "cup_v78_c2_act_b505.jsonl", "record-cup_v78_c2_act_b505.log", "v7.8-c2",
+     "P2 raw batch, main; --export-mode act; all 36 saved selected"),
+    ("cup_v78_c2_act_b707", "cup_v78_c2_act_b707.jsonl", "record-cup_v78_c2_act_b707.log", "v7.8-c2",
+     "P2 raw batch, supplement A; --export-mode act; all 13 saved selected"),
+    ("cup_v78_c2_act_b808", "cup_v78_c2_act_b808.jsonl", "record-cup_v78_c2_act_b808.log", "v7.8-c2",
+     "P2 raw batch, supplement B; --export-mode act; episode 0 selected, 7 surplus"),
+    ("cup_v78_c2_act", None, None, "v7.8-c2",
+     "P2 formal training set: first 50 of b505/b707/b808 (p2_collect_selection.json), packet-copy merge"),
+    ("cup_p5a_hybrid_r1", "cup_p5a_hybrid_r1.jsonl", "record-cup_p5a_hybrid_r1.log", "p5a r1 (--p5a-tail-guard)",
+     "P5-A3 formal set (E61): V5 phases 1-4/6-8, V7.8-C2 carry; 50/50 paired with cup_v5_eval starts"),
+    ("cup_p5c_recovery", None, None, "V5 + P5-C1",
+     "E71: 40 original V5 and 10 new forward recovery episodes, seed 505 (p5/c3/sources.csv)"),
 ]
 
 # Rollouts: file stem -> (label, horizon, diagnostics file, terminal log, note)
@@ -55,6 +67,12 @@ ROLLOUTS = {
     "20261219-152217": ("v5_eval@044936", 100, "p1-b1-044936-diag.jsonl", "p1-b1-044936-rollout.log", "P1 checkpoint comparison, batch b1, copy in outputs/v5_ckpt_dev/b1/044936"),
     "20261219-160025": ("v5_eval@044936 b2", 100, "p1-b2-044936-diag.jsonl", "p1-b2-044936-rollout.log", "P1-B paired replication, seed 20261219, copy in outputs/v5_ckpt_dev/b2/044936"),
     "20261219-161957": ("v5_eval@056170 b2", 100, "p1-b2-056170-diag.jsonl", "p1-b2-056170-rollout.log", "P1-B paired replication, seed 20261219, copy in outputs/v5_ckpt_dev/b2/056170"),
+    "20261219-213807": ("v78_c2_act@056170", 100, "p3c-v78-056170-diag.jsonl", "p3c-v78-056170-rollout.log", "P3-C development short test (E56), copy in outputs/v78_c2_dev/p3/056170"),
+    "20261219-221840": ("v3_eval@058630 P4", 100, "p4-v3-058630-diag.jsonl", "p4-v3-058630-rollout.log", "P4 formal evaluation (E57), seed 20261217, copy in outputs/p4/v3"),
+    "20261219-225532": ("v5_eval@056170 P4", 100, "p4-v5-056170-diag.jsonl", "p4-v5-056170-rollout.log", "P4 formal evaluation (E57), seed 20261217, copy in outputs/p4/v5"),
+    "20261219-232724": ("v78_c2_act@056170 P4", 100, "p4-v78-056170-diag.jsonl", "p4-v78-056170-rollout.log", "P4 formal evaluation (E57), seed 20261217, copy in outputs/p4/v78"),
+    "20261220-143557": ("v5_eval@056170 P5-A", 100, "p5a-v5-056170-diag.jsonl", "p5a-v5-056170-rollout.log", "P5-A5 formal evaluation (E63), seed 20261221, copy in outputs/p5/a/v5"),
+    "20261220-150916": ("p5a_hybrid_r1@056170 P5-A", 100, "p5a-hybrid-056170-diag.jsonl", "p5a-hybrid-056170-rollout.log", "P5-A5 formal evaluation (E63), seed 20261221, Glows.ai A4 weights, copy in outputs/p5/a/hybrid"),
 }
 
 TRAIN_RUNS = [

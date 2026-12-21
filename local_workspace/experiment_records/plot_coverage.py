@@ -6,6 +6,8 @@ Episodes outside a cup's spec area are not binned (as in verify) and are listed 
 Also writes the ordered (blue cell, pink cell) pair counts for each dataset.
 Run from the workspace root:
     physical-ai26-course-project/.venv/bin/python experiment_records/plot_coverage.py
+With --p2 it draws only V5 Eval and the P2 formal V7.8-C2 ACT set (cup_v78_c2_act) in the same format and
+writes figures/coverage_v5_v78.{png,svg,csv,json} instead, leaving coverage_datasets.* untouched.
 """
 import csv
 import json
@@ -29,6 +31,11 @@ from data_verification.grid import lattice_index  # noqa: E402
 CP = Namespace("http://taica.course/cp/ontology#")
 STORES = [("cup_a", "Cup A (official SM)"), ("cup_v3_wide", "V3 Wide"),
           ("cup_v3_eval", "V3 Eval"), ("cup_v5_eval", "V5 Eval")]
+P2 = "--p2" in sys.argv[1:]
+STEM = "coverage_datasets"
+if P2:
+    STORES = [("cup_v5_eval", "V5 Eval"), ("cup_v78_c2_act", "V7.8-C2 ACT (P2)")]
+    STEM = "coverage_v5_v78"
 CUPS = ("blue_cup", "pink_cup")
 spec = (repo / "my_specs/object_pose.ttl").read_text()
 
@@ -105,11 +112,16 @@ cmap = ListedColormap(["#f2f4f5", "#f3d9c6", "#bfe0dc", "#7fc4bb", "#2f9a8e", "#
 norm = BoundaryNorm(bounds, cmap.N)
 plt.rcParams.update({"text.color": ink, "axes.labelcolor": ink, "xtick.color": ink, "ytick.color": ink,
                      "font.size": 9.5, "svg.fonttype": "none"})
-fig, axes = plt.subplots(2, 4, figsize=(12.5, 7.9))
-fig.subplots_adjust(left=.07, right=.925, top=.73, bottom=.11, wspace=.18, hspace=.72)
-fig.text(.02, .945, "Initial cup-position coverage of the recorded datasets", size=17, weight="bold")
-fig.text(.02, .895, "Spec: 20 × 20 cm area per cup, 3 × 3 cells, ≥ 2 episodes per cell (my_specs/object_pose.ttl). "
-         "Same grid and colour scale in every panel; cells below 2 are outlined.", size=10.5, color=sub)
+NC = len(STORES)
+fig, axes = plt.subplots(2, NC, figsize=(12.5 if NC == 4 else 7.2, 7.9))
+if NC == 4:
+    fig.subplots_adjust(left=.07, right=.925, top=.73, bottom=.11, wspace=.18, hspace=.72)
+else:
+    fig.subplots_adjust(left=.11, right=.87, top=.73, bottom=.11, wspace=.28, hspace=.72)
+fig.text(.02, .945, "Initial cup-position coverage of the recorded datasets", size=17 if NC == 4 else 13.5, weight="bold")
+fig.text(.02, .895, "Spec: 20 × 20 cm area per cup, 3 × 3 cells, ≥ 2 episodes per cell (my_specs/object_pose.ttl)."
+         + (" " if NC == 4 else "\n") + "Same grid and colour scale in every panel; cells below 2 are outlined.",
+         size=10.5 if NC == 4 else 9, color=sub)
 for col, (store, _) in enumerate(STORES):
     res = results[store]
     for row, cup in enumerate(CUPS):
@@ -146,19 +158,19 @@ for col, (store, _) in enumerate(STORES):
         if row == 1:
             ax.set_xlabel("X (m, env-local)")
 sm = plt.cm.ScalarMappable(norm=norm, cmap=cmap)
-cax = fig.add_axes([.952, .30, .013, .36])
+cax = fig.add_axes([.952, .30, .013, .36] if NC == 4 else [.91, .30, .02, .36])
 cb = fig.colorbar(sm, cax=cax, orientation="vertical", ticks=[.5, 1.5, 3, 5, 7.5, (9 + bounds[-1]) / 2])
 cb.ax.set_yticklabels(["0", "1", "2–3", "4–5", "6–8", "≥9"], size=8.5)
 cb.outline.set_visible(False)
 cax.set_title("Episodes\nper cell", size=9, color=sub, pad=6)
 out_dir = root / "experiment_records/figures"
 for ext in ("png", "svg"):
-    fig.savefig(out_dir / f"coverage_datasets.{ext}", dpi=200)
+    fig.savefig(out_dir / f"{STEM}.{ext}", dpi=200)
 plt.close(fig)
 
 # ---------------- tables ---------------------------------------------------------
 summary = {}
-with open(out_dir / "coverage_datasets.csv", "w", newline="") as f:
+with open(out_dir / f"{STEM}.csv", "w", newline="") as f:
     w = csv.writer(f)
     w.writerow(["store", "episodes", "cup", "cells_covered", "counts_row_y0_to_y2", "outside_area_episodes"])
     for store, res in results.items():
@@ -171,7 +183,7 @@ with open(out_dir / "coverage_datasets.csv", "w", newline="") as f:
             summary[store][cup] = dict(covered=cov, counts=cnt, outside=res["outside"][cup])
             w.writerow([store, res["n"], cup, f"{cov}/9", json.dumps(cnt),
                         "; ".join(f"ep{i} {e}" for i, e in res["outside"][cup])])
-(out_dir / "coverage_datasets.json").write_text(json.dumps(summary, indent=1, ensure_ascii=False))
+(out_dir / f"{STEM}.json").write_text(json.dumps(summary, indent=1, ensure_ascii=False))
 for store, s in summary.items():
     print(store, s["episodes"], "blue", s["blue_cup"]["covered"], "pink", s["pink_cup"]["covered"],
           "pairs", s["pairs_seen"], s["pair_histogram"], "both_in", s["both_in_area"],

@@ -1,15 +1,22 @@
 # Cup Stacking 本機工作區快照
 
-先讀 [PROJECT_HANDOFF.md](PROJECT_HANDOFF.md)，結果總覽在第 0 節。這裡保存本機工作區（repo 的上一層目錄 `~/桌面/phyai_team`）的快照，最近一次更新為 2026-12-18。原始腳本預期與 `physical-ai26-course-project/` 目錄並列，請從上一層啟動。
+先讀 [研究規劃](CUP_STACKING_PROPOSAL.md)、[作業核對](report/REQUIREMENTS.md)及 [HF 比較](experiment_records/hf_20261220/README.md)，結果總覽在第 0 節。這裡保存本機工作區（repo 的上一層目錄 `~/桌面/phyai_team`）的快照，交接與報告文件更新至 2026-12-21（[C6 抓取診斷完成](experiment_records/p5/c6/README.md)，保留 V5）。原始腳本預期與 `physical-ai26-course-project/` 目錄並列，請從上一層啟動。
+
+還原後從工作區根目錄執行 `sha256sum -c experiment_records/p5/A2R.sha256` 複核 [A2 修訂版](experiment_records/p5/A2R.md)。暫存資料集不在快照內。自測需要本機資料集 `cup_v5_eval` 與 `cup_v78_c2_act_b505` 及對應診斷。詳見 [P5 派工手冊](P5_RUNBOOK.md)。
+
+[P5-T 續訓](experiment_records/p5/continuation/README.md) 已完成。重算需原工作區的 glows-results/p5t、outputs/p5/t-dev、outputs/p5/t-formal、原始權重與 V5 store。快照保留 glows-p5t 腳本與清單，封裝檔與模型只在原工作區。
+
+C3 大型資料及 glows-p5c/p5c.tar 只在原工作區。快照包含錄製診斷、驗收紀錄、封裝腳本及雜湊。
 
 ## 內容
 
 | 位置 | 內容 | 還原到 |
 |---|---|---|
-| `*.py`、`*.sh`、`act-cu128.txt` | 錄製、狀態機（V2–V7）、診斷、環境工具 | 工作區根目錄 |
-| `PROJECT_HANDOFF.md`、`RESEARCH_METHODS.md`、`CUP_STACKING_PROPOSAL.md` | 交接、研究筆記、早期提案 | 工作區根目錄 |
+| `*.py`、`*.sh`、`act-cu128.txt` | 錄製、狀態機（V2–V7、P5-A）、診斷、環境工具 | 工作區根目錄 |
+| `PROJECT_HANDOFF.md`、`LOCAL_EVAL_HANDOFF.md`、`RESEARCH_METHODS.md`、`CUP_STACKING_PROPOSAL.md` | 交接、研究筆記、P5 決策與歷史提案 | 工作區根目錄 |
 | `report/` | 英文技術報告初稿 `report_draft.md` 與數字出處 `SOURCES.md` | 工作區 `report/` |
 | `experiment_records/` | 報告用實驗紀錄、CSV、loss 曲線資料、`build_records.py` | 工作區 `experiment_records/` |
+| `p5c/` | E69 回正示範控制器、試錄入口、離線測試及驗收紀錄。大型試錄資料集留在原工作區 | 工作區 `p5c/` |
 | `offline-checks/` | 離線測試、等價檢查、比較工具，以及各版改動前的程式副本（`pre-v7*`） | 工作區 `offline-checks/` |
 | `diagnostics/` | 錄製與 rollout 診斷的 JSON／JSONL（不含 PNG 圖，約 120 MB 未收） | 工作區 `diagnostics/` |
 | `logs/` | 工作區所有 `*.log`（錄製、訓練、驗證、試跑、離線檢查） | 工作區根目錄 |
@@ -21,11 +28,12 @@
 先依課程文件建立環境（repo 目錄名稱須為 `physical-ai26-course-project`），再在 repo 根目錄執行。`-n` 會保留已存在的檔案。
 
 ```bash
-cp -n local_workspace/{*.sh,*.py,act-cu128.txt,PROJECT_HANDOFF.md,RESEARCH_METHODS.md,CUP_STACKING_PROPOSAL.md} ../
+cp -n local_workspace/{*.sh,*.py,act-cu128.txt,P5_RUNBOOK.md,PROJECT_HANDOFF.md,LOCAL_EVAL_HANDOFF.md,RESEARCH_METHODS.md,CUP_STACKING_PROPOSAL.md} ../
 mkdir -p ../experiment_records ../offline-checks ../diagnostics stores outputs/rollout
 cp -rn local_workspace/experiment_records/. ../experiment_records/
 mkdir -p ../report && cp -rn local_workspace/report/. ../report/
 cp -rn local_workspace/offline-checks/. ../offline-checks/
+mkdir -p ../p5c && cp -rn local_workspace/p5c/. ../p5c/
 cp -n local_workspace/diagnostics/* ../diagnostics/
 cp -n local_workspace/logs/*.log ../
 cp -rn local_workspace/stores/. stores/
@@ -33,6 +41,10 @@ cp -n local_workspace/rollouts/*.jsonl outputs/rollout/
 ```
 
 ## 不在快照內
+
+- E65 完整重算需要本機 outputs/p5/w、兩組 glows-results 備份及原始 stores。快照附分析表、結果圖及腳本。E65.sha256 需在原工作區驗證。
+
+- HF 公開原始 Parquet 需依固定版本另取。三模型曲線已附 PNG 與 JSON，重畫需另備訓練集對應末版設定及 `glows-results/p3/` 的日誌與設定。
 
 - **資料集**（`datasets/local/*`，例如 `cup_v5_eval` 約 680 MB）與 **checkpoint**（`outputs/train/*`，每個 `pretrained_model` 約 198 MB）太大，不放 Git。需另外上傳（例如 Hugging Face）或直接複製，放回 repo 的 `datasets/local/`、`outputs/train/`。
 - 診斷 PNG 圖、錄製影片、課程 PDF、安裝日誌與虛擬環境。
