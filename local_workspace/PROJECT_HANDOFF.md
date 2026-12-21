@@ -1,6 +1,12 @@
 # Cup Stacking 專案交接指南
 
-> **[P6 計畫](P6_PLAN.md)｜資料驗證完成。** 沿用 V5 原 50 集，新增 100/100 集成功示範。合併後 150 集、135,258 幀，課程杯位驗證通過。暫緩改寫狀態機與 C7 後續診斷。 下方先前輪次的下一步以 P6 計畫為準。
+**[P6 正式結果](./experiment_records/p6/eval-v150/README.md)｜2026-12-21 完成。個人模型採用 V5-150 `168510`。** 同一批 50 個場景（seed 20261230），V5 25/50、T15 34/50、V5-150 **45/50（90%）**。主要比較比 V5 高 40 個百分點，雙側精確 McNemar p = 0.000036，通過預設替換門檻。
+
+沿用 V5 狀態機，原 50 集加上新增 100 集，共 135,258 幀。訓練至 169,075 步，依[事前計畫](./P6_EVAL_PLAN.md)只評估第 168,510 步的 V5-150。同更新數下比 T15 高 22 個百分點（探索性 p = 0.027）。主要比較同時增加示範與更新次數，無法單獨估計資料量的效果。
+
+下一步為團隊整合、確認公開資料與權重版本及核對分工。參見[個人成果包](report/contribution/README.md)與[交付清單](report/REQUIREMENTS.md)。
+
+## 歷史紀錄（以下決策與待辦僅適用於當時輪次）
 
 > **[C7 閉環交叉推論完成](experiment_records/p5/c7/README.md)，保留 V5 056170。** 20 對開發場景 V5／C1 提起 17／13、成功 11／13，與 C5 分列。同輸入換模型未見一致水平偏差。僅 V5 提起的場景中，C1 合爪附近杯位移中位約 32 mm，C5、C7 都觀察到。下一步優先離線追溯首次推杯時間，暫不改合爪或重訓。以下為歷史紀錄。
 
@@ -46,7 +52,7 @@
 
 <a id="summary"></a>
 
-## 0. 目前實驗結果總結（2026-12-20）
+## 0. 歷史實驗總結（2026-12-20）
 
 本節只彙整已完成的紀錄，沒有新的模擬、訓練或評估。逐項細節與原始檔見後續各節與[實驗紀錄](experiment_records/EXPERIMENT_LOG.md)。
 
@@ -69,16 +75,16 @@
 
 | 策略 | 時間戳 | 覆蓋內成功 | 覆蓋外成功 | 官方圖與判定 |
 |---|---|---|---|---|
-| [h100](cup_v5_eval-compare-h100.log) | 20261216-162030 | 1/5（20%） | N/A（0/0） | [藍杯](experiment_records/figures/v5_compare/h100/object_pose__20261216-162030__blue_cup.png) · [粉紅杯](experiment_records/figures/v5_compare/h100/object_pose__20261216-162030__pink_cup.png) · [TTL](experiment_records/figures/v5_compare/h100/object_pose__20261216-162030.ttl) |
-| [h20](cup_v5_eval-compare-h20.log) | 20261216-162454 | 0/5（0%） | N/A（0/0） | [藍杯](experiment_records/figures/v5_compare/h20/object_pose__20261216-162454__blue_cup.png) · [粉紅杯](experiment_records/figures/v5_compare/h20/object_pose__20261216-162454__pink_cup.png) · [TTL](experiment_records/figures/v5_compare/h20/object_pose__20261216-162454.ttl) |
-| [h50](cup_v5_eval-compare-h50.log) | 20261216-163325 | 0/5（0%） | N/A（0/0） | [藍杯](experiment_records/figures/v5_compare/h50/object_pose__20261216-163325__blue_cup.png) · [粉紅杯](experiment_records/figures/v5_compare/h50/object_pose__20261216-163325__pink_cup.png) · [TTL](experiment_records/figures/v5_compare/h50/object_pose__20261216-163325.ttl) |
-| [TE](cup_v5_eval-compare-te.log) | 20261216-163812 | 1/5（20%） | N/A（0/0） | [藍杯](experiment_records/figures/v5_compare/te/object_pose__20261216-163812__blue_cup.png) · [粉紅杯](experiment_records/figures/v5_compare/te/object_pose__20261216-163812__pink_cup.png) · [TTL](experiment_records/figures/v5_compare/te/object_pose__20261216-163812.ttl) |
+| h100（本機 `cup_v5_eval-compare-h100.log`） | 20261216-162030 | 1/5（20%） | N/A（0/0） | [藍杯](experiment_records/figures/v5_compare/h100/object_pose__20261216-162030__blue_cup.png) · [粉紅杯](experiment_records/figures/v5_compare/h100/object_pose__20261216-162030__pink_cup.png) · [TTL](experiment_records/figures/v5_compare/h100/object_pose__20261216-162030.ttl) |
+| h20（本機 `cup_v5_eval-compare-h20.log`） | 20261216-162454 | 0/5（0%） | N/A（0/0） | [藍杯](experiment_records/figures/v5_compare/h20/object_pose__20261216-162454__blue_cup.png) · [粉紅杯](experiment_records/figures/v5_compare/h20/object_pose__20261216-162454__pink_cup.png) · [TTL](experiment_records/figures/v5_compare/h20/object_pose__20261216-162454.ttl) |
+| h50（本機 `cup_v5_eval-compare-h50.log`） | 20261216-163325 | 0/5（0%） | N/A（0/0） | [藍杯](experiment_records/figures/v5_compare/h50/object_pose__20261216-163325__blue_cup.png) · [粉紅杯](experiment_records/figures/v5_compare/h50/object_pose__20261216-163325__pink_cup.png) · [TTL](experiment_records/figures/v5_compare/h50/object_pose__20261216-163325.ttl) |
+| TE（本機 `cup_v5_eval-compare-te.log`） | 20261216-163812 | 1/5（20%） | N/A（0/0） | [藍杯](experiment_records/figures/v5_compare/te/object_pose__20261216-163812__blue_cup.png) · [粉紅杯](experiment_records/figures/v5_compare/te/object_pose__20261216-163812__pink_cup.png) · [TTL](experiment_records/figures/v5_compare/te/object_pose__20261216-163812.ttl) |
 
 **如何解讀**　每組 5/5 都在物件位置覆蓋內。短測抽到的藍杯 3 格、粉紅杯 5 格均符合每格至少 2 集的要求。h100 和 TE 都只在回合 4 成功，不能合併成 20 個獨立樣本。覆蓋外沒有樣本，無法估計內外差距。單杯分格無法解釋這四次 h100 失敗，仍需分開分析抓握、下降切換及兩杯配對（訓練中出現 34/81 種）。
 
 ![V5 ACT 全程訓練 loss 與最後一個 epoch 的局部曲線](experiment_records/figures/cup_v5_eval_loss.png)
 
-**訓練趨勢**　[原始日誌](cup_v5_eval-train.log)每 500 步記錄一次，共 112 筆，依日誌 epoch 繪圖，未平滑。從第 500 步的 5.511 降至 epoch 0.98 的 0.157、2.00 的 0.077、4.01 的 0.047。最後 22 筆介於 0.043–0.048，最後一筆在第 56,000 步（epoch 4.98）為 0.043。訓練在 56,170 步結束，該步無單獨 loss 紀錄。後段下降趨緩，缺少驗證 loss，無法據此判定過擬合或最佳 checkpoint。
+**訓練趨勢**　原始日誌（本機 `cup_v5_eval-train.log`）每 500 步記錄一次，共 112 筆，依日誌 epoch 繪圖，未平滑。從第 500 步的 5.511 降至 epoch 0.98 的 0.157、2.00 的 0.077、4.01 的 0.047。最後 22 筆介於 0.043–0.048，最後一筆在第 56,000 步（epoch 4.98）為 0.043。訓練在 56,170 步結束，該步無單獨 loss 紀錄。後段下降趨緩，缺少驗證 loss，無法據此判定過擬合或最佳 checkpoint。
 
 **重現**　[向量圖](experiment_records/figures/cup_v5_eval_loss.svg) · [製圖腳本](experiment_records/plot_v5_loss.py)。在工作區根目錄以 `physical-ai26-course-project/.venv/bin/python experiment_records/plot_v5_loss.py` 重建圖。比較指令見[第 5 節](#workflow)，逐次替換上表時間戳。工具會清除前一輪的比較圖，每次須先把兩張 PNG 及對應 TTL 分組備份。原 store 最後保留 h100 圖。
 

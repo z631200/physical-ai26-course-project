@@ -1,6 +1,12 @@
-# 本機疊杯評估交接｜P6 資料驗證完成
+# 本機疊杯評估交接｜P6 正式驗收完成
 
-> **[P6 計畫](P6_PLAN.md)｜資料驗證完成。** 沿用 V5 原 50 集，新增 100/100 集成功示範。合併後 150 集、135,258 幀，課程杯位驗證通過。暫緩改寫狀態機與 C7 後續診斷。 預留 seed 20261230，每份不同權重 50 場，先核對配對與 seed 使用紀錄。 下方先前輪次的下一步以 P6 計畫為準。
+**[P6 正式結果](./experiment_records/p6/eval-v150/README.md)｜2026-12-21 完成。個人模型採用 V5-150 `168510`。** 同一批 50 個場景（seed 20261230），V5 25/50、T15 34/50、V5-150 **45/50（90%）**。主要比較比 V5 高 40 個百分點，雙側精確 McNemar p = 0.000036，通過預設替換門檻。
+
+沿用 V5 狀態機，原 50 集加上新增 100 集，共 135,258 幀。訓練至 169,075 步，依[事前計畫](./P6_EVAL_PLAN.md)只評估第 168,510 步的 V5-150。同更新數下比 T15 高 22 個百分點（探索性 p = 0.027）。主要比較同時增加示範與更新次數，無法單獨估計資料量的效果。
+
+三組皆使用 RTX 5070 Ti、h100、TE 關、單環境、每集 20 秒。從工作區執行 `physical-ai26-course-project/.venv/bin/python offline-checks/p6_eval_check.py three --verify` 可重驗 150 筆紀錄。無須再跑正式輪。
+
+## 歷史紀錄（以下決策與待辦僅適用於當時輪次）
 
 > **[C7 閉環交叉推論完成](experiment_records/p5/c7/README.md)，保留 V5 056170。** 20 對開發場景 V5／C1 提起 17／13、成功 11／13，與 C5 分列。同輸入換模型未見一致水平偏差。僅 V5 提起的場景中，C1 合爪附近杯位移中位約 32 mm，C5、C7 都觀察到。下一步優先離線追溯首次推杯時間，暫不改合爪或重訓。以下為歷史紀錄。
 
@@ -58,7 +64,7 @@
 
 ## 2. 本機來源與環境
 
-- [末版原件](glows-results/p3/physical-ai26-course-project/outputs/train/cup_v78_c2_act/checkpoints/056170/pretrained_model/)和[雜湊清單](glows-results/p3/cup_v78_c2_act.sha256)只讀。課程 repo 為 [physical-ai26-course-project](physical-ai26-course-project/)。不要用 local_workspace 鏡像或截斷的 011234。
+- 末版原件（本機 `glows-results/p3/physical-ai26-course-project/outputs/train/cup_v78_c2_act/checkpoints/056170/pretrained_model/`）和雜湊清單（本機 `glows-results/p3/cup_v78_c2_act.sha256`）只讀。課程 repo 為 physical-ai26-course-project（本機 `physical-ai26-course-project/`）。不要用 local_workspace 鏡像或截斷的 011234。
 - 本機 RTX 5070 Ti，驅動 580.196.07，盤點時可用 14,200 MiB、磁碟 707 GiB。啟動時重查。用本機桌面登入的 Bash，沿用實際 DISPLAY，勿照抄 VM 的 :0。模擬用 activate-sim.sh（.venv-sim），資料分析另開 Bash 用 activate-act.sh（.venv）。兩者均切到課程 repo。不要混用 .act、.sim 或執行 uv sync。
 - [Glows.ai 紀錄](experiment_records/GLOWS_AI_P3.md) §4 留給備份。雲端完整清單 56 筆，本機未完整備份早期權重及續訓狀態，不影響末版推論。最後畫面 Running，快照與釋放未確認。請使用者核對是否仍在計費，未經同意不要操作 VM、付費快照或 Release。
 
@@ -128,7 +134,7 @@ sha256sum scripts/rollout.py eval/cup_stacking_eval.py
 
 - [x] 已有輸出就先盤點，禁止覆蓋。中斷時保留殘檔並記錄原因。若自動取路徑失敗，按 rollout.log 指定的 outputs/rollout/*.jsonl 核對 header 與 checkpoint 後補存，勿直接重跑。
 - [x] 確認 h100、TE 關閉、20 秒、單環境。官方 JSONL 一筆 header、回合 0–4 各一次。逐筆核對診斷與官方狀態，查找 `[diag] attach failed`。歸檔版本、指令、截圖、日誌與雜湊。
-- [x] 對照 [V5 同 seed 五回合](physical-ai26-course-project/outputs/rollout/20261219-150547.jsonl)，同編號的兩杯初始座標、光照、指令均一致才配對。按 [P1.5 定義](PROJECT_HANDOFF.md#act-drift) 記提起、對準 A、失準 X、回正 B、下降 D、入帶 Z、開爪 R、A→D、停滯及終止缺幀。D 用 5 mm，另列 3／7 mm。
+- [x] 對照 V5 同 seed 五回合（本機 `physical-ai26-course-project/outputs/rollout/20261219-150547.jsonl`），同編號的兩杯初始座標、光照、指令均一致才配對。按 [P1.5 定義](PROJECT_HANDOFF.md#act-drift) 記提起、對準 A、失準 X、回正 B、下降 D、入帶 Z、開爪 R、A→D、停滯及終止缺幀。D 用 5 mm，另列 3／7 mm。
 - [x] 另開 Bash 做覆蓋比較，保存 stdout。即使 0/5 也如實報告，檢查正規化、動作與載入，不能補抽、換權重或改 horizon。若記錄錯位或介面異常，先排除再評估。短測不併入 P4。
 
 ```bash

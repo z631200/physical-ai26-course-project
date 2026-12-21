@@ -1,5 +1,7 @@
 # Robot Learning from Evaluation Feedback
 
+**[Cup Stacking · P6 results](local_workspace/experiment_records/p6/eval-v150/README.md)** — M144020014 selected V5-150 `168510` (45/50, seed 20261230). [Report](local_workspace/report/report_draft.md) · [Evidence and figures](local_workspace/report/contribution/README.md)
+
 This repository provides a simulation-based learning framework for robot manipulation, covering three pick-and-place tasks. It includes tools for recording demonstrations in Isaac Lab using a provided state machine or keyboard teleoperation, verifying collected datasets, training imitation-learning policies with LeRobot, and evaluating trained policies using a provided rollout script.
 
 > **Platform:** Linux with an NVIDIA GPU. Simulation runs on the host in the

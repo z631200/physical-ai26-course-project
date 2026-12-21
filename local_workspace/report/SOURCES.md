@@ -1,5 +1,14 @@
 # Sources of the numbers in report_draft.md
 
+## P6 evidence for sections 2.5, 3.3 and 4.8
+
+- [Collection and merge checks](../experiment_records/p6/README.md) and [source batches](contribution/datasets.csv). Count each save once.
+- [Training plan](../P6_PLAN.md), [training log](../glows-results/p6/cup_v5_p6_150-train.log) and [checkpoint manifest](../glows-results/p6/cup_v5_p6_150-candidate.sha256). The selected step was 168,510. The run ended at 169,075.
+- [Evaluation protocol](../P6_EVAL_PLAN.md), [paired results](../experiment_records/p6/eval-v150/README.md), [summary](../experiment_records/p6/eval-v150/summary.json) and [150 episode records](../experiment_records/p6/eval-v150/episodes.csv). The initial two-policy evaluation is included once in the three-policy table.
+- In the restored workspace run `physical-ai26-course-project/.venv/bin/python offline-checks/p6_eval_check.py three --verify`. See the [figure and table guide](contribution/README.md). Six formal seeds cover 15 policy runs of 50 episodes each. P1-B is a separate development check.
+
+## Earlier experiments
+
 All paths are relative to the workspace root (`~/桌面/phyai_team`). Every figure can be rebuilt offline (no simulator,
 no GPU) with `physical-ai26-course-project/.venv/bin/python experiment_records/<script>`.
 

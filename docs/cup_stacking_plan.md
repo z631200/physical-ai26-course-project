@@ -2,7 +2,15 @@
 
 [Research decisions](../local_workspace/CUP_STACKING_PROPOSAL.md) · [Assignment checklist](../local_workspace/report/REQUIREMENTS.md) · [P5 commands](../local_workspace/P5_RUNBOOK.md) · [Report draft](../local_workspace/report/report_draft.md)
 
-## Completed comparison
+## P6 decision
+
+On 50 matched scenes (seed 20261230), **V5-150 `168510` succeeded in 45/50 (90%)**. V5 `056170` succeeded in 25/50 (50%) and T15 `168510` in 34/50 (68%). The prespecified comparison with V5 gained 40 percentage points (two-sided exact McNemar p = 0.000036). **M144020014 selected V5-150** under the replacement rule. Team selection remains open.
+
+The original V5 controller produced 100 additional demonstrations. The merged dataset contains 150 episodes and 135,258 frames. Training ran to 169,075 updates. We selected step 168,510 before evaluation to match T15. The exploratory comparison with T15 gained 22 points (p = 0.027). T15 gained 18 points over V5 (p = 0.078). The primary comparison changed both data volume and update count. T15 resumed across machines with a rebuilt data order. Each configuration used one training seed.
+
+[Full results](../local_workspace/experiment_records/p6/eval-v150/README.md) · [Report materials](../local_workspace/report/contribution/README.md)
+
+## Earlier comparisons (P4)
 
 The task is `HCIS-CupStacking-SingleArm-v0`. ACT observes front and wrist RGB and the nine joint states. The official evaluator checks the first qualifying stack within 20 seconds. The P4 runs used seed 20261217, 50 matched trials per policy, horizon 100 and no temporal ensembling.
 
@@ -14,7 +22,7 @@ The task is `HCIS-CupStacking-SingleArm-v0`. ACT observes front and wrist RGB an
 
 The paired difference for V7.8-C2 versus V5 was −2 percentage points (exact McNemar p = 1.0). Keep V5 056170 as the baseline. All P4 trials were within each model’s per-cup coverage. Out-of-coverage success is N/A.
 
-## P5 status
+## Historical P5 status
 
 P5-A is complete. With seed 20261221, V5 056170 succeeded on 20/50 matched trials and Hybrid R1 056170 on 14/50. The paired difference was −12 percentage points (exact McNemar p = 0.263). Both policies were evaluated entirely within their respective position coverage. We retained V5 056170. See the [A5 acceptance record](../local_workspace/experiment_records/p5/A5.md) and [A6 analysis](../local_workspace/experiment_records/p5/A6.md).
 

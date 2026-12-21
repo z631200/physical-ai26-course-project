@@ -24,10 +24,10 @@ count, Wilson interval and McNemar p-value was recomputed from the paired counts
 2. **Better-looking demonstrations did not help.** We tried four changes to demonstration *quality*: smoother
    carry (V7.8-C2), a hybrid carry, phase reweighting and recovery demonstrations. None beat the V5 baseline
    (−12 to −2 percentage points, all p ≥ 0.26).
-3. **More demonstrations helped a lot.** Adding 100 new V5 demonstrations (150 in total) raised success from
+3. **The expanded run passed the selection rule.** With 150 demonstrations and triple the updates, success rose from
    25/50 to **45/50 (90%)** on the same 50 scenes: **+40 points, p = 3.6×10⁻⁵**.
-4. **The gain comes from data, not only from longer training.** At the same number of updates (168,510), the
-   150-demo model beat the 50-demo model T15 by +22 points (45 vs 34/50, p = 0.027). Longer training alone gave
+4. **V5-150 also led at equal updates (exploratory).** At the same number of updates (168,510), the
+   150-demo model beat the 50-demo model T15 by +22 points (45 vs 34/50, p = 0.027). T15 exceeded V5 by
    +18 points (p = 0.078). The 150-demo model also succeeded 12/13 times on cup-cell pairs that appear nowhere
    in its training data.
 5. **Paired evaluation was essential.** The same V5 weights scored 18–25/50 across six evaluation seeds. Only
@@ -126,7 +126,7 @@ so compared models differ only in their data or their number of updates.
 |---|---|---:|---:|---|
 | V3, V5, V7.8-C2, Hybrid, Weighted, C1 | 50 episodes each | 56,170 (V3: 58,630) | ≈5 | from scratch; V3 ≈58 min (local) |
 | T10 / T15 | V5's 50 episodes | 112,340 / 168,510 | ≈10 / ≈15 | V5 continued from 56,170 with optimizer state; 1 h 58 min on Glows.ai |
-| **V5-150** | **150 episodes, 135,258 frames** | **168,510** (run to 169,075) | ≈5 | **from scratch, ≈1 h 50 min on Glows.ai; final loss 0.027** |
+| **V5-150** | **150 episodes, 135,258 frames** | **168,510** (run to 169,075) | ≈5 | **from scratch, ≈1 h 50 min on Glows.ai; last logged loss 0.027 at 169,000** |
 
 **How we picked checkpoints.** Each evaluated checkpoint was fixed before evaluation. For V5 it was the final
 checkpoint, 056170. The P1-B replication found no evidence that the earlier 044936 was better (p = 0.344). For
@@ -183,8 +183,7 @@ more robust in general, rather than letting it memorise specific scenes. (These 
 and not corrected for multiple tests.)
 
 **Was the data sufficient?** By the course spec, yes: every cell was covered from V3 onward. In practice, no:
-50 episodes were not enough. Iterations 3–6 changed demonstration quality without effect. Iteration 7 tripled
-the amount of data and gave the decisive improvement.
+50 episodes were not enough. Iterations 3–6 changed demonstration quality without effect. P6 tripled both the number of demonstrations and the update count relative to V5 and passed the replacement threshold.
 
 ### 4.2 Policy results
 
@@ -220,7 +219,7 @@ the amount of data and gave the decisive improvement.
 | Success after lifting | 25/36 | 34/40 | 45/46 |
 | Failures: never lifted / aligned then failed / other | 14 / 10 / 1 | 10 / 6 / 0 | 4 / 1 / 0 |
 
-V5-150 is the first model to clear the replacement rule, so it **replaces V5** as our final model.
+V5-150 is the first model to clear the replacement rule, so it **replaces V5** as this member’s selected model.
 
 **Rollout screenshots** (front and wrist views, chosen by a rule fixed in advance):
 
@@ -244,7 +243,7 @@ Two failure modes dominated before P6:
 2. **Aligned, then lost alignment before descent.** The policy holds the cup above the pink cup at 125–133 mm,
    drifts forward along the carry direction, and only then lowers it.
    - P4: 16 of V5's 18 aligned failures followed this pattern.
-   - P6: V5 10, T15 6, **V5-150 1**.
+   - P6 failures after alignment (all timings combined): V5 10, T15 6, **V5-150 1**.
    - The scripted V5 demonstrations never do this: all 50 stay aligned after first alignment.
 
 With 150 demonstrations, both failure modes nearly disappear. Almost no failure was caused by the time limit
@@ -259,17 +258,13 @@ itself: about 2 of 279 earlier failures could have been time-limited.
 
 ## 5. Discussion (insights and lessons)
 
-- **Quantity beat polish.** Reducing demonstration overshoot by two orders of magnitude changed nothing
-  measurable. Tripling the number of ordinary V5 demonstrations raised success from 50% to 90%. The policy's
-  failures (grasp offset, drift while hovering) were never present in the demonstrations. More varied examples
-  fixed them; cleaner examples did not.
+- **The expanded run passed the selection threshold.** At roughly five passes each, V5-150 scored 90% and V5 scored 50%. Both missed grasps and failures after alignment decreased.
 - **Recovery demonstrations change behaviour but not the score.** C1 policies re-centred after a forward
   overshoot far more often (10/12 vs 4/14), but lifted less often (25/50 vs 35/50).
 - **Spec coverage is necessary but not sufficient.** All our datasets met the 3×3 spec from V3 onward, yet
   success only rose when we added data. Cell pairs (34 → 64 of 81) are a finer measure of diversity. Still,
   V5-150 also succeeds on pairs it never saw, so the gain is not only about covering specific pairs.
-- **Training loss does not rank policies.** V5, T15 and V5-150 reach nearly identical loss at the same update
-  count, yet they succeed 25, 34 and 45 times out of 50.
+- **Training loss does not rank policies.** The three loss curves overlap early in training. The selected checkpoints have different update counts and score 25, 34 and 45 out of 50.
 - **Results vary a lot between seeds.** The same V5 weights scored 18–25/50 across six evaluation seeds. Results
   from different seeds, or from different team members, cannot be compared directly. Only paired runs can.
 - **Limitations.**
@@ -278,7 +273,7 @@ itself: about 2 of 279 earlier failures could have been time-limited.
   - T15 was resumed on a different machine with a rebuilt data order. V5-150 was trained from scratch on
     another machine.
   - The primary P6 comparison changes data size and update count together. The V5-150 vs T15 comparison
-    separates the two but is exploratory.
+    matches update counts but remains exploratory because training histories differ.
   - Subgroup p-values are not corrected for multiple tests.
 
 ---
@@ -289,7 +284,7 @@ itself: about 2 of 279 earlier failures could have been time-limited.
   controllers, and the recording, merging and verification scripts.
 - Collected and verified every dataset in `datasets.csv` (407 saved episodes).
 - Trained ACT locally and on Glows.ai: V3, V5, V7.8-C2, Hybrid, Weighted, T10/T15, C1 and V5-150.
-- Designed and ran the paired evaluation protocol (7 formal rounds, 810 official rollouts, plus development
+- Designed and ran the paired evaluation protocol (6 formal rounds, 750 official rollouts, plus development
   tests) and the failure diagnostics.
 - Drafted the long English report and the figures.
 
@@ -301,8 +296,8 @@ percentage split; it must total 100%.
 | Resource | Status |
 |---|---|
 | GitHub | Code and records are on `z631200/physical-ai26-course-project` (branch `cup-stacking-v7-results`) and on the team repo branch `b_M144020014`. The team must choose which link the report uses |
-| HF datasets | **Not uploaded yet.** At least `cup_v5_p6_150` (training set of the best model) and `cup_v5_eval` (baseline). Record each commit hash |
-| HF best checkpoint | **Not uploaded yet.** V5-150, checkpoint 168510 (45/50) |
+| HF datasets | **Public revision pending verification.** At least `cup_v5_p6_150` (training set of the best model) and `cup_v5_eval` (baseline). Record each commit hash |
+| HF best checkpoint | **Public revision pending verification.** V5-150, checkpoint 168510 (45/50) |
 
 **Note for the team.** A teammate's widepos policy also reached about 90% (47/50), but on evaluation seed 42,
 not on our seed 20261230. The two numbers cannot be compared directly. To choose the team's single best

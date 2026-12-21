@@ -1,6 +1,12 @@
 # Cup Stacking 本機工作區快照
 
-目前依 [P6 計畫](P6_PLAN.md)保留 V5 原 50 集並新增 100 集。合併後 150 集、135,258 幀，驗證已通過。另見 [研究規劃](CUP_STACKING_PROPOSAL.md)、[作業核對](report/REQUIREMENTS.md)及 [HF 比較](experiment_records/hf_20261220/README.md)，結果總覽在第 0 節。這裡保存本機工作區（repo 的上一層目錄 `~/桌面/phyai_team`）的快照，交接與報告文件更新至 2026-12-21（[C7 閉環觀測交叉推論完成](experiment_records/p5/c7/README.md)，保留 V5）。原始腳本預期與 `physical-ai26-course-project/` 目錄並列，請從上一層啟動。
+**[P6 正式結果](./experiment_records/p6/eval-v150/README.md)｜2026-12-21 完成。個人模型採用 V5-150 `168510`。** 同一批 50 個場景（seed 20261230），V5 25/50、T15 34/50、V5-150 **45/50（90%）**。主要比較比 V5 高 40 個百分點，雙側精確 McNemar p = 0.000036，通過預設替換門檻。
+
+沿用 V5 狀態機，原 50 集加上新增 100 集，共 135,258 幀。訓練至 169,075 步，依[事前計畫](./P6_EVAL_PLAN.md)只評估第 168,510 步的 V5-150。同更新數下比 T15 高 22 個百分點（探索性 p = 0.027）。主要比較同時增加示範與更新次數，無法單獨估計資料量的效果。
+
+[交接](PROJECT_HANDOFF.md) · [英文報告](report/report_draft.md) · [個人成果包](report/contribution/README.md) · [交付清單](report/REQUIREMENTS.md)
+
+原始腳本預期與 `physical-ai26-course-project/` 並列，請從上一層啟動。
 
 還原後從工作區根目錄執行 `sha256sum -c experiment_records/p5/A2R.sha256` 複核 [A2 修訂版](experiment_records/p5/A2R.md)。暫存資料集不在快照內。自測需要本機資料集 `cup_v5_eval` 與 `cup_v78_c2_act_b505` 及對應診斷。詳見 [P5 派工手冊](P5_RUNBOOK.md)。
 

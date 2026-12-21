@@ -1,5 +1,7 @@
 # P6 本機正式評估｜V5 056170 與 T15 168510
 
+本頁保留首兩組結果。最終選模及第三組配對見[三組正式評估](../eval-v150/README.md)，採用 V5-150 `168510`。
+
 2026-12-21 台北 18:26–19:15，本機 RTX 5070 Ti（驅動 580.196.07），兩組並行。seed 20261230，各 50 回合，單環境、ACT h100（chunk 100）、TE 關、60 Hz、每回合上限 20 秒（1,200 步）。官方 `eval/cup_stacking_eval.py`（`5e9afa82…`）與 `scripts/rollout.py`（`0179bb5a…`）的 SHA-256 在執行前後一致，程式、成功條件與評估分布均未改動。兩組都使用原 50 集訓練的權重，store 為 `stores/cup_v5_eval`。
 
 [統計](summary.json) · [逐回合](episodes.csv) · [截圖](figures/README.md) · [執行紀錄](../eval-formal-run.log)

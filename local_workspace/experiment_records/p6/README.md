@@ -1,4 +1,4 @@
-# P6｜V5 示範擴量完成
+# P6｜V5 示範擴量、訓練與評估完成
 
 2026-12-21。原版 V5 在 seed 1010 的 100 次嘗試全數成功，新增 90,323 幀。合併原 seed 505 的 50 集、44,935 幀後，共 **150 集、135,258 幀、60 Hz**。資料集位於 `physical-ai26-course-project/datasets/local/cup_v5_p6_150`。
 
@@ -7,12 +7,18 @@
 - [課程杯位驗證](verify.log)通過。藍杯、粉杯各 9/9 格，每格至少 2 集。146 集兩杯皆在界內，4 集有邊界警告，原始組 2 集與新增組 2 集。界外杯位未計入相應格子的覆蓋。
 - 雙杯格對從 34/81 增為 64/81，新增 30 種，其中合併後有 44 種格對至少出現兩次。[藍杯覆蓋圖](object_pose__blue_cup.png) · [粉杯覆蓋圖](object_pose__pink_cup.png)
 
-錄製日誌為 `record-seed1010.log`，逐次診斷為工作區 `diagnostics/cup_v5_p6_add100.jsonl`。資料階段已完成。後續預定訓練步數為 169,075，並另存 168,510 步作等更新數對照。[P6 實驗計畫](../../P6_PLAN.md)
+錄製日誌為 `record-seed1010.log`，逐次診斷為工作區 `diagnostics/cup_v5_p6_add100.jsonl`。
+
+**[P6 正式結果](../../experiment_records/p6/eval-v150/README.md)｜2026-12-21 完成。個人模型採用 V5-150 `168510`。** 同一批 50 個場景（seed 20261230），V5 25/50、T15 34/50、V5-150 **45/50（90%）**。主要比較比 V5 高 40 個百分點，雙側精確 McNemar p = 0.000036，通過預設替換門檻。
+
+沿用 V5 狀態機，原 50 集加上新增 100 集，共 135,258 幀。訓練至 169,075 步，依[事前計畫](../../P6_EVAL_PLAN.md)只評估第 168,510 步的 V5-150。同更新數下比 T15 高 22 個百分點（探索性 p = 0.027）。主要比較同時增加示範與更新次數，無法單獨估計資料量的效果。
+
+[訓練與選模紀錄](../../P6_PLAN.md) · [三組統計](eval-v150/summary.json) · [逐場資料](eval-v150/episodes.csv)
 
 ## Glows.ai 訓練與正式候選
 
 2026-12-21。RTX 6000 Ada 上的 7 步短訓通過，第 3、6、7 步權重均可載入。正式 ACT 從頭訓練 169,075 步，歷時約 1 小時 50 分。遠端驗證通過 56,170、112,340、168,510、169,075 四份 checkpoint。正式候選為 **168,510 步**。
 
-本機已下載候選的 7 個推論檔與訓練日誌，共 8 項 SHA-256 核對通過。訓練設定符合 seed 123、batch 4、h100、TE 關閉，日誌共 338 筆有限 loss，最後一筆為 0.027。
+本機已下載候選的 7 個推論檔與訓練日誌，共 8 項 SHA-256 核對通過。訓練設定符合 seed 123、batch 4、h100、TE 關閉，日誌共 338 筆有限 loss，最後一筆（169,000 步）為 0.027。
 
-本機候選位於 `glows-results/p6/physical-ai26-course-project/outputs/train/cup_v5_p6_150/checkpoints/168510/pretrained_model`，來源清單為同一備份根目錄的 `cup_v5_p6_150-candidate.sha256`。V5 與 T15 的正式紀錄已驗收，接續評估 V5-150 後以相同的 50 個場景配對。[本機 V5 與 T15 結果](eval/README.md)
+本機候選位於 `glows-results/p6/physical-ai26-course-project/outputs/train/cup_v5_p6_150/checkpoints/168510/pretrained_model`，來源清單為同一備份根目錄的 `cup_v5_p6_150-candidate.sha256`。[首兩組結果](eval/README.md)已併入[三組配對](eval-v150/README.md)。
