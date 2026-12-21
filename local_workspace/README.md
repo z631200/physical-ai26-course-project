@@ -1,6 +1,6 @@
 # Cup Stacking 本機工作區快照
 
-先讀 [研究規劃](CUP_STACKING_PROPOSAL.md)、[作業核對](report/REQUIREMENTS.md)及 [HF 比較](experiment_records/hf_20261220/README.md)，結果總覽在第 0 節。這裡保存本機工作區（repo 的上一層目錄 `~/桌面/phyai_team`）的快照，交接與報告文件更新至 2026-12-21（[C6 抓取診斷完成](experiment_records/p5/c6/README.md)，保留 V5）。原始腳本預期與 `physical-ai26-course-project/` 目錄並列，請從上一層啟動。
+先讀 [研究規劃](CUP_STACKING_PROPOSAL.md)、[作業核對](report/REQUIREMENTS.md)及 [HF 比較](experiment_records/hf_20261220/README.md)，結果總覽在第 0 節。這裡保存本機工作區（repo 的上一層目錄 `~/桌面/phyai_team`）的快照，交接與報告文件更新至 2026-12-21（[C7 閉環觀測交叉推論完成](experiment_records/p5/c7/README.md)，保留 V5）。原始腳本預期與 `physical-ai26-course-project/` 目錄並列，請從上一層啟動。
 
 還原後從工作區根目錄執行 `sha256sum -c experiment_records/p5/A2R.sha256` 複核 [A2 修訂版](experiment_records/p5/A2R.md)。暫存資料集不在快照內。自測需要本機資料集 `cup_v5_eval` 與 `cup_v78_c2_act_b505` 及對應診斷。詳見 [P5 派工手冊](P5_RUNBOOK.md)。
 
