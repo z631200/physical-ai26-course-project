@@ -1,0 +1,17 @@
+checks ok: stage formal, seed 20261230, rounds v5 50 t15 50, evaluator + rollout.py hashes, display :1, sources, dirs free
+NVIDIA GeForce RTX 5070 Ti, 1525 MiB, 14293 MiB
+disk free: 681G
+=== v5 (V5 056170) start 2026-12-21 18:26:40 run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p6/eval/v5
+    v5 claimed 20261221-182658.jsonl (header checkpoint ok) 18:27:46
+=== t15 (T15 168510) start 2026-12-21 18:27:51 run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p6/eval/t15
+    t15 claimed 20261221-182811.jsonl (header checkpoint ok) 18:28:57
+    both alive after T15 claim; GPU 12951 MiB, 2868 MiB
+=== v5 end rc=0 official=20261221-182658.jsonl shots=512
+[Evaluation] Final success rate: 0.500  [25/50]
+    official log ok: 50 episodes, 25 succeeded
+    compare ok:   success: 25/50 covered vs 0/0 not covered
+=== t15 end rc=0 official=20261221-182811.jsonl shots=477
+[Evaluation] Final success rate: 0.680  [34/50]
+    official log ok: 50 episodes, 34 succeeded
+    compare ok:   success: 34/50 covered vs 0/0 not covered
+P6 formal runs complete 2026-12-21 19:15:42

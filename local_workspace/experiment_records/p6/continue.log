@@ -1,0 +1,6 @@
+Waiting for the seed-1010 recorder to finalize.
+New successful episodes remaining: 0
+Validate all meta data:   0%|          | 0/2 [00:00<?, ?it/s]Validate all meta data: 100%|██████████| 2/2 [00:00<00:00, 79137.81it/s]
+Copy data and videos:   0%|          | 0/2 [00:00<?, ?it/s]Copy data and videos:  50%|█████     | 1/2 [00:00<00:00,  3.02it/s]Copy data and videos: 100%|██████████| 2/2 [00:01<00:00,  1.75it/s]Copy data and videos: 100%|██████████| 2/2 [00:01<00:00,  1.87it/s]
+Verified 150 episodes, 135258 frames, 900 pixel-identical camera samples
+P6 DATA VERIFIED

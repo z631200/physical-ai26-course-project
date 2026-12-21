@@ -1,0 +1,57 @@
+Processing observation.images.wrist video files:   0%|          | 0/1 [00:00<?, ?it/s]Processing observation.images.wrist video files: 100%|██████████| 1/1 [00:00<00:00,  9.68it/s]Processing observation.images.wrist video files: 100%|██████████| 1/1 [00:00<00:00,  9.65it/s]
+Processing observation.images.front video files:   0%|          | 0/1 [00:00<?, ?it/s]Processing observation.images.front video files: 100%|██████████| 1/1 [00:00<00:00, 12.15it/s]
+Processing data files:   0%|          | 0/1 [00:00<?, ?it/s]Processing data files: 100%|██████████| 1/1 [00:00<00:00,  7.74it/s]Processing data files: 100%|██████████| 1/1 [00:00<00:00,  7.73it/s]
+Processing episodes metadata:   0%|          | 0/3 [00:00<?, ?it/s]Processing episodes metadata: 100%|██████████| 3/3 [00:00<00:00, 81.57it/s]
+Processing observation.images.wrist video files:   0%|          | 0/1 [00:00<?, ?it/s]Processing observation.images.wrist video files: 100%|██████████| 1/1 [00:00<00:00, 10.92it/s]
+Processing observation.images.front video files:   0%|          | 0/1 [00:00<?, ?it/s]Processing observation.images.front video files: 100%|██████████| 1/1 [00:00<00:00, 12.77it/s]
+Processing data files:   0%|          | 0/1 [00:00<?, ?it/s]Processing data files: 100%|██████████| 1/1 [00:00<00:00,  9.34it/s]Processing data files: 100%|██████████| 1/1 [00:00<00:00,  9.34it/s]
+Processing episodes metadata:   0%|          | 0/2 [00:00<?, ?it/s]Processing episodes metadata: 100%|██████████| 2/2 [00:00<00:00, 93.92it/s]
+Validate all meta data:   0%|          | 0/2 [00:00<?, ?it/s]Validate all meta data: 100%|██████████| 2/2 [00:00<00:00, 102300.10it/s]
+Copy data and videos:   0%|          | 0/2 [00:00<?, ?it/s]Copy data and videos: 100%|██████████| 2/2 [00:00<00:00,  9.40it/s]Copy data and videos: 100%|██████████| 2/2 [00:00<00:00,  9.40it/s]
+{
+  "episodes": 5,
+  "frames": 4770,
+  "fps": 60,
+  "problems": [],
+  "max_timestamp_error": 8.900960288826809e-07,
+  "video_packets": {
+    "observation.images.front/0/0": [
+      4770,
+      4770
+    ],
+    "observation.images.wrist/0/0": [
+      4770,
+      4770
+    ]
+  },
+  "stats_max_abs_error": {
+    "action/mean": 4.878646422401545e-07,
+    "action/std": 5.096784530256304e-06,
+    "action/min": 0.0,
+    "action/max": 0.0,
+    "observation.state/mean": 6.815922337644054e-07,
+    "observation.state/std": 8.870981003272771e-06,
+    "observation.state/min": 0.0,
+    "observation.state/max": 0.0,
+    "object_position.blue_cup/mean": 4.214160847837434e-06,
+    "object_position.blue_cup/std": 0.0003307672386217639,
+    "object_position.blue_cup/min": 0.0,
+    "object_position.blue_cup/max": 0.0,
+    "object_position.pink_cup/mean": 1.0556294983921077e-05,
+    "object_position.pink_cup/std": 0.013826213095334742,
+    "object_position.pink_cup/min": 0.0,
+    "object_position.pink_cup/max": 0.0
+  },
+  "video_checked": 30,
+  "untouched_identical": true,
+  "reencoded_psnr_min": null,
+  "reencoded_max_abs": null,
+  "sources": [
+    "cup_v5_eval/0",
+    "cup_v5_eval/1",
+    "cup_v5_eval/2",
+    "cup_p5a_hybrid_r1/0",
+    "cup_p5a_hybrid_r1/1"
+  ],
+  "matching_video_streams": 10
+}

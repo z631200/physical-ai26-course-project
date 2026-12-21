@@ -1,0 +1,291 @@
+{
+  "stage": "dev",
+  "seed": 20261231,
+  "rounds": 2,
+  "store": "cup_v5_eval",
+  "models": {
+    "v5": {
+      "overall": {
+        "n": 2,
+        "successes": 1,
+        "wilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ]
+      },
+      "classes": {
+        "not lifted": 1,
+        "success": 1
+      },
+      "events": {
+        "lift": 1,
+        "A": 1,
+        "D": 1,
+        "Z": 0,
+        "R": 0
+      },
+      "after_alignment": {
+        "n": 1,
+        "successes": 1,
+        "wilson95": [
+          0.20654931437723745,
+          1
+        ]
+      },
+      "after_lift": {
+        "n": 1,
+        "successes": 1,
+        "wilson95": [
+          0.20654931437723745,
+          1
+        ]
+      },
+      "high_close": 0,
+      "high_close_lift": 0,
+      "approach": {
+        "h200": {
+          "n": 2,
+          "median": 18.6935
+        },
+        "close_z": {
+          "n": 2,
+          "median": 70.15
+        },
+        "close_xy": {
+          "n": 2,
+          "median": 13.259
+        },
+        "close_step": {
+          "n": 2,
+          "median": 398.0
+        }
+      },
+      "descent_failures": {
+        "3": {},
+        "5": {},
+        "7": {}
+      },
+      "breakdown": {
+        "in_distribution": {
+          "True": {
+            "n": 2,
+            "successes": 1,
+            "wilson95": [
+              0.09453120573423074,
+              0.9054687942657693
+            ]
+          },
+          "False": {
+            "n": 0,
+            "successes": 0,
+            "wilson95": null
+          },
+          "None": {
+            "n": 0,
+            "successes": 0,
+            "wilson95": null
+          }
+        },
+        "pair_seen_own": {
+          "True": {
+            "n": 2,
+            "successes": 1,
+            "wilson95": [
+              0.09453120573423074,
+              0.9054687942657693
+            ]
+          },
+          "False": {
+            "n": 0,
+            "successes": 0,
+            "wilson95": null
+          },
+          "None": {
+            "n": 0,
+            "successes": 0,
+            "wilson95": null
+          }
+        }
+      },
+      "frames": 21,
+      "official": "20261221-181619",
+      "official_path": "/home/cheng/\u684c\u9762/phyai_team/physical-ai26-course-project/outputs/rollout/20261221-181619.jsonl",
+      "official_sha256": "a5acdc118986af72a40cd26823616d3c8ad33391f8dd556f358827aa3cedbd1d",
+      "step": "056170",
+      "coverage": {
+        "compare_in_distribution": {
+          "runs": 2,
+          "successes": 1
+        },
+        "inside": {
+          "n": 2,
+          "successes": 1,
+          "wilson95": [
+            0.09453120573423074,
+            0.9054687942657693
+          ]
+        },
+        "outside": "N/A (0 runs outside coverage)"
+      }
+    },
+    "t15": {
+      "overall": {
+        "n": 2,
+        "successes": 1,
+        "wilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ]
+      },
+      "classes": {
+        "not lifted": 1,
+        "success": 1
+      },
+      "events": {
+        "lift": 1,
+        "A": 1,
+        "D": 1,
+        "Z": 0,
+        "R": 0
+      },
+      "after_alignment": {
+        "n": 1,
+        "successes": 1,
+        "wilson95": [
+          0.20654931437723745,
+          1
+        ]
+      },
+      "after_lift": {
+        "n": 1,
+        "successes": 1,
+        "wilson95": [
+          0.20654931437723745,
+          1
+        ]
+      },
+      "high_close": 0,
+      "high_close_lift": 0,
+      "approach": {
+        "h200": {
+          "n": 2,
+          "median": 15.292
+        },
+        "close_z": {
+          "n": 2,
+          "median": 69.15
+        },
+        "close_xy": {
+          "n": 2,
+          "median": 12.008
+        },
+        "close_step": {
+          "n": 2,
+          "median": 390.0
+        }
+      },
+      "descent_failures": {
+        "3": {},
+        "5": {},
+        "7": {}
+      },
+      "breakdown": {
+        "in_distribution": {
+          "True": {
+            "n": 2,
+            "successes": 1,
+            "wilson95": [
+              0.09453120573423074,
+              0.9054687942657693
+            ]
+          },
+          "False": {
+            "n": 0,
+            "successes": 0,
+            "wilson95": null
+          },
+          "None": {
+            "n": 0,
+            "successes": 0,
+            "wilson95": null
+          }
+        },
+        "pair_seen_own": {
+          "True": {
+            "n": 2,
+            "successes": 1,
+            "wilson95": [
+              0.09453120573423074,
+              0.9054687942657693
+            ]
+          },
+          "False": {
+            "n": 0,
+            "successes": 0,
+            "wilson95": null
+          },
+          "None": {
+            "n": 0,
+            "successes": 0,
+            "wilson95": null
+          }
+        }
+      },
+      "frames": 21,
+      "official": "20261221-181900",
+      "official_path": "/home/cheng/\u684c\u9762/phyai_team/physical-ai26-course-project/outputs/rollout/20261221-181900.jsonl",
+      "official_sha256": "794f96114ffc3e63c9199c7a0faf24af15ab084ebcc15647124955dda4acf026",
+      "step": "168510",
+      "coverage": {
+        "compare_in_distribution": {
+          "runs": 2,
+          "successes": 1
+        },
+        "inside": {
+          "n": 2,
+          "successes": 1,
+          "wilson95": [
+            0.09453120573423074,
+            0.9054687942657693
+          ]
+        },
+        "outside": "N/A (0 runs outside coverage)"
+      }
+    }
+  },
+  "comparisons": {
+    "t15_vs_v5": {
+      "role": "P6 exploratory comparison (same 50 demonstrations, 3x the updates)",
+      "success": {
+        "matched": 2,
+        "both": 1,
+        "only_t15": 0,
+        "only_v5": 0,
+        "neither": 1,
+        "difference": 0.0,
+        "mcnemar_two_sided": null,
+        "verdict": "tie (no discordant pairs)"
+      },
+      "lift": {
+        "matched": 2,
+        "both": 1,
+        "only_t15": 0,
+        "only_v5": 0,
+        "neither": 1,
+        "difference": 0.0,
+        "mcnemar_two_sided": null,
+        "verdict": "tie (no discordant pairs)"
+      },
+      "both_lifted_success": {
+        "matched": 1,
+        "both": 1,
+        "only_t15": 0,
+        "only_v5": 0,
+        "neither": 0,
+        "difference": 0.0,
+        "mcnemar_two_sided": null,
+        "verdict": "tie (no discordant pairs)"
+      }
+    }
+  }
+}

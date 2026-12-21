@@ -1,0 +1,17 @@
+checks ok: stage overlap, seed 20261232, rounds v5 6 t15 2, evaluator + rollout.py hashes, display :1, sources, dirs free
+NVIDIA GeForce RTX 5070 Ti, 1410 MiB, 14408 MiB
+disk free: 681G
+=== v5 (V5 056170) start 2026-12-21 18:21:09 run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p6/dev-overlap/v5
+    v5 claimed 20261221-182127.jsonl (header checkpoint ok) 18:21:59
+=== t15 (T15 168510) start 2026-12-21 18:22:04 run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p6/dev-overlap/t15
+    t15 claimed 20261221-182225.jsonl (header checkpoint ok) 18:23:12
+    both alive after T15 claim; GPU 12946 MiB, 2872 MiB
+=== v5 end rc=0 official=20261221-182127.jsonl shots=65
+[Evaluation] Final success rate: 0.333  [2/6]
+    official log ok: 6 episodes, 2 succeeded
+    compare ok:   success: 2/6 covered vs 0/0 not covered
+=== t15 end rc=0 official=20261221-182225.jsonl shots=21
+[Evaluation] Final success rate: 0.500  [1/2]
+    official log ok: 2 episodes, 1 succeeded
+    compare ok:   success: 1/2 covered vs 0/0 not covered
+P6 overlap runs complete 2026-12-21 18:26:14

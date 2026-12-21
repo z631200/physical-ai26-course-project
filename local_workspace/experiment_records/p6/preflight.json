@@ -1,0 +1,11 @@
+{
+  "commit": "5173243f895e0cbc95821d92dba2267b78fb4310",
+  "gpu": "RTX 5070 Ti, 580.196.07",
+  "original_dataset": {
+    "name": "cup_v5_eval",
+    "seed": 505,
+    "episodes": 50,
+    "frames": 44935
+  },
+  "seed1010_previously_found": false
+}

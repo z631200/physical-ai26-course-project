@@ -1,0 +1,11 @@
+checks ok: stage formal, seed 20261230, models v150, rounds v150=50 , evaluator + rollout.py hashes, display :1, sources, dirs free
+NVIDIA GeForce RTX 5070 Ti, 1626 MiB, 14192 MiB
+disk free: 681G
+=== v150 (V5-150 168510) start 2026-12-21 20:47:44 run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p6/eval/v150
+    v150 claimed 20261221-204802.jsonl (header checkpoint ok) 20:48:36
+=== v150 end rc=0 official=20261221-204802.jsonl shots=430
+[Evaluation] Final success rate: 0.900  [45/50]
+    official log ok: 50 episodes, 45 succeeded
+    compare ok:   success: 45/50 covered vs 0/0 not covered
+P6 formal runs complete 2026-12-21 21:14:07
+runner rc=0
