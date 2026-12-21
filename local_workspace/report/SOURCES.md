@@ -7,6 +7,10 @@
 - [Evaluation protocol](../P6_EVAL_PLAN.md), [paired results](../experiment_records/p6/eval-v150/README.md), [summary](../experiment_records/p6/eval-v150/summary.json) and [150 episode records](../experiment_records/p6/eval-v150/episodes.csv). The initial two-policy evaluation is included once in the three-policy table.
 - In the restored workspace run `physical-ai26-course-project/.venv/bin/python offline-checks/p6_eval_check.py three --verify`. See the [figure and table guide](contribution/README.md). Six formal seeds cover 15 policy runs of 50 episodes each. P1-B is a separate development check.
 
+## Cross-team supplementary experiment (section 4.9)
+
+The two comparisons reuse the same 50 V5-150 episodes. Each opponent contributed one archived run. [Episode records](../experiment_records/p6/seed42-tera/episodes.csv) · [Statistical summary](../experiment_records/p6/seed42-tera/summary.json)
+
 ## Earlier experiments
 
 All paths are relative to the workspace root (`~/桌面/phyai_team`). Every figure can be rebuilt offline (no simulator,

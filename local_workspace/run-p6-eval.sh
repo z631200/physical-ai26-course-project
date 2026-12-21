@@ -7,13 +7,15 @@
 #   bash run-p6-eval.sh --stage formal [--sequential] [--dry-run]   # seed 20261230, 50 rounds, outputs/p6/eval
 #   bash run-p6-eval.sh --stage formal --only t15                   # rerun one model after an interruption
 #   bash run-p6-eval.sh --stage formal --only v150                  # V5-150 alone, same seed and settings
+#   bash run-p6-eval.sh --stage seed42-tera                         # V5-150 alone, seed 42, outputs/p6/seed42-tera
+#     (cross-team supplement: seed 42 matches the teammates' tera0406 logs, so the duplicate-seed check is skipped)
 set -u
 WS="$(cd "$(dirname "$0")" && pwd)"
 REPO="$WS/physical-ai26-course-project"
 fail() { echo "STOP: $*" >&2; exit 1; }
-[[ ${1:-} == --stage && ${2:-} =~ ^(dev|overlap|formal)$ ]] || fail 'expected --stage dev|overlap|formal [--sequential] [--dry-run] [--only v5|t15|v150]'
+[[ ${1:-} == --stage && ${2:-} =~ ^(dev|overlap|formal|seed42-tera)$ ]] || fail 'expected --stage dev|overlap|formal|seed42-tera [--sequential] [--dry-run] [--only v5|t15|v150]'
 STAGE=$2; shift 2
-DRY=0; SEQ=0; models=(v5 t15)
+DRY=0; SEQ=0; models=(v5 t15); [ "$STAGE" = seed42-tera ] && models=(v150)
 while [ $# -gt 0 ]; do
   case $1 in
     --dry-run) DRY=1 ;;
@@ -27,13 +29,15 @@ declare -A ROUNDS
 case $STAGE in
   formal)  SEED=20261230; ROUNDS=([v5]=50 [t15]=50 [v150]=50); ROOT="$REPO/outputs/p6/eval" ;;
   dev)     SEED=20261231; ROUNDS=([v5]=2 [t15]=2);   ROOT="$REPO/outputs/p6/dev" ;;
+  seed42-tera) SEED=42; ROUNDS=([v150]=50); ROOT="$REPO/outputs/p6/seed42-tera" ;;
   overlap) SEED=20261232; ROUNDS=([v5]=6 [t15]=2);   ROOT="$REPO/outputs/p6/dev-overlap" ;;  # V5 longer, so both step together
 esac
 EVAL_SHA=5e9afa822474f600885af7c8a79fa6d0b5988bf34450e8aca6e582d06f6b83cf
 ROLL_SHA=0179bb5a0c15afca50319fa4117fd15bd1ef864ec13d9b418b9561abe7fcbe41
 GAP=5            # seconds between the first run's official log and the second launch
 CLAIM_WAIT=900   # seconds allowed for Isaac Sim start-up until the official log line appears
-[[ " ${models[*]} " == *" v150 "* && $STAGE != formal ]] && fail "v150 runs only in the formal stage"
+[[ " ${models[*]} " == *" v150 "* && ! $STAGE =~ ^(formal|seed42-tera)$ ]] && fail "v150 runs only in the formal or seed42-tera stage"
+[[ $STAGE == seed42-tera && ${models[*]} != v150 ]] && fail "seed42-tera runs only v150"
 declare -A LABEL=([v5]="V5 056170" [t15]="T15 168510" [v150]="V5-150 168510")
 declare -A SRC=([v5]="$REPO/outputs/train/cup_v5_eval/checkpoints/056170/pretrained_model"
                 [t15]="$WS/glows-results/p5t/physical-ai26-course-project/outputs/train/cup_p5t_r1/checkpoints/168510/pretrained_model"
@@ -53,8 +57,8 @@ test -x "$REPO/.venv-sim/bin/python" || fail "simulation environment missing"
 [ -n "${DISPLAY:-}" ] || fail "DISPLAY not set"
 (cd glows-results/p5t && sha256sum -c --quiet cup_p5t_r1.sha256) || fail "T source manifest"
 [ -d "$REPO/stores/cup_v5_eval" ] && [ -f "$REPO/my_specs/object_pose.ttl" ] || fail "store or spec missing"
-# the seed may appear only in official logs that this stage already archived
-for f in "$REPO"/outputs/rollout/*.jsonl; do
+# the seed may appear only in official logs that this stage already archived (seed42-tera reuses 42 on purpose)
+[ "$STAGE" = seed42-tera ] || for f in "$REPO"/outputs/rollout/*.jsonl; do
   s=$(head -1 "$f" 2>/dev/null | python3 -c 'import json,sys
 try: print(json.loads(sys.stdin.read()).get("seed"))
 except Exception: print("")')
@@ -62,7 +66,7 @@ except Exception: print("")')
   own=0; for o in "$ROOT"/*/official.jsonl; do [ -f "$o" ] && cmp -s "$f" "$o" && own=1; done
   [ $own -eq 1 ] || fail "seed $SEED already used in $(basename "$f") (not archived by P6 $STAGE)"
 done
-grep -l "seed[\"=: ]*$SEED" "$WS"/diagnostics/*.jsonl 2>/dev/null | grep -q . && fail "seed $SEED appears in diagnostics/"
+[ "$STAGE" = seed42-tera ] || ! grep -l "seed[\"=: ]*$SEED" "$WS"/diagnostics/*.jsonl 2>/dev/null | grep -q . || fail "seed $SEED appears in diagnostics/"
 for m in "${models[@]}"; do
   src=${SRC[$m]}
   if [ "$m" = v150 ]; then
