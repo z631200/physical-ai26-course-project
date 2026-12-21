@@ -1,12 +1,19 @@
 # Cup Stacking 專案交接指南
 
+> **2026-12-22 公開資源與團隊分支整理完成。** 未跑新的模擬、訓練或評估。
+>
+> - **Hugging Face（公開，已逐檔核對雜湊並確認免登入可下載）**：資料集 [`edu631200/cup_v5_p6_150`](https://huggingface.co/datasets/edu631200/cup_v5_p6_150) revision `647d6b9d9b7ddd69b2efff692d7b504a0502a9d4`；權重 [`edu631200/act_cup_v5_p6_150`](https://huggingface.co/edu631200/act_cup_v5_p6_150)（V5-150 第 168,510 步）revision `efb6f0cda083ca2a2715396dad7b0e49781dd83a`。repo 名稱與本機一致，未改名。
+> - **上傳注意**：本機 `hf upload` 走 Xet 時，大影片傳到約一半會停住。改用 `HF_HUB_DISABLE_XET=1 hf upload-large-folder … --repo-type dataset --num-workers 4` 才傳完。該指令會在資料夾內建 `.cache/huggingface/`，傳完已刪除。
+> - **團隊分支 `b_M144020014`（`MegaChenTW/PHYAI-final`，已推送至 `3075b98`）**：根目錄只新增 `README_M144020014.md`，其餘全在 `M144020014/`。新增 `scripts/`（錄製、P6 合併、訓練、評估與驗收腳本，保留工作區子資料夾結構）、`results/p6/`（verify store、訓練 log、三組 official.jsonl 與 compare，絕對路徑已改為工作區相對路徑）、HF 連結與完整重現步驟。刪除 `figures/` 中與 `report/contribution/figures/` 重複的 6 張圖，報告改指向後者。`report/` 目錄與檔名不變。
+> - **交件前待辦（2026-12-22 23:59）**：團隊 repo 仍為 private，需由 MegaChenTW 改為公開；團隊最佳 checkpoint 與 Work Distribution（姓名、職責、比例合計 100%）待組內決定；英文 PDF（≤15 頁）、簡報與 `<group-id>_cp.zip` 尚未產出。
+
 **跨組補充實驗（seed 42）**。V5-150 第 168,510 步成功 39/50（78%），tera0406 的 widepos 為 47/50（94%），widepos-aug 為 49/50（98%）。兩組各 50/50 場的杯位、燈光及指令逐場一致。以 V5-150 減對手計算，差值依序為 −16、−20 個百分點，雙側精確 McNemar p 為 0.0215、0.0063，兩項 Bonferroni 校正後為 0.0430、0.0127。此為單一 seed 的跨機探索比較。P6 正式選模依 seed 20261230 的 V5-150 45/50 對 V5 25/50，採用 V5-150。 [逐場對照](experiment_records/p6/seed42-tera/episodes.csv)
 
 **[P6 正式結果](./experiment_records/p6/eval-v150/README.md)｜2026-12-21 完成。個人模型採用 V5-150 `168510`。** 同一批 50 個場景（seed 20261230），V5 25/50、T15 34/50、V5-150 **45/50（90%）**。主要比較比 V5 高 40 個百分點，雙側精確 McNemar p = 0.000036，通過預設替換門檻。
 
 沿用 V5 狀態機，原 50 集加上新增 100 集，共 135,258 幀。訓練至 169,075 步，依[事前計畫](./P6_EVAL_PLAN.md)只評估第 168,510 步的 V5-150。同更新數下比 T15 高 22 個百分點（探索性 p = 0.027）。主要比較同時增加示範與更新次數，無法單獨估計資料量的效果。
 
-下一步為團隊整合、確認公開資料與權重版本及核對分工。參見[個人成果包](report/contribution/README.md)與[交付清單](report/REQUIREMENTS.md)。
+下一步為團隊整合與核對分工。公開資料與權重版本已於 2026-12-22 完成（見上方）。參見[個人成果包](report/contribution/README.md)與[交付清單](report/REQUIREMENTS.md)。
 
 ## 歷史紀錄（以下決策與待辦僅適用於當時輪次）
 
@@ -3074,7 +3081,7 @@ E54 已在 RTX 6000 Ada 訓練 56,170 步，耗時 35 分 36 秒。[訓練與備
 | §2.1、§5.5、§5.8 泛化驗證 | 團隊選物件位置軸，兩杯各 3×3 格、每格至少兩筆。V5 已通過 verify，配對覆蓋另作分析。 | 說明選軸與門檻依據。每份正式資料獨立 ingest、verify，再用同規格對該模型的 rollout 做 compare。V5 四組短測與 E50 五份權重 compare 已完成。正式評估時覆蓋內外分別報成功數與分母，空組 N/A。 |
 | §5.6–5.7 訓練及評估 | 三組 ACT 已完成 P4，見 E57。核對本機 `upstream/main`（`60e3e6e`），`eval/`、`scripts/rollout.py`、官方疊杯狀態機與共用 Franka 設定無差異。 | 正式評估使用標準 rollout、正整數 `--eval_rounds` 與 20 秒時限。ACT 只用 front、wrist、9 維關節狀態，輸出 7 個絕對關節目標與夾爪指令。杯子座標、Jacobian、關節速度與診斷標籤不得額外餵入本組正式策略，示範控制器不在評估時代操。 |
 | §6.1、§6.4 改進證據 | 已補三組 ACT 曲線，E49 已有 V3／V5 曲線、官方資料檢視畫面與初稿，E50 已有模型截圖、配對表及失敗案例。E57 正式 ACT 成績為 V3 8/50、V5 18/50、V7.8-C2 17/50。 | 分列示範達標、保存與 ACT 成功率。以 P4 同條件比較前後結果。P1.5 的位移時序、回正和缺幀留在診斷欄，失敗及無改善也要報告。 |
-| §4.5、§6.3–6.4、§7 交付 | 已有實驗清單和部分原始紀錄，未核實公開資源與最終提交包。 | 英文單一 PDF 至多 15 頁（含參考資料與附錄），英文簡報至多 15 分鐘。公開使用的 Hugging Face 資料集、最佳 checkpoint 及 GitHub 連結，為報告涉及的每份資料集與 checkpoint 記錄 commit hash。GitHub 不放憑證、大型資料或權重。 |
+| §4.5、§6.3–6.4、§7 交付 | 2026-12-22 已公開 HF 資料集與 V5-150 權重並記錄 revision，團隊分支已整理推送。團隊 repo 尚未公開，最終提交包未產出。 | 英文單一 PDF 至多 15 頁（含參考資料與附錄），英文簡報至多 15 分鐘。公開使用的 Hugging Face 資料集、最佳 checkpoint 及 GitHub 連結，為報告涉及的每份資料集與 checkpoint 記錄 commit hash。GitHub 不放憑證、大型資料或權重。 |
 
 **官方成績與額外檢查分開。** 以 `eval/cup_stacking_eval.py` 為準，兩杯 X、Y 差各 ≤20 mm，藍杯比粉紅杯高 80–100 mm 即達標。官方可在鬆爪前終止。穩定性、零越過、全示範 1,200 步及各段 400 步只列為額外品質指標，不得修改評估檔來套用。正式 rollout 的 20 秒是課程時限。
 

@@ -1,5 +1,12 @@
 # 本機疊杯評估交接｜P6 正式驗收完成
 
+> **2026-12-22 公開資源與團隊分支整理完成。** 未跑新的模擬、訓練或評估。
+>
+> - **Hugging Face（公開，已逐檔核對雜湊並確認免登入可下載）**：資料集 [`edu631200/cup_v5_p6_150`](https://huggingface.co/datasets/edu631200/cup_v5_p6_150) revision `647d6b9d9b7ddd69b2efff692d7b504a0502a9d4`；權重 [`edu631200/act_cup_v5_p6_150`](https://huggingface.co/edu631200/act_cup_v5_p6_150)（V5-150 第 168,510 步）revision `efb6f0cda083ca2a2715396dad7b0e49781dd83a`。repo 名稱與本機一致，未改名。
+> - **上傳注意**：本機 `hf upload` 走 Xet 時，大影片傳到約一半會停住。改用 `HF_HUB_DISABLE_XET=1 hf upload-large-folder … --repo-type dataset --num-workers 4` 才傳完。該指令會在資料夾內建 `.cache/huggingface/`，傳完已刪除。
+> - **團隊分支 `b_M144020014`（`MegaChenTW/PHYAI-final`，已推送至 `3075b98`）**：根目錄只新增 `README_M144020014.md`，其餘全在 `M144020014/`。新增 `scripts/`（錄製、P6 合併、訓練、評估與驗收腳本，保留工作區子資料夾結構）、`results/p6/`（verify store、訓練 log、三組 official.jsonl 與 compare，絕對路徑已改為工作區相對路徑）、HF 連結與完整重現步驟。刪除 `figures/` 中與 `report/contribution/figures/` 重複的 6 張圖，報告改指向後者。`report/` 目錄與檔名不變。
+> - **交件前待辦（2026-12-22 23:59）**：團隊 repo 仍為 private，需由 MegaChenTW 改為公開；團隊最佳 checkpoint 與 Work Distribution（姓名、職責、比例合計 100%）待組內決定；英文 PDF（≤15 頁）、簡報與 `<group-id>_cp.zip` 尚未產出。
+
 **跨組補充實驗（seed 42）**。V5-150 第 168,510 步成功 39/50（78%），tera0406 的 widepos 為 47/50（94%），widepos-aug 為 49/50（98%）。兩組各 50/50 場的杯位、燈光及指令逐場一致。以 V5-150 減對手計算，差值依序為 −16、−20 個百分點，雙側精確 McNemar p 為 0.0215、0.0063，兩項 Bonferroni 校正後為 0.0430、0.0127。此為單一 seed 的跨機探索比較。P6 正式選模依 seed 20261230 的 V5-150 45/50 對 V5 25/50，採用 V5-150。 [逐場對照](experiment_records/p6/seed42-tera/episodes.csv)
 
 **[P6 正式結果](./experiment_records/p6/eval-v150/README.md)｜2026-12-21 完成。個人模型採用 V5-150 `168510`。** 同一批 50 個場景（seed 20261230），V5 25/50、T15 34/50、V5-150 **45/50（90%）**。主要比較比 V5 高 40 個百分點，雙側精確 McNemar p = 0.000036，通過預設替換門檻。
