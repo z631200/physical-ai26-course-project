@@ -20,7 +20,7 @@ def lookat_opengl(pos,target,up):
     w=math.sqrt(max(0.0,1+m[0][0]+m[1][1]+m[2][2]))/2
     return (w,(m[2][1]-m[1][2])/(4*w),(m[0][2]-m[2][0])/(4*w),(m[1][0]-m[0][1])/(4*w))
 
-def main():
+def parse_args(argv=None):
     p=argparse.ArgumentParser()
     p.add_argument('mode',choices=['auto','manual'])
     p.add_argument('--count',type=int)
@@ -29,8 +29,10 @@ def main():
     p.add_argument('--sensitivity',type=float,default=0.65)
     p.add_argument('--save-rule',choices=['eval','sm'],default='eval',
                    help='auto mode: eval = state machine check AND evaluation check (|dx|,|dy|<=2 cm, dz 8-10 cm); sm = official state machine check only (|dx|,|dy|<5 cm)')
-    p.add_argument('--sm',choices=['official','v2','v3','v4','v5','v6','v7'],default='official',
-                   help='auto mode: official = course state machine; v2 = cup_sm_v2.py; v3 = cup_sm_v3.py; v4 = V4-Simple; v5 = cup_sm_v5.py constant speed; v6 = cup_sm_v6.py state-based phase ends; v7 = cup_sm_v7.py S-curve horizontal moves, episodes with any overshoot are not saved + recovery')
+    p.add_argument('--sm',choices=['official','v2','v3','v4','v5','v6','v7','p5a'],default='official',
+                   help='auto mode: official = course state machine; v2 = cup_sm_v2.py; v3 = cup_sm_v3.py; v4 = V4-Simple; v5 = cup_sm_v5.py constant speed; v6 = cup_sm_v6.py state-based phase ends; v7 = cup_sm_v7.py S-curve horizontal moves; p5a = V5 with V7.8-C2 carry only (eval save rule)')
+    p.add_argument('--export-mode',choices=['strict','act'],default='strict',
+                   help='v7 export decision (P2): strict = existing rule, any phase 1/5 overshoot rejects (default); act = ACT training rule, a pure hand overshoot of phase 1/5 is kept as a diagnostic, everything else as strict plus explicit checks (cup_export_rule.py). Both decisions are logged; control is identical')
     p.add_argument('--cup-range',choices=['default','eval'],default='default',
                    help='cup position range: task default (blue +-5 cm, pink +2..+5 cm) or the eval file '
                         '(both +-10 cm around the eval centres blue (8.90, 6.48), pink (9.10, 6.48))')
@@ -67,15 +69,19 @@ def main():
     p.add_argument('--v7-carry-first-brake-steps',type=int,default=None,help='v7: V7.9, look-ahead steps of the first carry guard hold window that starts in the decel (default: same as the guard, 4); later windows and phase 1 keep 4')
     p.add_argument('--recover-frac',type=float,default=0.0,
                    help='v6: fraction of episodes with recovery excursions (blue and pink drawn independently; default 0 = off)')
+    p.add_argument('--p5a-tail-guard',action='store_true',help='P5-A revision 1: allow slow motion through the final 0.05 mm under pullback')
     p.add_argument('--views',action='store_true',help='also show side and top preview cameras (not recorded)')
     p.add_argument('--diag',help='Diagnostics JSONL path (default: diagnostics/<name>.jsonl beside this script)')
-    a=p.parse_args()
+    a=p.parse_args(argv)
     manual=a.mode=='manual'
+    if a.sm=='p5a' and (manual or a.save_rule!='eval'): p.error('--sm p5a needs auto mode and --save-rule eval')
+    if a.p5a_tail_guard and a.sm!='p5a': p.error('--p5a-tail-guard needs --sm p5a')
     count=a.count if a.count is not None else (1 if manual else 3)
     if count<1 or not 0<a.sensitivity<=2: p.error('Invalid count or sensitivity')
     if not 0<=a.overshoot_frac<=1 or not 0<=a.overshoot_range[0]<=a.overshoot_range[1]<=0.05: p.error('Invalid overshoot settings')
     if a.overshoot_frac>0 and (manual or a.sm!='v3'): p.error('--overshoot-frac needs auto mode with --sm v3')
     if not 0<=a.recover_frac<=1: p.error('Invalid --recover-frac')
+    if a.export_mode=='act' and (manual or a.sm!='v7' or a.save_rule!='eval'): p.error('--export-mode act needs auto mode with --sm v7 and --save-rule eval')
     if a.recover_frac>0 and (manual or a.sm!='v6'): p.error('--recover-frac needs auto mode with --sm v6')
     if (a.v7_p1_dec,a.v7_carry_dec)!=(45,45) and (manual or a.sm!='v7'): p.error('--v7-p1-dec/--v7-carry-dec need auto mode with --sm v7')
     if not 2<=a.v7_p1_dec<=400 or not 2<=a.v7_carry_dec<=400: p.error('v7 decel steps must be 2..400')
@@ -102,6 +108,10 @@ def main():
     if not (0<a.v7_lat_kp<=1 and 0<a.v7_lat_limit_mm<=5 and 0<a.v7_lat_rate_mm<=0.5 and 1<=a.v7_lat_ramp<=150): p.error('Invalid v7 lateral feedback settings')
     name=a.name or 'cup_'+a.mode+'_'+datetime.now().strftime('%Y%m%d_%H%M%S')
     if not re.fullmatch('[a-zA-Z0-9][a-zA-Z0-9_-]{0,75}',name): p.error('Invalid name')
+    return p,a,manual,count,name
+
+def main():
+    p,a,manual,count,name=parse_args()
     repo='local/'+name
     root=Path(os.environ['HF_LEROBOT_HOME'])/repo
     if root.exists(): p.error('請更換名稱，保留現有資料：'+str(root))
@@ -215,6 +225,10 @@ def main():
             elif a.sm=='v5':
                 from cup_sm_v5 import CupStackingStateMachineV5, PHASE_NAMES
                 sm=CupStackingStateMachineV5()
+            elif a.sm=='p5a':
+                from cup_sm_p5a import CupStackingStateMachineP5A, PHASE_NAMES
+                sm=CupStackingStateMachineP5A(tail_guard=a.p5a_tail_guard)
+                print('P5-A config',sm.config_summary(),flush=True)
             elif a.sm=='v7':
                 from cup_sm_v7 import CupStackingStateMachineV7, PHASE_NAMES
                 sm=CupStackingStateMachineV7()
@@ -244,14 +258,19 @@ def main():
                 sm=g['CupStackingStateMachine']()
             sm.setup(env)
         from cup_diag import CupDiag
+        import cup_export_rule as export_rule
+        v7_export=not manual and a.sm=='v7'
         trace=(1,2) if (not manual and a.sm=='v4') else (2,3) if (not manual and a.sm=='v3') else ()
         diag=CupDiag(env,diag_path,trace_phases=trace,header=dict(mode=a.mode,dataset=str(root),seed=a.seed,count=count,cup_range=a.cup_range,light_range=a.light_range,save_rule='manual_N' if manual else a.save_rule,sm=None if manual else a.sm,
                                                         overshoot_frac=a.overshoot_frac,overshoot_range=list(a.overshoot_range),recover_frac=a.recover_frac,
-                                                        v7=sm.config_summary() if (not manual and a.sm=='v7') else None))
+                                                        v7=sm.config_summary() if (not manual and a.sm=='v7') else None,
+                                                        **({'p5a':sm.config_summary()} if a.sm=='p5a' else {}),
+                                                        export_mode=a.export_mode if v7_export else None,
+                                                        export_rule=export_rule.VERSION if v7_export else None))
         print('DIAG file',diag_path,flush=True)
         signal.signal(signal.SIGINT,halt)
         phases=['移到藍杯上方','下降','夾取','提起','移到粉紅杯上方','放置','鬆開並抬起']
-        if not manual and a.sm in ('v2','v3','v4','v5','v6','v7'): phases=PHASE_NAMES
+        if not manual and a.sm in ('v2','v3','v4','v5','v6','v7','p5a'): phases=PHASE_NAMES
         attempt=saved=0
         held=set()
         env.reset()
@@ -325,6 +344,7 @@ def main():
                             sm_ok=sm.check_success(env)
                             success=sm_ok and (a.save_rule=='sm' or aligned()); break
                     time.sleep(max(0,1/60-(time.monotonic()-then)))
+                eval_ok=success   # state machine + eval check, before the V7 quality checks (P2 export rule input)
                 reject=None
                 if not manual and a.sm=='v7':
                     # V7 quality checks before the export: overshoot, capped phases, 20 s limit
@@ -347,14 +367,29 @@ def main():
                     if not manual and hasattr(sm,'log'): record['sm_log']=list(sm.log)
                     if not manual and hasattr(sm,'perturb'): record['perturb']=dict(sm.perturb)
                     if not manual and hasattr(sm,'moves'): record['moves']=dict(sm.moves)
+                    if a.sm=='p5a':
+                        record.update(sm.diagnostics())
+                        record.update(task=env.cfg.task_text(env,0),eval_rule_ok=bool(eval_ok),
+                                      wall_seconds=time.monotonic()-t_attempt,
+                                      save_reason=status if status!='done' else 'saved' if success else
+                                      'fell' if fell else 'sm_failed' if not sm_ok else 'eval_failed')
                     if not manual and hasattr(sm,'config_summary'):
-                        record['v7']=sm.config_summary(); record['end_reasons']=list(sm.end_reasons); record['capped_v70']=list(sm.capped_v70)
+                        record[a.sm]=sm.config_summary(); record['end_reasons']=list(sm.end_reasons); record['capped_v70']=list(sm.capped_v70)
                         record['segments']=dict(sm.segments); record['jac_check']=sm.jac_check; record['sm_post_log']=list(sm.post_log); record['light']=sm.light
                         record['lateral']=sm.lateral; record['lat_log']=list(sm.lat_log)
                         record['cmd_check']=sm.cmd_check_summary; record['cmd_log']=[] if sm._strict is None else list(sm._strict.rows)
                         record['prog']=sm.prog; record['prog_log']=list(sm.prog_log); record['late']=sm.late; record['late_log']=list(sm.late_log)
                         record['along']=sm.along; record['along_log']=list(sm.along_log); record['settle_log']=list(sm.settle_log); record['guard_log']=list(sm.guard_log)
                     if reject is not None: record['reject_reasons']=list(reject)
+                export=None
+                if v7_export:
+                    # P2: both export decisions from the same attempt; only the selected one is applied (control unchanged)
+                    export=export_rule.decide(record,eval_ok,reject,step)
+                    if export['strict_save']!=bool(success): raise RuntimeError(f'strict export decision {export["strict_save"]} != recorder rule {success}')
+                    export['mode']=a.export_mode
+                    if a.export_mode=='act': success=export['act_save']
+                    export['applied_save']=bool(success)
+                    if record is not None: record['eval_rule_ok']=bool(eval_ok); record['export']=export; record['saved_this']=bool(success)
                     if not manual and hasattr(sm,'overshoot_dx'):
                         record['overshoot_dx']=round(float(sm.overshoot_dx),4); record['overshoot_turn_step']=sm.overshoot_turn_step
                 if stop or not app.is_running():
@@ -366,6 +401,9 @@ def main():
                 saved=int(rec.exported_successful_episode_count)
                 print('RESULT',attempt,success,'frames before skip',step,'saved',saved,'rule',a.save_rule if not manual else 'manual_N','sm',None if manual else a.sm,'wall',f'{time.monotonic()-t_attempt:.1f}s',
                       'overshoot',None if manual else round(float(getattr(sm,'overshoot_dx',0.0)),4),'turn',None if manual else getattr(sm,'overshoot_turn_step',None),'perturb',None if manual else getattr(sm,'perturb',None),'reject',reject,flush=True)
+                if export is not None:
+                    print('EXPORT',attempt,'mode',export['mode'],'strict',export['strict_save'],'act',export['act_save'],'applied',export['applied_save'],
+                          'act_reasons',export['act_reasons'],'waived',[(w['phase'],w['max_hand_mm']) for w in export['waived']],'place_xy_mm',export['place_start_xy_mm'],flush=True)
                 diag.write(record,saved)
                 if not manual: sm.reset()
                 if a.stop_on_fail and not manual and (not success or step>1200):

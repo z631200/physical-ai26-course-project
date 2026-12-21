@@ -137,6 +137,7 @@ class SCurveMove:
         self.windows = 0            # hold windows started
         self.first_window = None    # dict(start, end, H) in steps_taken (1-based), end = last held step
         self.last_guard = None      # (H, remaining m, speed m/step, held, reason) of the latest step()
+        self.release_guard = None   # optional per-move predicate, only called on a proposed hold
         self.holds = 0
         self.goal_updates = []      # (step, shift in m)
         self.steps_taken = 0
@@ -205,6 +206,8 @@ class SCurveMove:
                 remaining = _dot(_sub(self.goal, hand), u)
                 speed = _dot(_sub(hand, hand_prev), u)
                 held = speed > 0 and remaining - speed * H <= 0
+                if held and self.release_guard is not None and self.release_guard(self, hand, hand_prev, remaining, speed):
+                    held, reason = False, 'slow_tail'
                 self.last_guard = (H, remaining, speed, held, reason)
                 if held:
                     self.holds += 1

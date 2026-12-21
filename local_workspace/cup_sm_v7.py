@@ -102,6 +102,7 @@ def _l(t):
 
 class CupStackingStateMachineV7(_official.CupStackingStateMachine):
     VERSION = 'v7'
+    EXPECTED_MOVES = SCURVE_KINDS
 
     def __init__(self):
         super().__init__()
@@ -667,7 +668,7 @@ class CupStackingStateMachineV7(_official.CupStackingStateMachine):
             if PHASES[self._mon_open[1]][1] == 'carry':
                 self._close_cmd_monitor()
             self._mon_open = None
-        for kind in SCURVE_KINDS:
+        for kind in self.EXPECTED_MOVES:
             if kind not in self.moves:
                 self.reject_reasons.append(f'phase {kind} never ran')
         if 'carry' in self.moves:
