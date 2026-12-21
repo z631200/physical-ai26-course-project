@@ -307,6 +307,10 @@ sample sizes, so these changes cannot establish improvement or deterioration in 
 
 ### 4.4 Quantitative policy evaluation
 
+For P6, we preselected the 168,510-update ACT checkpoint trained on 150 demonstrations for comparison with V5 (50 demonstrations, 56,170 updates). We planned 50 matched starts and a two-sided exact McNemar test at the 5% level. Power is limited and depends on the number of discordant pairs. With 20 discordant pairs, a 15–5 split gives p = 0.0414, whereas 14–6 gives p = 0.1153. A non-significant result would leave small gains unresolved.
+
+The primary comparison changes both dataset size and update count. T15 matches the candidate's update count, but its training resumed on a different machine with a rebuilt data order. Each training run uses one seed. We retained all 150 demonstrations, including four with one cup initially outside its specified area. The affected cup positions were excluded from grid counts.
+
 Table 8 reports the earlier development tests with the official `scripts/rollout.py`, seed 42, five episodes
 per setting and a 20 s limit. A lift requires a closed gripper command and a rise of more than 30 mm from the
 blue cup's starting height. Only the official evaluator determines success.
