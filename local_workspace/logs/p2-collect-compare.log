@@ -1,0 +1,114 @@
+{
+ "rates": {
+  "v5": {
+   "attempts": 50,
+   "controller_success": 50,
+   "controller_success_rate": 1.0,
+   "saved": 50,
+   "saved_rate": 1.0,
+   "rule": "eval rule (V5 sm)"
+  },
+  "v78": {
+   "b505": {
+    "attempts": 50,
+    "controller_success": 50,
+    "controller_success_rate": 1.0,
+    "saved": 36,
+    "saved_rate": 0.72,
+    "rule": "--export-mode act"
+   },
+   "b707": {
+    "attempts": 20,
+    "controller_success": 20,
+    "controller_success_rate": 1.0,
+    "saved": 13,
+    "saved_rate": 0.65,
+    "rule": "--export-mode act"
+   },
+   "b808": {
+    "attempts": 10,
+    "controller_success": 10,
+    "controller_success_rate": 1.0,
+    "saved": 8,
+    "saved_rate": 0.8,
+    "rule": "--export-mode act"
+   }
+  },
+  "v78_total": {
+   "attempts": 80,
+   "controller_success": 80,
+   "controller_success_rate": 1.0,
+   "saved": 57,
+   "saved_rate": 0.7125,
+   "rule": "--export-mode act"
+  },
+  "v78_strict_would_save": 28
+ },
+ "reject_categories": {
+  "rejected_attempts": 23,
+  "attempts_per_category": {
+   "phase5_cap_or_not_c2": 2,
+   "place_start_xy>3mm": 22,
+   "along_infeasible": 1,
+   "reference_overshoot (not waivable)": 1
+  },
+  "combinations": {
+   "phase5_cap_or_not_c2": 1,
+   "place_start_xy>3mm": 19,
+   "along_infeasible + place_start_xy>3mm": 1,
+   "phase5_cap_or_not_c2 + place_start_xy>3mm": 1,
+   "place_start_xy>3mm + reference_overshoot (not waivable)": 1
+  },
+  "strict_would_save_among_rejected": 12
+ },
+ "starts": {
+  "common": 36,
+  "v78_only": 14,
+  "v5_only": 14,
+  "v78_from_supplements": 14,
+  "v78_only_by_batch": {
+   "b505": 0,
+   "b707": 13,
+   "b808": 1
+  }
+ },
+ "pairing": {
+  "attempts": 50,
+  "same_start": 50,
+  "light_checked": 50,
+  "same_light": 50
+ }
+}
+frames: V5 {'n': 50, 'median': 891.0, 'p90': 962, 'max': 1036, 'min': 811} | V7.8 {'n': 50, 'median': 937.0, 'p90': 1024, 'max': 1066, 'min': 840}
+p1_peak_mm: V5 {'n': 50, 'median': -2.3693, 'p90': -2.0485, 'max': -1.8994, 'min': -2.6431} | V7.8 {'n': 50, 'median': 0.0774, 'p90': 0.2982, 'max': 0.4402, 'min': -0.4316}
+p1_cross: V5 {'n': 50, 'median': 0.0, 'p90': 0, 'max': 0, 'min': 0} | V7.8 {'n': 50, 'median': 1.0, 'p90': 1, 'max': 1, 'min': 0}
+p5_peak_mm: V5 {'n': 50, 'median': 7.4061, 'p90': 9.6165, 'max': 10.8197, 'min': -1.0277} | V7.8 {'n': 50, 'median': 0.0263, 'p90': 0.5759, 'max': 1.0855, 'min': -1.7375}
+p5_cross: V5 {'n': 50, 'median': 1.0, 'p90': 1, 'max': 1, 'min': 0} | V7.8 {'n': 50, 'median': 1.0, 'p90': 2, 'max': 2, 'min': 0}
+carry_end_v_mm: V5 {'n': 50, 'median': -0.4457, 'p90': -0.2096, 'max': -0.0697, 'min': -0.5944} | V7.8 {'n': 50, 'median': -0.0099, 'p90': 0.0132, 'max': 0.0219, 'min': -0.0217}
+place_first_drift_mm: V5 {'n': 50, 'median': -0.436, 'p90': -0.2036, 'max': -0.0697, 'min': -0.5955} | V7.8 {'n': 50, 'median': -0.0096, 'p90': 0.0099, 'max': 0.02, 'min': -0.0223}
+place_lat_drift_mm: V5 {'n': 50, 'median': 5.0723, 'p90': 6.8825, 'max': 8.7142, 'min': 1.3869} | V7.8 {'n': 50, 'median': 2.1864, 'p90': 2.3369, 'max': 2.6856, 'min': 1.6618}
+place_start_xy_mm: V5 {'n': 50, 'median': 3.993, 'p90': 5.309, 'max': 6.44, 'min': 3.119} | V7.8 {'n': 50, 'median': 2.5965, 'p90': 2.873, 'max': 2.982, 'min': 2.052}
+open_dz_mm: V5 {'n': 50, 'median': 93.8, 'p90': 95.1, 'max': 98.3, 'min': 92.2} | V7.8 {'n': 50, 'median': 93.9, 'p90': 94.5, 'max': 95.3, 'min': 92.6}
+open_steps_left: V5 {'n': 50, 'median': 410.0, 'p90': 462, 'max': 490, 'min': 265} | V7.8 {'n': 50, 'median': 344.0, 'p90': 414, 'max': 441, 'min': 215}
+final_xy_mm: V5 {'n': 50, 'median': 5.055, 'p90': 9.54, 'max': 10.7, 'min': 0.91} | V7.8 {'n': 50, 'median': 4.955, 'p90': 9.28, 'max': 14.33, 'min': 0.76}
+p2_hand_blue_xy_max_mm: V5 {'n': 50, 'median': 3.497, 'p90': 3.577, 'max': 3.605, 'min': 3.278} | V7.8 {'n': 50, 'median': 2.563, 'p90': 2.672, 'max': 2.742, 'min': 2.331}
+close_hand_blue_xy_mm: V5 {'n': 50, 'median': 1.2225, 'p90': 1.581, 'max': 1.749, 'min': 0.224} | V7.8 {'n': 50, 'median': 1.208, 'p90': 1.265, 'max': 1.36, 'min': 0.949}
+still_action: V5 {'n': 50, 'median': 113.0, 'p90': 121, 'max': 143, 'min': 104} | V7.8 {'n': 50, 'median': 90.0, 'p90': 119, 'max': 187, 'min': 72}
+still_action_longest: V5 {'n': 50, 'median': 39.0, 'p90': 51, 'max': 51, 'min': 23} | V7.8 {'n': 50, 'median': 36.0, 'p90': 65, 'max': 82, 'min': 15}
+still_state: V5 {'n': 50, 'median': 19.0, 'p90': 29, 'max': 35, 'min': 5} | V7.8 {'n': 50, 'median': 32.0, 'p90': 64, 'max': 132, 'min': 19}
+still_state_longest: V5 {'n': 50, 'median': 15.0, 'p90': 19, 'max': 25, 'min': 2} | V7.8 {'n': 50, 'median': 31.0, 'p90': 62, 'max': 126, 'min': 15}
+steps_above_blue: V5 {'n': 50, 'median': 234.5, 'p90': 261, 'max': 272, 'min': 211} | V7.8 {'n': 50, 'median': 258.0, 'p90': 292, 'max': 306, 'min': 224}
+steps_descend: V5 {'n': 50, 'median': 152.0, 'p90': 152, 'max': 152, 'min': 152} | V7.8 {'n': 50, 'median': 139.0, 'p90': 139, 'max': 139, 'min': 139}
+steps_grasp: V5 {'n': 50, 'median': 31.0, 'p90': 31, 'max': 31, 'min': 31} | V7.8 {'n': 50, 'median': 12.0, 'p90': 14, 'max': 15, 'min': 11}
+steps_lift: V5 {'n': 50, 'median': 153.0, 'p90': 153, 'max': 153, 'min': 152} | V7.8 {'n': 50, 'median': 146.0, 'p90': 148, 'max': 149, 'min': 144}
+steps_carry: V5 {'n': 50, 'median': 157.5, 'p90': 240, 'max': 273, 'min': 105} | V7.8 {'n': 50, 'median': 244.5, 'p90': 316, 'max': 340, 'min': 166}
+steps_place: V5 {'n': 50, 'median': 55.0, 'p90': 56, 'max': 56, 'min': 54} | V7.8 {'n': 50, 'median': 50.0, 'p90': 51, 'max': 52, 'min': 48}
+steps_release: V5 {'n': 50, 'median': 27.0, 'p90': 27, 'max': 27, 'min': 27} | V7.8 {'n': 50, 'median': 7.0, 'p90': 7, 'max': 7, 'min': 7}
+steps_retreat: V5 {'n': 50, 'median': 80.0, 'p90': 80, 'max': 80, 'min': 80} | V7.8 {'n': 50, 'median': 80.0, 'p90': 80, 'max': 80, 'min': 80}
+abs_carry_end_v_mm: V5 {'n': 50, 'median': 0.4457, 'p90': 0.5593, 'max': 0.5944, 'min': 0.0697} | V7.8 {'n': 50, 'median': 0.01, 'p90': 0.0199, 'max': 0.0219, 'min': 0.0}
+abs_place_first_drift_mm: V5 {'n': 50, 'median': 0.436, 'p90': 0.552, 'max': 0.5955, 'min': 0.0697} | V7.8 {'n': 50, 'median': 0.0099, 'p90': 0.0199, 'max': 0.0223, 'min': 0.0}
+p1_peak_mm_positive: V5 0 | V7.8 29
+p5_peak_mm_positive: V5 49 | V7.8 26
+still_state_by_phase_total: V5 {'descend': 1, 'grasp': 759, 'lift': 49, 'release': 157, 'retreat': 26} | V7.8 {'above_blue': 11, 'grasp': 1, 'lift': 4, 'carry': 1881, 'place': 50}
+monitor_p5_hand_mm: V5  | V7.8 {'n': 50, 'median': 0.0215, 'p90': 0.5723, 'max': 1.0922, 'min': -1.7352}
+monitor_p1_hand_mm: V5  | V7.8 {'n': 50, 'median': 0.0767, 'p90': 0.2971, 'max': 0.4412, 'min': -0.4308}

@@ -1,0 +1,126 @@
+{
+ "cup_v5_eval": {
+  "episodes": 50,
+  "pairs_seen": 34,
+  "pair_histogram": {
+   "1": 21,
+   "2": 12,
+   "3": 1
+  },
+  "both_in_area": 48,
+  "blue_cup": {
+   "covered": 9,
+   "counts": [
+    [
+     4,
+     5,
+     7
+    ],
+    [
+     2,
+     8,
+     7
+    ],
+    [
+     8,
+     3,
+     5
+    ]
+   ],
+   "outside": [
+    [
+     18,
+     "X +2.21 mm"
+    ]
+   ]
+  },
+  "pink_cup": {
+   "covered": 9,
+   "counts": [
+    [
+     2,
+     7,
+     6
+    ],
+    [
+     3,
+     4,
+     9
+    ],
+    [
+     8,
+     3,
+     7
+    ]
+   ],
+   "outside": [
+    [
+     34,
+     "X +0.57 mm"
+    ]
+   ]
+  }
+ },
+ "cup_v78_c2_act": {
+  "episodes": 50,
+  "pairs_seen": 32,
+  "pair_histogram": {
+   "1": 20,
+   "2": 8,
+   "3": 4
+  },
+  "both_in_area": 48,
+  "blue_cup": {
+   "covered": 9,
+   "counts": [
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     4,
+     10,
+     6
+    ],
+    [
+     8,
+     5,
+     4
+    ]
+   ],
+   "outside": [
+    [
+     10,
+     "X +2.21 mm"
+    ]
+   ]
+  },
+  "pink_cup": {
+   "covered": 9,
+   "counts": [
+    [
+     2,
+     5,
+     8
+    ],
+    [
+     4,
+     5,
+     11
+    ],
+    [
+     4,
+     2,
+     8
+    ]
+   ],
+   "outside": [
+    [
+     25,
+     "X +0.57 mm"
+    ]
+   ]
+  }
+ }
+}

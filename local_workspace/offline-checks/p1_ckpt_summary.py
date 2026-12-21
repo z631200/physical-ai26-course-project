@@ -1,6 +1,6 @@
 """P1 (handoff §3.1.1) summary: V5 checkpoints, h100, seed 42, 5 rounds each. Reads only existing files.
 
-usage (workspace root): python3 -I offline-checks/p1_ckpt_summary.py <batch> [ckpt ...]
+usage (workspace root): python3 -I offline-checks/p1_ckpt_summary.py b1 [ckpt ...]
 Each run dir physical-ai26-course-project/outputs/v5_ckpt_dev/<batch>/<ckpt>/ holds the official <ts>.jsonl
 (copied from outputs/rollout/) and diag.jsonl (rollout-diag.py). Reference for the reproduction check:
 outputs/rollout/20261216-162030.jsonl + diagnostics/cup_v5_eval-rollout-diag-h100.jsonl (old 056170 h100 run).
@@ -91,6 +91,8 @@ def load_run(run):
 
 
 def main():
+    if sys.argv[1:2] != ['b1']:
+        raise SystemExit('E50 reproduction only. Use p15_descent.py b2 for the paired replication.')
     batch = sys.argv[1]
     cks = sys.argv[2:] or ORDER
     ref_head, ref_eps = official(os.path.join(REPO, 'outputs/rollout/20261216-162030.jsonl'))

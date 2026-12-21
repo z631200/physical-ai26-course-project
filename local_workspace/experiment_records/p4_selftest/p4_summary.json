@@ -1,0 +1,1198 @@
+{
+ "selftest": true,
+ "seed": 42,
+ "rounds": 5,
+ "eval_sha256": "5e9afa822474f600885af7c8a79fa6d0b5988bf34450e8aca6e582d06f6b83cf",
+ "checks": {
+  "V7.8-C2": {
+   "header": true,
+   "argv": true,
+   "episodes": 5,
+   "attach_failed": 0,
+   "diag_episode_lines": 5,
+   "config": {
+    "n_action_steps": 100,
+    "chunk_size": 100,
+    "temporal_ensemble_coeff": null
+   },
+   "changed_in_working_copy": [
+    "config.json"
+   ],
+   "source_sha256_file": true,
+   "compare_json": false
+  },
+  "V5": {
+   "header": true,
+   "argv": true,
+   "episodes": 5,
+   "attach_failed": 0,
+   "diag_episode_lines": 5,
+   "config": {
+    "n_action_steps": 100,
+    "chunk_size": 100,
+    "temporal_ensemble_coeff": null
+   },
+   "changed_in_working_copy": [],
+   "source_sha256_file": false,
+   "compare_json": false
+  }
+ },
+ "matched_episodes": 5,
+ "unmatched_episodes": [],
+ "by_model": {
+  "V7.8-C2": {
+   "n": 5,
+   "successes": 1,
+   "rate": 0.2,
+   "wilson95": [
+    0.03622410863243014,
+    0.6244653702374745
+   ],
+   "lifted": 4,
+   "A": 3,
+   "X": 2,
+   "B": 0,
+   "D": 3,
+   "Z": 2,
+   "R": 2,
+   "exclusive": {
+    "success": 1,
+    "not lifted": 1,
+    "lifted, never aligned": 1,
+    "aligned, failed": 2
+   },
+   "D_class_aligned_failed": {
+    "misaligned before D": 2
+   },
+   "in_distribution": {
+    "successes": 1,
+    "n": 5
+   },
+   "out_of_distribution": "N/A",
+   "pair_seen": {
+    "successes": 1,
+    "n": 1
+   },
+   "pair_unseen": {
+    "successes": 0,
+    "n": 4
+   },
+   "store": "cup_v78_c2_act"
+  },
+  "V5": {
+   "n": 5,
+   "successes": 1,
+   "rate": 0.2,
+   "wilson95": [
+    0.03622410863243014,
+    0.6244653702374745
+   ],
+   "lifted": 3,
+   "A": 3,
+   "X": 3,
+   "B": 2,
+   "D": 2,
+   "Z": 2,
+   "R": 2,
+   "exclusive": {
+    "success": 1,
+    "not lifted": 2,
+    "lifted, never aligned": 0,
+    "aligned, failed": 2
+   },
+   "D_class_aligned_failed": {
+    "D unknown": 1,
+    "misaligned before D": 1
+   },
+   "in_distribution": {
+    "successes": 1,
+    "n": 5
+   },
+   "out_of_distribution": "N/A",
+   "pair_seen": {
+    "successes": 1,
+    "n": 3
+   },
+   "pair_unseen": {
+    "successes": 0,
+    "n": 2
+   },
+   "store": "cup_v5_eval"
+  }
+ },
+ "main_comparison_v78_vs_v5": {
+  "matched": 5,
+  "both": 0,
+  "only_V7.8-C2": 1,
+  "only_V5": 1,
+  "neither": 3,
+  "difference": 0.0,
+  "mcnemar_two_sided": 1.0,
+  "verdict": "insufficient evidence"
+ },
+ "reference_v5_vs_v3": null,
+ "rule": "supports improvement only if (only V7.8-C2 - only V5) > 0 and two-sided exact McNemar p < 0.05",
+ "rows": [
+  {
+   "model": "V7.8-C2",
+   "ep": 0,
+   "official": "official.jsonl",
+   "status": "succeeded",
+   "label": "not_released",
+   "diag_flags": [
+    "sm_eval_mismatch"
+   ],
+   "exclusive": "success",
+   "steps": 741,
+   "last_visible": 740,
+   "blue0": [
+    8.8939,
+    6.4338
+   ],
+   "pink0": [
+    9.0484,
+    6.4577
+   ],
+   "blue_on_image": "right of pink",
+   "lift": 451,
+   "A": 633,
+   "X": null,
+   "B": null,
+   "X3": null,
+   "B3": null,
+   "D": 703,
+   "D3": 700,
+   "D7": 707,
+   "Z": null,
+   "Z_D": null,
+   "R": null,
+   "D_class": "aligned through descent",
+   "D_class_3_5_7": [
+    "aligned through descent",
+    "aligned through descent",
+    "aligned through descent"
+   ],
+   "D_uncertain": false,
+   "A_to_D": 70,
+   "steps_left_at_R": null,
+   "min_dz_while_aligned": 100.9,
+   "intervals": [
+    [
+     633,
+     740
+    ]
+   ],
+   "flags": [],
+   "unobserved": [
+    "success terminal frame unavailable",
+    "open command not observed"
+   ],
+   "stall01": {
+    "longest": 5,
+    "start": 687,
+    "dz": 132.1,
+    "cup_xy": 3.2,
+    "aligned": true
+   },
+   "stall03": {
+    "longest": 48,
+    "start": 657,
+    "dz": 131.7,
+    "cup_xy": 5.1,
+    "aligned": true
+   },
+   "boundaries": 3,
+   "X_lag": null,
+   "X_b0_9": null,
+   "X_b1_10": null,
+   "seg": {
+    "E": 740,
+    "steps": 37,
+    "dx_D": -4.3,
+    "dy_D": 0.3,
+    "dz_D": 131.5,
+    "along_D": -4.2,
+    "lat_D": 1.1,
+    "ddx": -5.2,
+    "ddy": -1.5,
+    "dalong": -5.4,
+    "dlat": -0.5,
+    "max_abs_dx": 9.5,
+    "max_along": -4.2,
+    "hand_dxy": 5.3,
+    "hand_dx": -5.1,
+    "blue_dx": -5.2,
+    "pink_dxy": 0.0,
+    "hand_dz": -30.5,
+    "aligned_D": true,
+    "misaligned_in_seg": false,
+    "realigned_in_seg": false
+   },
+   "hold": {
+    "min_xy_step": 681,
+    "min_xy": 3.0,
+    "hand_dxy": 6.5,
+    "blue_dxy": 6.5,
+    "hand_rel_blue_change": 0.2,
+    "end_step": 740,
+    "peak_rel_xy_mm": 0.707,
+    "peak_rel_xy_step": 518,
+    "peak_rel_z_mm": 0.1,
+    "peak_rel_xy_from_min_mm": 0.5,
+    "peak_rel_xy_from_min_step": 706,
+    "along_end": -9.6,
+    "lateral_end": 0.6,
+    "pink_dxy": 0.0,
+    "max_along_hold": -3.0,
+    "d_before_R": [
+     -9.5,
+     -1.2,
+     100.9
+    ],
+    "d_last": [
+     -9.5,
+     -1.2,
+     100.9
+    ]
+   },
+   "covered_blue": true,
+   "covered_pink": true,
+   "in_distribution": true,
+   "train_pair_own": 2,
+   "pair_seen_own": true
+  },
+  {
+   "model": "V7.8-C2",
+   "ep": 1,
+   "official": "official.jsonl",
+   "status": "failed",
+   "label": "released_off_target",
+   "diag_flags": [
+    "blue_pushed_before_lift",
+    "blue_tipped",
+    "blue_tipped_at_end"
+   ],
+   "exclusive": "aligned, failed",
+   "steps": 1200,
+   "last_visible": 1199,
+   "blue0": [
+    8.8023,
+    6.4358
+   ],
+   "pink0": [
+    9.0911,
+    6.422
+   ],
+   "blue_on_image": "right of pink",
+   "lift": 471,
+   "A": 736,
+   "X": 944,
+   "B": null,
+   "X3": 944,
+   "B3": null,
+   "D": 1104,
+   "D3": 1101,
+   "D7": 1110,
+   "Z": 1138,
+   "Z_D": 1138,
+   "R": 1142,
+   "D_class": "misaligned before D",
+   "D_class_3_5_7": [
+    "misaligned before D",
+    "misaligned before D",
+    "misaligned before D"
+   ],
+   "D_uncertain": false,
+   "A_to_D": 368,
+   "steps_left_at_R": 58,
+   "min_dz_while_aligned": 128.4,
+   "intervals": [
+    [
+     736,
+     943
+    ]
+   ],
+   "flags": [
+    "misaligned before D"
+   ],
+   "unobserved": [
+    "timeout terminal frame unavailable"
+   ],
+   "stall01": {
+    "longest": 19,
+    "start": 979,
+    "dz": 129.1,
+    "cup_xy": 23.9,
+    "aligned": false
+   },
+   "stall03": {
+    "longest": 87,
+    "start": 1018,
+    "dz": 128.5,
+    "cup_xy": 20.9,
+    "aligned": false
+   },
+   "boundaries": 7,
+   "X_lag": 43,
+   "X_b0_9": false,
+   "X_b1_10": false,
+   "seg": {
+    "E": 1138,
+    "steps": 34,
+    "dx_D": 27.6,
+    "dy_D": -3.3,
+    "dz_D": 125.1,
+    "along_D": 27.7,
+    "lat_D": -1.6,
+    "ddx": -5.8,
+    "ddy": 1.2,
+    "dalong": -5.8,
+    "dlat": 0.8,
+    "max_abs_dx": 27.6,
+    "max_along": 27.7,
+    "hand_dxy": 6.0,
+    "hand_dx": -5.9,
+    "blue_dx": -5.8,
+    "pink_dxy": 0.0,
+    "hand_dz": -25.5,
+    "aligned_D": false,
+    "misaligned_in_seg": false,
+    "realigned_in_seg": false
+   },
+   "hold": {
+    "min_xy_step": 772,
+    "min_xy": 1.5,
+    "hand_dxy": 22.0,
+    "blue_dxy": 22.2,
+    "hand_rel_blue_change": 0.8,
+    "end_step": 1141,
+    "peak_rel_xy_mm": 1.552,
+    "peak_rel_xy_step": 1113,
+    "peak_rel_z_mm": 0.2,
+    "peak_rel_xy_from_min_mm": 0.985,
+    "peak_rel_xy_from_min_step": 1110,
+    "along_end": 22.1,
+    "lateral_end": -1.4,
+    "pink_dxy": 0.0,
+    "max_along_hold": 27.9,
+    "d_before_R": [
+     22.0,
+     -2.7,
+     97.0
+    ],
+    "d_at_R": [
+     22.5,
+     -2.5,
+     96.1
+    ],
+    "d_last": [
+     130.5,
+     51.8,
+     -61.3
+    ]
+   },
+   "covered_blue": true,
+   "covered_pink": true,
+   "in_distribution": true,
+   "train_pair_own": 0,
+   "pair_seen_own": false
+  },
+  {
+   "model": "V7.8-C2",
+   "ep": 2,
+   "official": "official.jsonl",
+   "status": "failed",
+   "label": "released_off_target",
+   "diag_flags": [],
+   "exclusive": "aligned, failed",
+   "steps": 1200,
+   "last_visible": 1199,
+   "blue0": [
+    8.8431,
+    6.478
+   ],
+   "pink0": [
+    9.1503,
+    6.4061
+   ],
+   "blue_on_image": "right of pink",
+   "lift": 481,
+   "A": 742,
+   "X": 782,
+   "B": null,
+   "X3": 782,
+   "B3": null,
+   "D": 862,
+   "D3": 856,
+   "D7": 867,
+   "Z": 897,
+   "Z_D": 897,
+   "R": 901,
+   "D_class": "misaligned before D",
+   "D_class_3_5_7": [
+    "misaligned before D",
+    "misaligned before D",
+    "misaligned before D"
+   ],
+   "D_uncertain": false,
+   "A_to_D": 120,
+   "steps_left_at_R": 299,
+   "min_dz_while_aligned": 132.2,
+   "intervals": [
+    [
+     742,
+     781
+    ]
+   ],
+   "flags": [
+    "misaligned before D"
+   ],
+   "unobserved": [
+    "timeout terminal frame unavailable"
+   ],
+   "stall01": {
+    "longest": 4,
+    "start": 794,
+    "dz": 132.2,
+    "cup_xy": 28.7,
+    "aligned": false
+   },
+   "stall03": {
+    "longest": 21,
+    "start": 839,
+    "dz": 131.2,
+    "cup_xy": 51.1,
+    "aligned": false
+   },
+   "boundaries": 4,
+   "X_lag": 81,
+   "X_b0_9": false,
+   "X_b1_10": false,
+   "seg": {
+    "E": 897,
+    "steps": 35,
+    "dx_D": 46.7,
+    "dy_D": -21.8,
+    "dz_D": 127.6,
+    "along_D": 50.4,
+    "lat_D": -10.7,
+    "ddx": 0.3,
+    "ddy": -1.3,
+    "dalong": 0.6,
+    "dlat": -1.2,
+    "max_abs_dx": 47.6,
+    "max_along": 51.1,
+    "hand_dxy": 1.3,
+    "hand_dx": 0.6,
+    "blue_dx": 0.3,
+    "pink_dxy": 0.0,
+    "hand_dz": -28.0,
+    "aligned_D": false,
+    "misaligned_in_seg": false,
+    "realigned_in_seg": false
+   },
+   "hold": {
+    "min_xy_step": 754,
+    "min_xy": 10.2,
+    "hand_dxy": 51.2,
+    "blue_dxy": 51.0,
+    "hand_rel_blue_change": 0.2,
+    "end_step": 900,
+    "peak_rel_xy_mm": 0.943,
+    "peak_rel_xy_step": 873,
+    "peak_rel_z_mm": 0.2,
+    "peak_rel_xy_from_min_mm": 0.51,
+    "peak_rel_xy_from_min_step": 874,
+    "along_end": 51.1,
+    "lateral_end": -12.3,
+    "pink_dxy": 0.0,
+    "max_along_hold": 51.1,
+    "d_before_R": [
+     47.0,
+     -23.5,
+     97.2
+    ],
+    "d_at_R": [
+     48.2,
+     -23.5,
+     96.2
+    ],
+    "d_last": [
+     55.3,
+     -38.8,
+     2.6
+    ]
+   },
+   "covered_blue": true,
+   "covered_pink": true,
+   "in_distribution": true,
+   "train_pair_own": 0,
+   "pair_seen_own": false
+  },
+  {
+   "model": "V7.8-C2",
+   "ep": 3,
+   "official": "official.jsonl",
+   "status": "failed",
+   "label": "no_grasp_empty",
+   "diag_flags": [],
+   "exclusive": "not lifted",
+   "steps": 1200,
+   "last_visible": 1199,
+   "blue0": [
+    8.8694,
+    6.3874
+   ],
+   "pink0": [
+    9.1697,
+    6.5783
+   ],
+   "blue_on_image": "right of pink",
+   "lift": null,
+   "A": null,
+   "X": null,
+   "B": null,
+   "X3": null,
+   "B3": null,
+   "D": null,
+   "D3": null,
+   "D7": null,
+   "Z": null,
+   "Z_D": null,
+   "R": null,
+   "D_class": "not lifted",
+   "D_class_3_5_7": [
+    "not lifted",
+    "not lifted",
+    "not lifted"
+   ],
+   "D_uncertain": false,
+   "A_to_D": null,
+   "steps_left_at_R": null,
+   "min_dz_while_aligned": null,
+   "intervals": null,
+   "flags": [],
+   "unobserved": [
+    "timeout terminal frame unavailable"
+   ],
+   "stall01": {},
+   "stall03": {},
+   "boundaries": 0,
+   "X_lag": null,
+   "X_b0_9": null,
+   "X_b1_10": null,
+   "seg": {},
+   "hold": {},
+   "covered_blue": true,
+   "covered_pink": true,
+   "in_distribution": true,
+   "train_pair_own": 0,
+   "pair_seen_own": false
+  },
+  {
+   "model": "V7.8-C2",
+   "ep": 4,
+   "official": "official.jsonl",
+   "status": "failed",
+   "label": "not_released",
+   "diag_flags": [],
+   "exclusive": "lifted, never aligned",
+   "steps": 1200,
+   "last_visible": 1199,
+   "blue0": [
+    8.8906,
+    6.4061
+   ],
+   "pink0": [
+    9.0155,
+    6.5704
+   ],
+   "blue_on_image": "right of pink",
+   "lift": 446,
+   "A": null,
+   "X": null,
+   "B": null,
+   "X3": null,
+   "B3": null,
+   "D": null,
+   "D3": null,
+   "D7": null,
+   "Z": null,
+   "Z_D": null,
+   "R": null,
+   "D_class": "D unknown",
+   "D_class_3_5_7": [
+    "D unknown",
+    "D unknown",
+    "D unknown"
+   ],
+   "D_uncertain": false,
+   "A_to_D": null,
+   "steps_left_at_R": null,
+   "min_dz_while_aligned": null,
+   "intervals": [],
+   "flags": [],
+   "unobserved": [
+    "timeout terminal frame unavailable",
+    "open command not observed",
+    "D not found"
+   ],
+   "stall01": {
+    "longest": 2,
+    "start": 874,
+    "dz": 124.4,
+    "cup_xy": 163.5,
+    "aligned": false
+   },
+   "stall03": {
+    "longest": 36,
+    "start": 866,
+    "dz": 124.2,
+    "cup_xy": 162.8,
+    "aligned": false
+   },
+   "boundaries": 7,
+   "X_lag": null,
+   "X_b0_9": null,
+   "X_b1_10": null,
+   "seg": {},
+   "hold": {
+    "min_xy_step": 634,
+    "min_xy": 75.8,
+    "hand_dxy": 142.8,
+    "blue_dxy": 142.6,
+    "hand_rel_blue_change": 0.5,
+    "end_step": 1199,
+    "peak_rel_xy_mm": 0.86,
+    "peak_rel_xy_step": 760,
+    "peak_rel_z_mm": 0.2,
+    "peak_rel_xy_from_min_mm": 0.949,
+    "peak_rel_xy_from_min_step": 760,
+    "along_end": 94.7,
+    "lateral_end": -134.2,
+    "pink_dxy": 0.0,
+    "max_along_hold": 95.3,
+    "d_before_R": [
+     163.1,
+     -19.8,
+     127.2
+    ],
+    "d_last": [
+     163.1,
+     -19.8,
+     127.2
+    ]
+   },
+   "covered_blue": true,
+   "covered_pink": true,
+   "in_distribution": true,
+   "train_pair_own": 0,
+   "pair_seen_own": false
+  },
+  {
+   "model": "V5",
+   "ep": 0,
+   "official": "20261219-150547.jsonl",
+   "status": "failed",
+   "label": "released_off_target",
+   "diag_flags": [
+    "blue_tipped",
+    "blue_tipped_at_end"
+   ],
+   "exclusive": "aligned, failed",
+   "steps": 1200,
+   "last_visible": 1199,
+   "blue0": [
+    8.8939,
+    6.4338
+   ],
+   "pink0": [
+    9.0484,
+    6.4577
+   ],
+   "blue_on_image": "right of pink",
+   "lift": 494,
+   "A": 643,
+   "X": 721,
+   "B": null,
+   "X3": 721,
+   "B3": null,
+   "D": 810,
+   "D3": 771,
+   "D7": 813,
+   "Z": 827,
+   "Z_D": 827,
+   "R": 842,
+   "D_class": "misaligned before D",
+   "D_class_3_5_7": [
+    "misaligned before D",
+    "misaligned before D",
+    "misaligned before D"
+   ],
+   "D_uncertain": false,
+   "A_to_D": 167,
+   "steps_left_at_R": 358,
+   "min_dz_while_aligned": 125.2,
+   "intervals": [
+    [
+     643,
+     720
+    ]
+   ],
+   "flags": [
+    "misaligned before D"
+   ],
+   "unobserved": [
+    "timeout terminal frame unavailable"
+   ],
+   "stall01": {
+    "longest": 2,
+    "start": 743,
+    "dz": 122.5,
+    "cup_xy": 30.9,
+    "aligned": false
+   },
+   "stall03": {
+    "longest": 33,
+    "start": 739,
+    "dz": 122.7,
+    "cup_xy": 30.5,
+    "aligned": false
+   },
+   "boundaries": 3,
+   "X_lag": 20,
+   "X_b0_9": false,
+   "X_b1_10": false,
+   "seg": {
+    "E": 827,
+    "steps": 17,
+    "dx_D": 30.9,
+    "dy_D": -2.0,
+    "dz_D": 111.6,
+    "along_D": 29.9,
+    "lat_D": -8.1,
+    "ddx": -0.5,
+    "ddy": 2.2,
+    "dalong": -0.1,
+    "dlat": 2.2,
+    "max_abs_dx": 31.0,
+    "max_along": 30.2,
+    "hand_dxy": 1.8,
+    "hand_dx": -0.7,
+    "blue_dx": -0.5,
+    "pink_dxy": 0.0,
+    "hand_dz": -12.3,
+    "aligned_D": false,
+    "misaligned_in_seg": false,
+    "realigned_in_seg": false
+   },
+   "hold": {
+    "min_xy_step": 652,
+    "min_xy": 10.6,
+    "hand_dxy": 32.8,
+    "blue_dxy": 32.7,
+    "hand_rel_blue_change": 1.5,
+    "end_step": 841,
+    "peak_rel_xy_mm": 1.5,
+    "peak_rel_xy_step": 840,
+    "peak_rel_z_mm": 0.4,
+    "peak_rel_xy_from_min_mm": 1.612,
+    "peak_rel_xy_from_min_step": 840,
+    "along_end": 32.7,
+    "lateral_end": -7.0,
+    "pink_dxy": 6.2,
+    "max_along_hold": 32.7,
+    "d_before_R": [
+     33.4,
+     -0.3,
+     94.0
+    ],
+    "d_at_R": [
+     34.0,
+     0.7,
+     93.9
+    ],
+    "d_last": [
+     147.4,
+     11.3,
+     -61.7
+    ]
+   },
+   "covered_blue": true,
+   "covered_pink": true,
+   "in_distribution": true,
+   "train_pair_own": 2,
+   "pair_seen_own": true
+  },
+  {
+   "model": "V5",
+   "ep": 1,
+   "official": "20261219-150547.jsonl",
+   "status": "failed",
+   "label": "released_off_target",
+   "diag_flags": [
+    "blue_pushed_before_lift",
+    "blue_tipped",
+    "blue_tipped_at_end"
+   ],
+   "exclusive": "aligned, failed",
+   "steps": 1200,
+   "last_visible": 1199,
+   "blue0": [
+    8.8023,
+    6.4358
+   ],
+   "pink0": [
+    9.0911,
+    6.422
+   ],
+   "blue_on_image": "right of pink",
+   "lift": 539,
+   "A": 765,
+   "X": 792,
+   "B": 803,
+   "X3": 792,
+   "B3": 803,
+   "D": null,
+   "D3": 779,
+   "D7": null,
+   "Z": 838,
+   "Z_D": null,
+   "R": 835,
+   "D_class": "D unknown",
+   "D_class_3_5_7": [
+    "misaligned during descent",
+    "D unknown",
+    "D unknown"
+   ],
+   "D_uncertain": true,
+   "A_to_D": null,
+   "steps_left_at_R": 365,
+   "min_dz_while_aligned": 109.7,
+   "intervals": [
+    [
+     765,
+     791
+    ],
+    [
+     803,
+     834
+    ]
+   ],
+   "flags": [
+    "entered band after open cmd"
+   ],
+   "unobserved": [
+    "timeout terminal frame unavailable",
+    "D not found"
+   ],
+   "stall01": {
+    "longest": 0,
+    "start": null
+   },
+   "stall03": {
+    "longest": 1,
+    "start": 791,
+    "dz": 124.2,
+    "cup_xy": 20.0,
+    "aligned": true
+   },
+   "boundaries": 3,
+   "X_lag": 91,
+   "X_b0_9": false,
+   "X_b1_10": false,
+   "seg": {},
+   "hold": {
+    "min_xy_step": 815,
+    "min_xy": 16.2,
+    "hand_dxy": 13.0,
+    "blue_dxy": 13.5,
+    "hand_rel_blue_change": 0.5,
+    "end_step": 834,
+    "peak_rel_xy_mm": 1.044,
+    "peak_rel_xy_step": 641,
+    "peak_rel_z_mm": 0.2,
+    "peak_rel_xy_from_min_mm": 0.539,
+    "peak_rel_xy_from_min_step": 834,
+    "along_end": 18.5,
+    "lateral_end": 7.4,
+    "pink_dxy": 0.0,
+    "max_along_hold": 18.5,
+    "d_before_R": [
+     18.9,
+     6.2,
+     109.7
+    ],
+    "d_at_R": [
+     20.0,
+     6.4,
+     109.4
+    ],
+    "d_last": [
+     131.3,
+     41.8,
+     -61.5
+    ]
+   },
+   "covered_blue": true,
+   "covered_pink": true,
+   "in_distribution": true,
+   "train_pair_own": 0,
+   "pair_seen_own": false
+  },
+  {
+   "model": "V5",
+   "ep": 2,
+   "official": "20261219-150547.jsonl",
+   "status": "failed",
+   "label": "no_grasp_empty",
+   "diag_flags": [
+    "blue_pushed_before_lift"
+   ],
+   "exclusive": "not lifted",
+   "steps": 1200,
+   "last_visible": 1199,
+   "blue0": [
+    8.8431,
+    6.478
+   ],
+   "pink0": [
+    9.1503,
+    6.4061
+   ],
+   "blue_on_image": "right of pink",
+   "lift": null,
+   "A": null,
+   "X": null,
+   "B": null,
+   "X3": null,
+   "B3": null,
+   "D": null,
+   "D3": null,
+   "D7": null,
+   "Z": null,
+   "Z_D": null,
+   "R": null,
+   "D_class": "not lifted",
+   "D_class_3_5_7": [
+    "not lifted",
+    "not lifted",
+    "not lifted"
+   ],
+   "D_uncertain": false,
+   "A_to_D": null,
+   "steps_left_at_R": null,
+   "min_dz_while_aligned": null,
+   "intervals": null,
+   "flags": [],
+   "unobserved": [
+    "timeout terminal frame unavailable"
+   ],
+   "stall01": {},
+   "stall03": {},
+   "boundaries": 0,
+   "X_lag": null,
+   "X_b0_9": null,
+   "X_b1_10": null,
+   "seg": {},
+   "hold": {},
+   "covered_blue": true,
+   "covered_pink": true,
+   "in_distribution": true,
+   "train_pair_own": 0,
+   "pair_seen_own": false
+  },
+  {
+   "model": "V5",
+   "ep": 3,
+   "official": "20261219-150547.jsonl",
+   "status": "failed",
+   "label": "no_grasp_empty",
+   "diag_flags": [],
+   "exclusive": "not lifted",
+   "steps": 1200,
+   "last_visible": 1199,
+   "blue0": [
+    8.8694,
+    6.3874
+   ],
+   "pink0": [
+    9.1697,
+    6.5783
+   ],
+   "blue_on_image": "right of pink",
+   "lift": null,
+   "A": null,
+   "X": null,
+   "B": null,
+   "X3": null,
+   "B3": null,
+   "D": null,
+   "D3": null,
+   "D7": null,
+   "Z": null,
+   "Z_D": null,
+   "R": null,
+   "D_class": "not lifted",
+   "D_class_3_5_7": [
+    "not lifted",
+    "not lifted",
+    "not lifted"
+   ],
+   "D_uncertain": false,
+   "A_to_D": null,
+   "steps_left_at_R": null,
+   "min_dz_while_aligned": null,
+   "intervals": null,
+   "flags": [],
+   "unobserved": [
+    "timeout terminal frame unavailable"
+   ],
+   "stall01": {},
+   "stall03": {},
+   "boundaries": 0,
+   "X_lag": null,
+   "X_b0_9": null,
+   "X_b1_10": null,
+   "seg": {},
+   "hold": {},
+   "covered_blue": true,
+   "covered_pink": true,
+   "in_distribution": true,
+   "train_pair_own": 1,
+   "pair_seen_own": true
+  },
+  {
+   "model": "V5",
+   "ep": 4,
+   "official": "20261219-150547.jsonl",
+   "status": "succeeded",
+   "label": "not_released",
+   "diag_flags": [
+    "sm_eval_mismatch"
+   ],
+   "exclusive": "success",
+   "steps": 755,
+   "last_visible": 754,
+   "blue0": [
+    8.8906,
+    6.4061
+   ],
+   "pink0": [
+    9.0155,
+    6.5704
+   ],
+   "blue_on_image": "right of pink",
+   "lift": 495,
+   "A": 687,
+   "X": 711,
+   "B": 741,
+   "X3": 711,
+   "B3": 741,
+   "D": 723,
+   "D3": 719,
+   "D7": 727,
+   "Z": null,
+   "Z_D": null,
+   "R": null,
+   "D_class": "misaligned before D",
+   "D_class_3_5_7": [
+    "misaligned before D",
+    "misaligned before D",
+    "misaligned before D"
+   ],
+   "D_uncertain": false,
+   "A_to_D": 36,
+   "steps_left_at_R": null,
+   "min_dz_while_aligned": 100.8,
+   "intervals": [
+    [
+     687,
+     710
+    ],
+    [
+     741,
+     754
+    ]
+   ],
+   "flags": [
+    "misaligned before D",
+    "realigned during descent"
+   ],
+   "unobserved": [
+    "success terminal frame unavailable",
+    "open command not observed"
+   ],
+   "stall01": {
+    "longest": 0,
+    "start": null
+   },
+   "stall03": {
+    "longest": 2,
+    "start": 568,
+    "dz": 134.7,
+    "cup_xy": 216.3,
+    "aligned": false
+   },
+   "boundaries": 2,
+   "X_lag": 10,
+   "X_b0_9": false,
+   "X_b1_10": true,
+   "seg": {
+    "E": 754,
+    "steps": 31,
+    "dx_D": 25.3,
+    "dy_D": 6.1,
+    "dz_D": 132.3,
+    "along_D": 20.8,
+    "lat_D": -15.7,
+    "ddx": -10.0,
+    "ddy": 0.6,
+    "dalong": -5.9,
+    "dlat": 8.1,
+    "max_abs_dx": 25.3,
+    "max_along": 21.2,
+    "hand_dxy": 9.8,
+    "hand_dx": -9.8,
+    "blue_dx": -10.0,
+    "pink_dxy": 0.0,
+    "hand_dz": -31.5,
+    "aligned_D": false,
+    "misaligned_in_seg": false,
+    "realigned_in_seg": true
+   },
+   "hold": {
+    "min_xy_step": 697,
+    "min_xy": 6.9,
+    "hand_dxy": 14.7,
+    "blue_dxy": 14.8,
+    "hand_rel_blue_change": 0.1,
+    "end_step": 754,
+    "peak_rel_xy_mm": 0.728,
+    "peak_rel_xy_step": 676,
+    "peak_rel_z_mm": 0.1,
+    "peak_rel_xy_from_min_mm": 0.854,
+    "peak_rel_xy_from_min_step": 733,
+    "along_end": 14.9,
+    "lateral_end": -7.6,
+    "pink_dxy": 0.0,
+    "max_along_hold": 21.2,
+    "d_before_R": [
+     15.3,
+     6.7,
+     100.8
+    ],
+    "d_last": [
+     15.3,
+     6.7,
+     100.8
+    ]
+   },
+   "covered_blue": true,
+   "covered_pink": true,
+   "in_distribution": true,
+   "train_pair_own": 1,
+   "pair_seen_own": true
+  }
+ ]
+}

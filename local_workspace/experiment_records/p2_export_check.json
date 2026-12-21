@@ -1,0 +1,2017 @@
+{
+ "rule_version": "p2-export-rule-1",
+ "attempts": 58,
+ "strict_matches_recorder": 58,
+ "act_saved": [
+  "p2_act_seed505/1",
+  "p2_act_seed505/2",
+  "p2_act_seed505/3",
+  "p2_act_seed606/1",
+  "p2_act_seed606/2",
+  "p2_act_seed606/3",
+  "p2_act_seed606/5",
+  "p2_act_seed606/6",
+  "p2_act_seed606/7",
+  "p2_act_seed606/10",
+  "v78_seed505/1",
+  "v78_seed505/2",
+  "v78_seed505/3"
+ ],
+ "replay": [
+  {
+   "run": "p2_act_seed505",
+   "attempt": 1,
+   "variant": "V7.8-C2",
+   "recorded_saved": false,
+   "export_mode": "act",
+   "strict_save": false,
+   "act_save": true,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.103 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.5962 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.103,
+     "first_hand_over": 266,
+     "max_hand_step": 267
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.5962,
+     "first_hand_over": 238,
+     "max_hand_step": 308
+    }
+   ],
+   "place_start_xy_mm": 2.7443
+  },
+  {
+   "run": "p2_act_seed505",
+   "attempt": 2,
+   "variant": "V7.8-C2",
+   "recorded_saved": false,
+   "export_mode": "act",
+   "strict_save": false,
+   "act_save": true,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.1364 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.3386 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.1364,
+     "first_hand_over": 249,
+     "max_hand_step": 250
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.3386,
+     "first_hand_over": 189,
+     "max_hand_step": 195
+    }
+   ],
+   "place_start_xy_mm": 2.2727
+  },
+  {
+   "run": "p2_act_seed505",
+   "attempt": 3,
+   "variant": "V7.8-C2",
+   "recorded_saved": false,
+   "export_mode": "act",
+   "strict_save": false,
+   "act_save": true,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.2975 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.0172 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.2975,
+     "first_hand_over": 283,
+     "max_hand_step": 286
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.0172,
+     "first_hand_over": 227,
+     "max_hand_step": 228
+    }
+   ],
+   "place_start_xy_mm": 2.5417
+  },
+  {
+   "run": "p2_act_seed606",
+   "attempt": 1,
+   "variant": "V7.8-C2",
+   "recorded_saved": false,
+   "export_mode": "act",
+   "strict_save": false,
+   "act_save": true,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.2168 mm"
+   ],
+   "classes": [
+    "waived"
+   ],
+   "act_reasons": [],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.2168,
+     "first_hand_over": 278,
+     "max_hand_step": 280
+    }
+   ],
+   "place_start_xy_mm": 2.7768
+  },
+  {
+   "run": "p2_act_seed606",
+   "attempt": 2,
+   "variant": "V7.8-C2",
+   "recorded_saved": true,
+   "export_mode": "act",
+   "strict_save": true,
+   "act_save": true,
+   "reasons": [],
+   "classes": [],
+   "act_reasons": [],
+   "waived": [],
+   "place_start_xy_mm": 2.5608
+  },
+  {
+   "run": "p2_act_seed606",
+   "attempt": 3,
+   "variant": "V7.8-C2",
+   "recorded_saved": false,
+   "export_mode": "act",
+   "strict_save": false,
+   "act_save": true,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.034 mm"
+   ],
+   "classes": [
+    "waived"
+   ],
+   "act_reasons": [],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.034,
+     "first_hand_over": 279,
+     "max_hand_step": 279
+    }
+   ],
+   "place_start_xy_mm": 2.5103
+  },
+  {
+   "run": "p2_act_seed606",
+   "attempt": 4,
+   "variant": "V7.8-C2",
+   "recorded_saved": false,
+   "export_mode": "act",
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.2376 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.4562 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "infeasible steps 2"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.2376,
+     "first_hand_over": 293,
+     "max_hand_step": 295
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.4562,
+     "first_hand_over": 246,
+     "max_hand_step": 306
+    }
+   ],
+   "place_start_xy_mm": 2.4207
+  },
+  {
+   "run": "p2_act_seed606",
+   "attempt": 5,
+   "variant": "V7.8-C2",
+   "recorded_saved": false,
+   "export_mode": "act",
+   "strict_save": false,
+   "act_save": true,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.2278 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.4336 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.2278,
+     "first_hand_over": 304,
+     "max_hand_step": 306
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.4336,
+     "first_hand_over": 201,
+     "max_hand_step": 313
+    }
+   ],
+   "place_start_xy_mm": 2.0134
+  },
+  {
+   "run": "p2_act_seed606",
+   "attempt": 6,
+   "variant": "V7.8-C2",
+   "recorded_saved": true,
+   "export_mode": "act",
+   "strict_save": true,
+   "act_save": true,
+   "reasons": [],
+   "classes": [],
+   "act_reasons": [],
+   "waived": [],
+   "place_start_xy_mm": 2.4961
+  },
+  {
+   "run": "p2_act_seed606",
+   "attempt": 7,
+   "variant": "V7.8-C2",
+   "recorded_saved": false,
+   "export_mode": "act",
+   "strict_save": false,
+   "act_save": true,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.117 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.0298 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.117,
+     "first_hand_over": 261,
+     "max_hand_step": 262
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.0298,
+     "first_hand_over": 216,
+     "max_hand_step": 217
+    }
+   ],
+   "place_start_xy_mm": 2.5321
+  },
+  {
+   "run": "p2_act_seed606",
+   "attempt": 8,
+   "variant": "V7.8-C2",
+   "recorded_saved": true,
+   "export_mode": "act",
+   "strict_save": true,
+   "act_save": false,
+   "reasons": [],
+   "classes": [],
+   "act_reasons": [
+    "cups 3.6346 mm apart at place start (> 3.0)"
+   ],
+   "waived": [],
+   "place_start_xy_mm": 3.6346
+  },
+  {
+   "run": "p2_act_seed606",
+   "attempt": 9,
+   "variant": "V7.8-C2",
+   "recorded_saved": false,
+   "export_mode": "act",
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "capped phase 5 (reference not arrived)",
+    "overshoot phase 5: ref -0.0037 mm, hand 0.8882 mm"
+   ],
+   "classes": [
+    "reject",
+    "waived"
+   ],
+   "act_reasons": [
+    "capped phase 5 (reference not arrived)",
+    "capped phases [4]",
+    "phase 5 not ended by C2 (settle {'mode': 'c2', 'first_b': None, 'first_c1': None, 'first_c2': None, 'no_dir': 0, 'settle_step': None})",
+    "phase 5 end reason missing or cap"
+   ],
+   "waived": [
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.8882,
+     "first_hand_over": 155,
+     "max_hand_step": 401
+    }
+   ],
+   "place_start_xy_mm": 2.0671
+  },
+  {
+   "run": "p2_act_seed606",
+   "attempt": 10,
+   "variant": "V7.8-C2",
+   "recorded_saved": false,
+   "export_mode": "act",
+   "strict_save": false,
+   "act_save": true,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.1798 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.8853 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.1798,
+     "first_hand_over": 264,
+     "max_hand_step": 265
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.8853,
+     "first_hand_over": 155,
+     "max_hand_step": 226
+    }
+   ],
+   "place_start_xy_mm": 2.5638
+  },
+  {
+   "run": "v710_seed505",
+   "attempt": 1,
+   "variant": "custom",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.298 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.5916 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant custom)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.298,
+     "first_hand_over": 274,
+     "max_hand_step": 281
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.5916,
+     "first_hand_over": 238,
+     "max_hand_step": 308
+    }
+   ],
+   "place_start_xy_mm": 2.7416
+  },
+  {
+   "run": "v710_seed505",
+   "attempt": 2,
+   "variant": "custom",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.1495 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.5922 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant custom)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.1495,
+     "first_hand_over": 259,
+     "max_hand_step": 262
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.5922,
+     "first_hand_over": 185,
+     "max_hand_step": 244
+    }
+   ],
+   "place_start_xy_mm": 2.3033
+  },
+  {
+   "run": "v710_seed505",
+   "attempt": 3,
+   "variant": "custom",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.2007 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.0036 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant custom)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.2007,
+     "first_hand_over": 293,
+     "max_hand_step": 297
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.0036,
+     "first_hand_over": 228,
+     "max_hand_step": 228
+    }
+   ],
+   "place_start_xy_mm": 2.541
+  },
+  {
+   "run": "v71trial_seed505",
+   "attempt": 1,
+   "variant": "V7.1",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.103 mm",
+    "capped phase 5 (hand not settled)",
+    "overshoot phase 5: ref 0.0 mm, hand 0.5378 mm"
+   ],
+   "classes": [
+    "reject",
+    "reject",
+    "reject"
+   ],
+   "act_reasons": [
+    "phase 1 overshoot without structured monitor summary",
+    "capped phase 5 (hand not settled)",
+    "phase 5 overshoot without structured monitor summary",
+    "controller is not V7.8-C2 (variant V7.1)",
+    "capped phases [4]",
+    "phase 5 not ended by C2 (settle None)",
+    "phase 5 end reason missing or cap",
+    "phase 1 overshoot summary missing",
+    "phase 5 overshoot summary missing",
+    "cmd_check missing",
+    "along summary missing",
+    "cups 3.8038 mm apart at place start (> 3.0)"
+   ],
+   "waived": [],
+   "place_start_xy_mm": 3.8038
+  },
+  {
+   "run": "v71trial_seed505",
+   "attempt": 2,
+   "variant": "V7.1",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.1364 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.7663 mm"
+   ],
+   "classes": [
+    "reject",
+    "reject"
+   ],
+   "act_reasons": [
+    "phase 1 overshoot without structured monitor summary",
+    "phase 5 overshoot without structured monitor summary",
+    "controller is not V7.8-C2 (variant V7.1)",
+    "phase 5 not ended by C2 (settle None)",
+    "phase 1 overshoot summary missing",
+    "phase 5 overshoot summary missing",
+    "cmd_check missing",
+    "along summary missing",
+    "cups 3.1563 mm apart at place start (> 3.0)"
+   ],
+   "waived": [],
+   "place_start_xy_mm": 3.1563
+  },
+  {
+   "run": "v71trial_seed505",
+   "attempt": 3,
+   "variant": "V7.1",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.2975 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.0433 mm"
+   ],
+   "classes": [
+    "reject",
+    "reject"
+   ],
+   "act_reasons": [
+    "phase 1 overshoot without structured monitor summary",
+    "phase 5 overshoot without structured monitor summary",
+    "controller is not V7.8-C2 (variant V7.1)",
+    "phase 5 not ended by C2 (settle None)",
+    "phase 1 overshoot summary missing",
+    "phase 5 overshoot summary missing",
+    "cmd_check missing",
+    "along summary missing",
+    "cups 3.3679 mm apart at place start (> 3.0)"
+   ],
+   "waived": [],
+   "place_start_xy_mm": 3.3679
+  },
+  {
+   "run": "v72trial_seed505",
+   "attempt": 1,
+   "variant": "V7.2",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.103 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.5591 mm"
+   ],
+   "classes": [
+    "reject",
+    "reject"
+   ],
+   "act_reasons": [
+    "phase 1 overshoot without structured monitor summary",
+    "phase 5 overshoot without structured monitor summary",
+    "controller is not V7.8-C2 (variant V7.2)",
+    "phase 5 not ended by C2 (settle None)",
+    "phase 1 overshoot summary missing",
+    "phase 5 overshoot summary missing",
+    "cmd_check missing",
+    "along summary missing"
+   ],
+   "waived": [],
+   "place_start_xy_mm": 2.8986
+  },
+  {
+   "run": "v72trial_seed505",
+   "attempt": 2,
+   "variant": "V7.2",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.1364 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.7678 mm"
+   ],
+   "classes": [
+    "reject",
+    "reject"
+   ],
+   "act_reasons": [
+    "phase 1 overshoot without structured monitor summary",
+    "phase 5 overshoot without structured monitor summary",
+    "controller is not V7.8-C2 (variant V7.2)",
+    "phase 5 not ended by C2 (settle None)",
+    "phase 1 overshoot summary missing",
+    "phase 5 overshoot summary missing",
+    "cmd_check missing",
+    "along summary missing"
+   ],
+   "waived": [],
+   "place_start_xy_mm": 2.3783
+  },
+  {
+   "run": "v72trial_seed505",
+   "attempt": 3,
+   "variant": "V7.2",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.2975 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.0517 mm"
+   ],
+   "classes": [
+    "reject",
+    "reject"
+   ],
+   "act_reasons": [
+    "phase 1 overshoot without structured monitor summary",
+    "phase 5 overshoot without structured monitor summary",
+    "controller is not V7.8-C2 (variant V7.2)",
+    "phase 5 not ended by C2 (settle None)",
+    "phase 1 overshoot summary missing",
+    "phase 5 overshoot summary missing",
+    "cmd_check missing",
+    "along summary missing"
+   ],
+   "waived": [],
+   "place_start_xy_mm": 2.5164
+  },
+  {
+   "run": "v73a_seed505",
+   "attempt": 1,
+   "variant": "V7.3-A",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.103 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.5583 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.3-A)",
+    "phase 5 not ended by C2 (settle None)",
+    "along summary missing"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.103,
+     "first_hand_over": 266,
+     "max_hand_step": 267
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.5583,
+     "first_hand_over": 237,
+     "max_hand_step": 309
+    }
+   ],
+   "place_start_xy_mm": 2.8951
+  },
+  {
+   "run": "v73a_seed505",
+   "attempt": 2,
+   "variant": "V7.3-A",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.1364 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.7678 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.3-A)",
+    "phase 5 not ended by C2 (settle None)",
+    "along summary missing"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.1364,
+     "first_hand_over": 249,
+     "max_hand_step": 250
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.7678,
+     "first_hand_over": 189,
+     "max_hand_step": 248
+    }
+   ],
+   "place_start_xy_mm": 2.3783
+  },
+  {
+   "run": "v73a_seed505",
+   "attempt": 3,
+   "variant": "V7.3-A",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.2975 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.0517 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.3-A)",
+    "phase 5 not ended by C2 (settle None)",
+    "along summary missing"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.2975,
+     "first_hand_over": 283,
+     "max_hand_step": 286
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.0517,
+     "first_hand_over": 226,
+     "max_hand_step": 229
+    }
+   ],
+   "place_start_xy_mm": 2.5164
+  },
+  {
+   "run": "v74_seed505",
+   "attempt": 1,
+   "variant": "V7.4",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.103 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.2717 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.4)",
+    "phase 5 not ended by C2 (settle None)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.103,
+     "first_hand_over": 266,
+     "max_hand_step": 267
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.2717,
+     "first_hand_over": 238,
+     "max_hand_step": 244
+    }
+   ],
+   "place_start_xy_mm": 2.6589
+  },
+  {
+   "run": "v74_seed505",
+   "attempt": 2,
+   "variant": "V7.4",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.1364 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.9906 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.4)",
+    "phase 5 not ended by C2 (settle None)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.1364,
+     "first_hand_over": 249,
+     "max_hand_step": 250
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.9906,
+     "first_hand_over": 189,
+     "max_hand_step": 254
+    }
+   ],
+   "place_start_xy_mm": 2.4353
+  },
+  {
+   "run": "v74_seed505",
+   "attempt": 3,
+   "variant": "V7.4",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.2975 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.0377 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.4)",
+    "phase 5 not ended by C2 (settle None)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.2975,
+     "first_hand_over": 283,
+     "max_hand_step": 286
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.0377,
+     "first_hand_over": 226,
+     "max_hand_step": 229
+    }
+   ],
+   "place_start_xy_mm": 2.5555
+  },
+  {
+   "run": "v75a_seed505",
+   "attempt": 1,
+   "variant": "V7.5-A",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.103 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.2094 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.5-A)",
+    "phase 5 not ended by C2 (settle None)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.103,
+     "first_hand_over": 266,
+     "max_hand_step": 267
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.2094,
+     "first_hand_over": 239,
+     "max_hand_step": 243
+    }
+   ],
+   "place_start_xy_mm": 2.6633
+  },
+  {
+   "run": "v75a_seed505",
+   "attempt": 2,
+   "variant": "V7.5-A",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.1364 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.8367 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.5-A)",
+    "phase 5 not ended by C2 (settle None)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.1364,
+     "first_hand_over": 249,
+     "max_hand_step": 250
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.8367,
+     "first_hand_over": 190,
+     "max_hand_step": 251
+    }
+   ],
+   "place_start_xy_mm": 2.3848
+  },
+  {
+   "run": "v75a_seed505",
+   "attempt": 3,
+   "variant": "V7.5-A",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.2975 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.0123 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.5-A)",
+    "phase 5 not ended by C2 (settle None)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.2975,
+     "first_hand_over": 283,
+     "max_hand_step": 286
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.0123,
+     "first_hand_over": 227,
+     "max_hand_step": 228
+    }
+   ],
+   "place_start_xy_mm": 2.5777
+  },
+  {
+   "run": "v75b_seed505",
+   "attempt": 1,
+   "variant": "V7.5-B",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.103 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.3269 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.5-B)",
+    "phase 5 not ended by C2 (settle None)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.103,
+     "first_hand_over": 266,
+     "max_hand_step": 267
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.3269,
+     "first_hand_over": 238,
+     "max_hand_step": 244
+    }
+   ],
+   "place_start_xy_mm": 2.6568
+  },
+  {
+   "run": "v75b_seed505",
+   "attempt": 2,
+   "variant": "V7.5-B",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.1364 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.7688 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.5-B)",
+    "phase 5 not ended by C2 (settle None)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.1364,
+     "first_hand_over": 249,
+     "max_hand_step": 250
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.7688,
+     "first_hand_over": 189,
+     "max_hand_step": 254
+    }
+   ],
+   "place_start_xy_mm": 2.3735
+  },
+  {
+   "run": "v75b_seed505",
+   "attempt": 3,
+   "variant": "V7.5-B",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.2975 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.0453 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.5-B)",
+    "phase 5 not ended by C2 (settle None)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.2975,
+     "first_hand_over": 283,
+     "max_hand_step": 286
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.0453,
+     "first_hand_over": 226,
+     "max_hand_step": 229
+    }
+   ],
+   "place_start_xy_mm": 2.547
+  },
+  {
+   "run": "v76_seed505",
+   "attempt": 1,
+   "variant": "V7.6",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.103 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.263 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.6)",
+    "phase 5 not ended by C2 (settle None)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.103,
+     "first_hand_over": 266,
+     "max_hand_step": 267
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.263,
+     "first_hand_over": 238,
+     "max_hand_step": 243
+    }
+   ],
+   "place_start_xy_mm": 2.6773
+  },
+  {
+   "run": "v76_seed505",
+   "attempt": 2,
+   "variant": "V7.6",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.1364 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.7176 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.6)",
+    "phase 5 not ended by C2 (settle None)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.1364,
+     "first_hand_over": 249,
+     "max_hand_step": 250
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.7176,
+     "first_hand_over": 189,
+     "max_hand_step": 251
+    }
+   ],
+   "place_start_xy_mm": 2.3575
+  },
+  {
+   "run": "v76_seed505",
+   "attempt": 3,
+   "variant": "V7.6",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.2975 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.0172 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.6)",
+    "phase 5 not ended by C2 (settle None)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.2975,
+     "first_hand_over": 283,
+     "max_hand_step": 286
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.0172,
+     "first_hand_over": 227,
+     "max_hand_step": 228
+    }
+   ],
+   "place_start_xy_mm": 2.5693
+  },
+  {
+   "run": "v77a_seed505",
+   "attempt": 1,
+   "variant": "V7.7-A",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.103 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.263 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.7-A)",
+    "phase 5 not ended by C2 (settle None)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.103,
+     "first_hand_over": 266,
+     "max_hand_step": 267
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.263,
+     "first_hand_over": 238,
+     "max_hand_step": 243
+    }
+   ],
+   "place_start_xy_mm": 2.6824
+  },
+  {
+   "run": "v77a_seed505",
+   "attempt": 2,
+   "variant": "V7.7-A",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.1364 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.6137 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.7-A)",
+    "phase 5 not ended by C2 (settle None)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.1364,
+     "first_hand_over": 249,
+     "max_hand_step": 250
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.6137,
+     "first_hand_over": 189,
+     "max_hand_step": 251
+    }
+   ],
+   "place_start_xy_mm": 2.3304
+  },
+  {
+   "run": "v77a_seed505",
+   "attempt": 3,
+   "variant": "V7.7-A",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.2975 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.0172 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.7-A)",
+    "phase 5 not ended by C2 (settle None)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.2975,
+     "first_hand_over": 283,
+     "max_hand_step": 286
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.0172,
+     "first_hand_over": 227,
+     "max_hand_step": 228
+    }
+   ],
+   "place_start_xy_mm": 2.5617
+  },
+  {
+   "run": "v77b_seed505",
+   "attempt": 1,
+   "variant": "V7.7-B",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.103 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.263 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.7-B)",
+    "phase 5 not ended by C2 (settle None)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.103,
+     "first_hand_over": 266,
+     "max_hand_step": 267
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.263,
+     "first_hand_over": 238,
+     "max_hand_step": 243
+    }
+   ],
+   "place_start_xy_mm": 2.6567
+  },
+  {
+   "run": "v77b_seed505",
+   "attempt": 2,
+   "variant": "V7.7-B",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.1364 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.5294 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.7-B)",
+    "phase 5 not ended by C2 (settle None)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.1364,
+     "first_hand_over": 249,
+     "max_hand_step": 250
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.5294,
+     "first_hand_over": 189,
+     "max_hand_step": 248
+    }
+   ],
+   "place_start_xy_mm": 2.3002
+  },
+  {
+   "run": "v77b_seed505",
+   "attempt": 3,
+   "variant": "V7.7-B",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.2975 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.0172 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.7-B)",
+    "phase 5 not ended by C2 (settle None)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.2975,
+     "first_hand_over": 283,
+     "max_hand_step": 286
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.0172,
+     "first_hand_over": 227,
+     "max_hand_step": 228
+    }
+   ],
+   "place_start_xy_mm": 2.5425
+  },
+  {
+   "run": "v77c2_seed505",
+   "attempt": 1,
+   "variant": "V7.7-C2",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.103 mm",
+    "capped phase 5 (hand not settled)",
+    "overshoot phase 5: ref 0.0 mm, hand 0.5713 mm"
+   ],
+   "classes": [
+    "waived",
+    "reject",
+    "waived"
+   ],
+   "act_reasons": [
+    "capped phase 5 (hand not settled)",
+    "controller is not V7.8-C2 (variant V7.7-C2)",
+    "capped phases [4]",
+    "phase 5 not ended by C2 (settle {'mode': 'c2', 'first_b': 280, 'first_c1': 303, 'first_c2': None, 'no_dir': 0, 'settle_step': None})",
+    "phase 5 end reason missing or cap"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.103,
+     "first_hand_over": 266,
+     "max_hand_step": 267
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.5713,
+     "first_hand_over": 238,
+     "max_hand_step": 303
+    }
+   ],
+   "place_start_xy_mm": 2.7586
+  },
+  {
+   "run": "v77c2_seed505",
+   "attempt": 2,
+   "variant": "V7.7-C2",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.1364 mm",
+    "capped phase 5 (hand not settled)",
+    "overshoot phase 5: ref 0.0 mm, hand 0.5294 mm"
+   ],
+   "classes": [
+    "waived",
+    "reject",
+    "waived"
+   ],
+   "act_reasons": [
+    "capped phase 5 (hand not settled)",
+    "controller is not V7.8-C2 (variant V7.7-C2)",
+    "capped phases [4]",
+    "phase 5 not ended by C2 (settle {'mode': 'c2', 'first_b': 255, 'first_c1': 255, 'first_c2': None, 'no_dir': 0, 'settle_step': None})",
+    "phase 5 end reason missing or cap"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.1364,
+     "first_hand_over": 249,
+     "max_hand_step": 250
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.5294,
+     "first_hand_over": 189,
+     "max_hand_step": 248
+    }
+   ],
+   "place_start_xy_mm": 2.2785
+  },
+  {
+   "run": "v77c2_seed505",
+   "attempt": 3,
+   "variant": "V7.7-C2",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.2975 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.0172 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.7-C2)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.2975,
+     "first_hand_over": 283,
+     "max_hand_step": 286
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.0172,
+     "first_hand_over": 227,
+     "max_hand_step": 228
+    }
+   ],
+   "place_start_xy_mm": 2.5425
+  },
+  {
+   "run": "v78_seed505",
+   "attempt": 1,
+   "variant": "V7.8-C2",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": true,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.103 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.5962 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.103,
+     "first_hand_over": 266,
+     "max_hand_step": 267
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.5962,
+     "first_hand_over": 238,
+     "max_hand_step": 308
+    }
+   ],
+   "place_start_xy_mm": 2.7443
+  },
+  {
+   "run": "v78_seed505",
+   "attempt": 2,
+   "variant": "V7.8-C2",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": true,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.1364 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.3386 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.1364,
+     "first_hand_over": 249,
+     "max_hand_step": 250
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.3386,
+     "first_hand_over": 189,
+     "max_hand_step": 195
+    }
+   ],
+   "place_start_xy_mm": 2.2727
+  },
+  {
+   "run": "v78_seed505",
+   "attempt": 3,
+   "variant": "V7.8-C2",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": true,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.2975 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.0172 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.2975,
+     "first_hand_over": 283,
+     "max_hand_step": 286
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.0172,
+     "first_hand_over": 227,
+     "max_hand_step": 228
+    }
+   ],
+   "place_start_xy_mm": 2.5417
+  },
+  {
+   "run": "v79_seed505",
+   "attempt": 1,
+   "variant": "V7.9",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.103 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.556 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.9)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.103,
+     "first_hand_over": 266,
+     "max_hand_step": 267
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.556,
+     "first_hand_over": 240,
+     "max_hand_step": 301
+    }
+   ],
+   "place_start_xy_mm": 2.744
+  },
+  {
+   "run": "v79_seed505",
+   "attempt": 2,
+   "variant": "V7.9",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.1364 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.6952 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.9)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.1364,
+     "first_hand_over": 249,
+     "max_hand_step": 250
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.6952,
+     "first_hand_over": 190,
+     "max_hand_step": 245
+    }
+   ],
+   "place_start_xy_mm": 2.2603
+  },
+  {
+   "run": "v79_seed505",
+   "attempt": 3,
+   "variant": "V7.9",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.2975 mm"
+   ],
+   "classes": [
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant V7.9)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.2975,
+     "first_hand_over": 283,
+     "max_hand_step": 286
+    }
+   ],
+   "place_start_xy_mm": 2.5211
+  },
+  {
+   "run": "v79b_seed505",
+   "attempt": 1,
+   "variant": "custom",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.103 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.6717 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant custom)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.103,
+     "first_hand_over": 266,
+     "max_hand_step": 267
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.6717,
+     "first_hand_over": 239,
+     "max_hand_step": 304
+    }
+   ],
+   "place_start_xy_mm": 2.7397
+  },
+  {
+   "run": "v79b_seed505",
+   "attempt": 2,
+   "variant": "custom",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.1364 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 0.5137 mm"
+   ],
+   "classes": [
+    "waived",
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant custom)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.1364,
+     "first_hand_over": 249,
+     "max_hand_step": 250
+    },
+    {
+     "phase": 5,
+     "kind": "carry",
+     "max_hand_mm": 0.5137,
+     "first_hand_over": 190,
+     "max_hand_step": 245
+    }
+   ],
+   "place_start_xy_mm": 2.2575
+  },
+  {
+   "run": "v79b_seed505",
+   "attempt": 3,
+   "variant": "custom",
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.2975 mm"
+   ],
+   "classes": [
+    "waived"
+   ],
+   "act_reasons": [
+    "controller is not V7.8-C2 (variant custom)"
+   ],
+   "waived": [
+    {
+     "phase": 1,
+     "kind": "above_blue",
+     "max_hand_mm": 0.2975,
+     "first_hand_over": 283,
+     "max_hand_step": 286
+    }
+   ],
+   "place_start_xy_mm": 2.5319
+  },
+  {
+   "run": "v7trial_seed505",
+   "attempt": 1,
+   "variant": null,
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.103 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 5.8384 mm"
+   ],
+   "classes": [
+    "reject",
+    "reject"
+   ],
+   "act_reasons": [
+    "phase 1 overshoot without structured monitor summary",
+    "phase 5 overshoot without structured monitor summary",
+    "controller is not V7.8-C2 (variant None)",
+    "phase 5 not ended by C2 (settle None)",
+    "phase 5 end reason missing or cap",
+    "phase 1 overshoot summary missing",
+    "phase 5 overshoot summary missing",
+    "cmd_check missing",
+    "along summary missing",
+    "cups distance at place start missing"
+   ],
+   "waived": [],
+   "place_start_xy_mm": null
+  },
+  {
+   "run": "v7trial_seed505",
+   "attempt": 2,
+   "variant": null,
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.1364 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 4.7829 mm"
+   ],
+   "classes": [
+    "reject",
+    "reject"
+   ],
+   "act_reasons": [
+    "phase 1 overshoot without structured monitor summary",
+    "phase 5 overshoot without structured monitor summary",
+    "controller is not V7.8-C2 (variant None)",
+    "phase 5 not ended by C2 (settle None)",
+    "phase 5 end reason missing or cap",
+    "phase 1 overshoot summary missing",
+    "phase 5 overshoot summary missing",
+    "cmd_check missing",
+    "along summary missing",
+    "cups distance at place start missing"
+   ],
+   "waived": [],
+   "place_start_xy_mm": null
+  },
+  {
+   "run": "v7trial_seed505",
+   "attempt": 3,
+   "variant": null,
+   "recorded_saved": false,
+   "export_mode": null,
+   "strict_save": false,
+   "act_save": false,
+   "reasons": [
+    "overshoot phase 1: ref 0.0 mm, hand 0.2975 mm",
+    "overshoot phase 5: ref 0.0 mm, hand 5.0167 mm"
+   ],
+   "classes": [
+    "reject",
+    "reject"
+   ],
+   "act_reasons": [
+    "phase 1 overshoot without structured monitor summary",
+    "phase 5 overshoot without structured monitor summary",
+    "controller is not V7.8-C2 (variant None)",
+    "phase 5 not ended by C2 (settle None)",
+    "phase 5 end reason missing or cap",
+    "phase 1 overshoot summary missing",
+    "phase 5 overshoot summary missing",
+    "cmd_check missing",
+    "along summary missing",
+    "cups distance at place start missing"
+   ],
+   "waived": [],
+   "place_start_xy_mm": null
+  }
+ ]
+}

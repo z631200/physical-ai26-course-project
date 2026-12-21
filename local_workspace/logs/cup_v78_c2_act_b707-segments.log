@@ -1,0 +1,809 @@
+cup_v78_c2_act_b707.jsonl: 20 attempts, saved 13
+
+attempt 1: V7.8-C2 decel p1 45 / carry 150, saved True, label success, steps 903, official condition first met at 817
+   end reasons ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], capped [], V7.0 cap rule [], light [2969.745, 5084.952], yaw offset 0.1176
+   reject: overshoot phase 5: ref 0.0 mm, hand 0.0992 mm
+   Jacobian vs position difference (mm/step): {'pairs': 902, 'median_mm_per_step': 0.0317, 'p95_mm_per_step': 0.0491, 'max_mm_per_step': 0.2516}
+   above_blue: 325.407 mm, accel/decel 30/45, planned 219, moved 233 (+14 held), settled at 237 | original window: ref 0.0 mm, hand -0.1019 mm
+   carry: 194.417 mm, accel/decel 30/150, planned 199, moved 209 (+10 held), settled at 231 | original window: ref 0.0 mm, hand 0.0992 mm
+   per phase (post-step log; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     237  settled            -0.10    237              4.05       0.132 / 0.137           —            —          —    153.31
+   2 descend        139  height reached         —                        —                            2.50         2.60       0.32      2.62
+   3 grasp           14  fingers still          —                        —                               —            —          —      0.46
+   4 lift           145  height reached         —                        —                               —            —          —      5.40
+   5 carry          231  settled             0.10    231      175     4.10      0.012 / -0.012           —            —          —    193.88
+   6 place           50  cup seated             —                        —                            0.84         0.74       2.51      2.54
+   7 release          7  fingers open           —                        —                               —            —          —      1.99
+   8 retreat         80  height reached         —                        —                               —            —          —      3.85
+   cups xy distance when the place starts: 2.48 mm
+   final blue - pink: dx -2.3 mm, dy 2.1 mm, dz 92.4 mm
+
+attempt 2: V7.8-C2 decel p1 45 / carry 150, saved True, label success, steps 906, official condition first met at 820
+   end reasons ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], capped [], V7.0 cap rule [], light [2693.49, 5331.405], yaw offset -0.0161
+   reject: overshoot phase 1: ref 0.0 mm, hand 0.1052 mm
+   Jacobian vs position difference (mm/step): {'pairs': 905, 'median_mm_per_step': 0.0368, 'p95_mm_per_step': 0.1725, 'max_mm_per_step': 0.1934}
+   above_blue: 370.391 mm, accel/decel 30/45, planned 244, moved 258 (+14 held), settled at 266 | original window: ref 0.0 mm, hand 0.1052 mm
+   carry: 167.498 mm, accel/decel 30/150, planned 184, moved 184 (+0 held), settled at 205 | original window: ref 0.0 mm, hand -0.8992 mm
+   per phase (post-step log; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     266  settled             0.10    266      265     5.42       0.094 / 0.100           —            —          —    235.13
+   2 descend        139  height reached         —                        —                            2.55         2.45       0.47      2.48
+   3 grasp           13  fingers still          —                        —                               —            —          —      0.69
+   4 lift           146  height reached         —                        —                               —            —          —      6.12
+   5 carry          205  settled            -0.90    176              3.68     -0.016 / -0.060           —            —          —    167.49
+   6 place           50  cup seated             —                        —                           -1.02         0.56       2.77      2.79
+   7 release          7  fingers open           —                        —                               —            —          —      2.03
+   8 retreat         80  height reached         —                        —                               —            —          —      5.66
+   cups xy distance when the place starts: 2.88 mm
+   final blue - pink: dx -5.0 mm, dy 1.8 mm, dz 92.3 mm
+
+attempt 3: V7.8-C2 decel p1 45 / carry 150, saved True, label success, steps 904, official condition first met at 818
+   end reasons ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], capped [], V7.0 cap rule [], light [6877.835, 3372.342], yaw offset -0.1211
+   Jacobian vs position difference (mm/step): {'pairs': 903, 'median_mm_per_step': 0.0406, 'p95_mm_per_step': 0.095, 'max_mm_per_step': 0.1377}
+   above_blue: 346.983 mm, accel/decel 30/45, planned 231, moved 245 (+14 held), settled at 249 | original window: ref 0.0 mm, hand -0.0079 mm
+   carry: 215.08 mm, accel/decel 30/150, planned 210, moved 214 (+4 held), settled at 220 | original window: ref 0.0 mm, hand -0.0609 mm
+   per phase (post-step log; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     249  settled            -0.01    249              6.36       0.118 / 0.120           —            —          —    193.65
+   2 descend        139  height reached         —                        —                            2.50         2.50       0.67      2.58
+   3 grasp           14  fingers still          —                        —                               —            —          —      0.48
+   4 lift           145  height reached         —                        —                               —            —          —      5.18
+   5 carry          220  settled            -0.06    195              4.43     -0.013 / -0.032           —            —          —    215.17
+   6 place           50  cup seated             —                        —                           -0.18         0.46       2.30      2.34
+   7 release          7  fingers open           —                        —                               —            —          —      2.23
+   8 retreat         80  height reached         —                        —                               —            —          —      4.56
+   cups xy distance when the place starts: 2.49 mm
+   final blue - pink: dx -4.4 mm, dy 1.4 mm, dz 92.3 mm
+
+attempt 4: V7.8-C2 decel p1 45 / carry 150, saved True, label success, steps 913, official condition first met at 827
+   end reasons ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], capped [], V7.0 cap rule [], light [7118.116, 3466.306], yaw offset -0.1031
+   reject: overshoot phase 1: ref 0.0 mm, hand 0.1284 mm
+   reject: overshoot phase 5: ref 0.0 mm, hand 0.4437 mm
+   Jacobian vs position difference (mm/step): {'pairs': 912, 'median_mm_per_step': 0.0396, 'p95_mm_per_step': 0.2935, 'max_mm_per_step': 0.3166}
+   above_blue: 363.617 mm, accel/decel 30/45, planned 240, moved 254 (+14 held), settled at 262 | original window: ref 0.0 mm, hand 0.1284 mm
+   carry: 151.701 mm, accel/decel 30/150, planned 176, moved 189 (+13 held), settled at 213 | original window: ref 0.0 mm, hand 0.4437 mm
+   per phase (post-step log; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     262  settled             0.13    262      261     5.23       0.101 / 0.104           —            —          —    224.32
+   2 descend        139  height reached         —                        —                            2.56         2.43       0.33      2.45
+   3 grasp           14  fingers still          —                        —                               —            —          —      1.30
+   4 lift           147  height reached         —                        —                               —            —          —      6.33
+   5 carry          213  settled             0.44    154      147     5.03       0.007 / 0.002           —            —          —    152.00
+   6 place           51  cup seated             —                        —                            0.37         0.01       3.24      4.09
+   7 release          7  fingers open           —                        —                               —            —          —      2.48
+   8 retreat         80  height reached         —                        —                               —            —          —      6.86
+   cups xy distance when the place starts: 2.47 mm
+   final blue - pink: dx -6.3 mm, dy 5.9 mm, dz 92.1 mm
+
+attempt 5: V7.8-C2 decel p1 45 / carry 150, saved False, label success, steps 885, official condition first met at 799
+   end reasons ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], capped [], V7.0 cap rule [], light [6064.847, 5237.788], yaw offset 0.0114
+   Jacobian vs position difference (mm/step): {'pairs': 884, 'median_mm_per_step': 0.0462, 'p95_mm_per_step': 0.1906, 'max_mm_per_step': 0.4208}
+   above_blue: 302.134 mm, accel/decel 30/45, planned 206, moved 220 (+14 held), settled at 222 | original window: ref 0.0 mm, hand -0.1916 mm
+   carry: 246.006 mm, accel/decel 30/150, planned 227, moved 227 (+0 held), settled at 229 | original window: ref 0.0 mm, hand -2.6806 mm
+   per phase (post-step log; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     222  settled            -0.19    222              3.84       0.136 / 0.137           —            —          —     90.01
+   2 descend        139  height reached         —                        —                            2.34         2.53       0.34      2.55
+   3 grasp           15  fingers still          —                        —                               —            —          —      1.05
+   4 lift           144  height reached         —                        —                               —            —          —      4.93
+   5 carry          229  settled            -2.68    217              1.89     -0.016 / -0.128           —            —          —    244.40
+   6 place           49  cup seated             —                        —                           -1.11         1.69       3.41      3.77
+   7 release          7  fingers open           —                        —                               —            —          —      2.59
+   8 retreat         80  height reached         —                        —                               —            —          —      7.36
+   cups xy distance when the place starts: 3.74 mm
+   final blue - pink: dx -7.5 mm, dy 10.1 mm, dz 91.9 mm
+
+attempt 6: V7.8-C2 decel p1 45 / carry 150, saved False, label success, steps 868, official condition first met at 782
+   end reasons ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], capped [], V7.0 cap rule [], light [5480.806, 5614.858], yaw offset -0.0204
+   Jacobian vs position difference (mm/step): {'pairs': 867, 'median_mm_per_step': 0.0413, 'p95_mm_per_step': 0.1789, 'max_mm_per_step': 0.2011}
+   above_blue: 315.437 mm, accel/decel 30/45, planned 213, moved 226 (+13 held), settled at 228 | original window: ref 0.0 mm, hand -0.2627 mm
+   carry: 197.379 mm, accel/decel 30/150, planned 200, moved 200 (+0 held), settled at 209 | original window: ref 0.0 mm, hand -1.7628 mm
+   per phase (post-step log; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     228  settled            -0.26    228              6.62       0.124 / 0.128           —            —          —    126.32
+   2 descend        139  height reached         —                        —                            2.22         2.48       1.26      2.78
+   3 grasp           11  fingers still          —                        —                               —            —          —      1.07
+   4 lift           144  height reached         —                        —                               —            —          —      4.88
+   5 carry          209  settled            -1.76    187              2.63     -0.015 / -0.088           —            —          —    196.79
+   6 place           50  cup seated             —                        —                           -1.00         1.14       2.81      2.83
+   7 release          7  fingers open           —                        —                               —            —          —      1.63
+   8 retreat         80  height reached         —                        —                               —            —          —      5.14
+   cups xy distance when the place starts: 3.11 mm
+   final blue - pink: dx -7.2 mm, dy 6.1 mm, dz 92.1 mm
+
+attempt 7: V7.8-C2 decel p1 45 / carry 150, saved True, label success, steps 942, official condition first met at 856
+   end reasons ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], capped [], V7.0 cap rule [], light [6472.248, 5837.608], yaw offset 0.0902
+   reject: overshoot phase 5: ref 0.0 mm, hand 0.4219 mm
+   Jacobian vs position difference (mm/step): {'pairs': 941, 'median_mm_per_step': 0.0305, 'p95_mm_per_step': 0.0488, 'max_mm_per_step': 0.1639}
+   above_blue: 338.762 mm, accel/decel 30/45, planned 226, moved 240 (+14 held), settled at 245 | original window: ref 0.0 mm, hand -0.0096 mm
+   carry: 244.476 mm, accel/decel 30/150, planned 226, moved 260 (+34 held), settled at 264 | original window: ref 0.0 mm, hand 0.4219 mm
+   per phase (post-step log; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     245  settled            -0.01    245              5.58       0.114 / 0.118           —            —          —    179.66
+   2 descend        139  height reached         —                        —                            2.45         2.46       0.62      2.54
+   3 grasp           11  fingers still          —                        —                               —            —          —      0.62
+   4 lift           145  height reached         —                        —                               —            —          —      5.26
+   5 carry          264  settled             0.42    252      195     4.85     -0.018 / -0.002           —            —          —    243.48
+   6 place           51  cup seated             —                        —                            0.56         0.26       2.51      2.83
+   7 release          7  fingers open           —                        —                               —            —          —      2.26
+   8 retreat         80  height reached         —                        —                               —            —          —      4.02
+   cups xy distance when the place starts: 2.41 mm
+   final blue - pink: dx -1.5 mm, dy 1.7 mm, dz 92.4 mm
+
+attempt 8: V7.8-C2 decel p1 45 / carry 150, saved True, label success, steps 1071, official condition first met at 985
+   end reasons ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], capped [], V7.0 cap rule [], light [4511.341, 5279.286], yaw offset -0.0124
+   reject: overshoot phase 1: ref 0.0 mm, hand 0.2447 mm
+   Jacobian vs position difference (mm/step): {'pairs': 1070, 'median_mm_per_step': 0.0263, 'p95_mm_per_step': 0.0465, 'max_mm_per_step': 0.1644}
+   above_blue: 436.029 mm, accel/decel 30/45, planned 280, moved 295 (+15 held), settled at 306 | original window: ref 0.0 mm, hand 0.2447 mm
+   carry: 404.485 mm, accel/decel 30/150, planned 315, moved 315 (+0 held), settled at 329 | original window: ref 0.0 mm, hand -0.6224 mm
+   per phase (post-step log; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     306  settled             0.25    306      303     6.14       0.065 / 0.070           —            —          —    329.59
+   2 descend        139  height reached         —                        —                            2.45         2.21       0.68      2.29
+   3 grasp           11  fingers still          —                        —                               —            —          —      0.60
+   4 lift           148  height reached         —                        —                               —            —          —      6.11
+   5 carry          329  settled            -0.62    300              7.98      -0.013 / 0.011           —            —          —    404.37
+   6 place           51  cup seated             —                        —                           -1.04         0.30       2.24      2.25
+   7 release          7  fingers open           —                        —                               —            —          —      2.45
+   8 retreat         80  height reached         —                        —                               —            —          —      5.21
+   cups xy distance when the place starts: 2.80 mm
+   final blue - pink: dx -4.7 mm, dy 2.6 mm, dz 92.3 mm
+
+attempt 9: V7.8-C2 decel p1 45 / carry 150, saved False, label success, steps 918, official condition first met at 832
+   end reasons ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], capped [], V7.0 cap rule [], light [7742.323, 3959.783], yaw offset 0.0106
+   reject: overshoot phase 1: ref 0.0 mm, hand 0.0715 mm
+   Jacobian vs position difference (mm/step): {'pairs': 917, 'median_mm_per_step': 0.041, 'p95_mm_per_step': 0.0739, 'max_mm_per_step': 0.3564}
+   above_blue: 353.363 mm, accel/decel 30/45, planned 234, moved 248 (+14 held), settled at 255 | original window: ref 0.0 mm, hand 0.0715 mm
+   carry: 245.661 mm, accel/decel 30/150, planned 227, moved 227 (+0 held), settled at 229 | original window: ref 0.0 mm, hand -2.5666 mm
+   per phase (post-step log; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     255  settled             0.07    255      255     5.72       0.102 / 0.105           —            —          —    206.25
+   2 descend        139  height reached         —                        —                            2.48         2.41       0.55      2.46
+   3 grasp           12  fingers still          —                        —                               —            —          —      0.52
+   4 lift           146  height reached         —                        —                               —            —          —      5.90
+   5 carry          229  settled            -2.57    224              3.97      -0.008 / 0.011           —            —          —    245.09
+   6 place           50  cup seated             —                        —                           -1.86         0.73       4.15      4.26
+   7 release          7  fingers open           —                        —                               —            —          —      2.89
+   8 retreat         80  height reached         —                        —                               —            —          —      9.42
+   cups xy distance when the place starts: 3.54 mm
+   final blue - pink: dx -5.8 mm, dy 5.0 mm, dz 92.2 mm
+
+attempt 10: V7.8-C2 decel p1 45 / carry 150, saved True, label success, steps 902, official condition first met at 816
+   end reasons ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], capped [], V7.0 cap rule [], light [5222.79, 3587.894], yaw offset -0.1253
+   Jacobian vs position difference (mm/step): {'pairs': 901, 'median_mm_per_step': 0.0444, 'p95_mm_per_step': 0.1134, 'max_mm_per_step': 0.1316}
+   above_blue: 325.95 mm, accel/decel 30/45, planned 219, moved 232 (+13 held), settled at 234 | original window: ref 0.0 mm, hand -0.4308 mm
+   carry: 240.633 mm, accel/decel 30/150, planned 224, moved 224 (+0 held), settled at 235 | original window: ref 0.0 mm, hand -0.6788 mm
+   per phase (post-step log; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     234  settled            -0.43    234              6.76       0.133 / 0.140           —            —          —    150.84
+   2 descend        139  height reached         —                        —                            2.34         2.78       1.13      2.99
+   3 grasp           14  fingers still          —                        —                               —            —          —      0.67
+   4 lift           144  height reached         —                        —                               —            —          —      4.87
+   5 carry          235  settled            -0.68    211              2.86     -0.017 / -0.062           —            —          —    240.14
+   6 place           49  cup seated             —                        —                           -0.06         1.10       2.18      2.25
+   7 release          7  fingers open           —                        —                               —            —          —      2.62
+   8 retreat         80  height reached         —                        —                               —            —          —      4.72
+   cups xy distance when the place starts: 2.72 mm
+   final blue - pink: dx -3.9 mm, dy 1.8 mm, dz 92.3 mm
+
+attempt 11: V7.8-C2 decel p1 45 / carry 150, saved True, label success, steps 974, official condition first met at 888
+   end reasons ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], capped [], V7.0 cap rule [], light [5188.597, 3082.294], yaw offset -0.092
+   Jacobian vs position difference (mm/step): {'pairs': 973, 'median_mm_per_step': 0.046, 'p95_mm_per_step': 0.1622, 'max_mm_per_step': 0.2737}
+   above_blue: 370.714 mm, accel/decel 30/45, planned 244, moved 258 (+14 held), settled at 264 | original window: ref 0.0 mm, hand -0.0221 mm
+   carry: 305.439 mm, accel/decel 30/150, planned 260, moved 260 (+0 held), settled at 276 | original window: ref 0.0 mm, hand -0.6155 mm
+   per phase (post-step log; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     264  settled            -0.02    264              6.50       0.102 / 0.107           —            —          —    234.05
+   2 descend        139  height reached         —                        —                            2.49         2.52       0.69      2.59
+   3 grasp           12  fingers still          —                        —                               —            —          —      0.64
+   4 lift           146  height reached         —                        —                               —            —          —      5.70
+   5 carry          276  settled            -0.61    245              4.35     -0.012 / -0.032           —            —          —    305.16
+   6 place           50  cup seated             —                        —                           -0.44         0.98       3.17      3.18
+   7 release          7  fingers open           —                        —                               —            —          —      2.45
+   8 retreat         80  height reached         —                        —                               —            —          —      6.16
+   cups xy distance when the place starts: 2.83 mm
+   final blue - pink: dx -7.1 mm, dy 8.2 mm, dz 92.0 mm
+
+attempt 12: V7.8-C2 decel p1 45 / carry 150, saved True, label success, steps 986, official condition first met at 900
+   end reasons ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], capped [], V7.0 cap rule [], light [4179.799, 4870.6], yaw offset 0.1471
+   reject: overshoot phase 1: ref 0.0 mm, hand 0.1113 mm
+   Jacobian vs position difference (mm/step): {'pairs': 985, 'median_mm_per_step': 0.0427, 'p95_mm_per_step': 0.0692, 'max_mm_per_step': 0.2535}
+   above_blue: 375.299 mm, accel/decel 30/45, planned 246, moved 260 (+14 held), settled at 268 | original window: ref 0.0 mm, hand 0.1113 mm
+   carry: 325.278 mm, accel/decel 30/150, planned 271, moved 271 (+0 held), settled at 287 | original window: ref 0.0 mm, hand -0.3193 mm
+   per phase (post-step log; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     268  settled             0.11    268      267     6.29       0.091 / 0.095           —            —          —    242.14
+   2 descend        139  height reached         —                        —                            2.45         2.34       0.77      2.45
+   3 grasp           11  fingers still          —                        —                               —            —          —      1.62
+   4 lift           146  height reached         —                        —                               —            —          —      6.01
+   5 carry          287  settled            -0.32    255              4.96     -0.012 / -0.049           —            —          —    324.93
+   6 place           48  cup seated             —                        —                           -0.14         1.04       2.03      2.27
+   7 release          7  fingers open           —                        —                               —            —          —      2.59
+   8 retreat         80  height reached         —                        —                               —            —          —      4.87
+   cups xy distance when the place starts: 2.74 mm
+   final blue - pink: dx -12.5 mm, dy 7.0 mm, dz 91.7 mm
+
+attempt 13: V7.8-C2 decel p1 45 / carry 150, saved True, label success, steps 1040, official condition first met at 954
+   end reasons ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], capped [], V7.0 cap rule [], light [5016.375, 6089.038], yaw offset -0.1007
+   reject: overshoot phase 1: ref 0.0 mm, hand 0.2815 mm
+   reject: overshoot phase 5: ref 0.0 mm, hand 0.2596 mm
+   Jacobian vs position difference (mm/step): {'pairs': 1039, 'median_mm_per_step': 0.0206, 'p95_mm_per_step': 0.0428, 'max_mm_per_step': 0.1036}
+   above_blue: 412.586 mm, accel/decel 30/45, planned 267, moved 282 (+15 held), settled at 293 | original window: ref 0.0 mm, hand 0.2815 mm
+   carry: 335.952 mm, accel/decel 30/150, planned 277, moved 306 (+29 held), settled at 308 | original window: ref 0.0 mm, hand 0.2596 mm
+   per phase (post-step log; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     293  settled             0.28    293      291     5.14       0.086 / 0.090           —            —          —    298.74
+   2 descend        139  height reached         —                        —                            2.56         2.27       0.34      2.29
+   3 grasp           14  fingers still          —                        —                               —            —          —      1.07
+   4 lift           148  height reached         —                        —                               —            —          —      6.13
+   5 carry          308  settled             0.26    255      249     7.20      -0.008 / 0.004           —            —          —    335.79
+   6 place           51  cup seated             —                        —                            0.18        -0.01       2.12      2.21
+   7 release          7  fingers open           —                        —                               —            —          —      2.56
+   8 retreat         80  height reached         —                        —                               —            —          —      4.48
+   cups xy distance when the place starts: 2.25 mm
+   final blue - pink: dx -3.5 mm, dy 2.3 mm, dz 92.3 mm
+
+attempt 14: V7.8-C2 decel p1 45 / carry 150, saved True, label success, steps 940, official condition first met at 854
+   end reasons ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], capped [], V7.0 cap rule [], light [6651.335, 4021.889], yaw offset -0.0572
+   Jacobian vs position difference (mm/step): {'pairs': 939, 'median_mm_per_step': 0.0401, 'p95_mm_per_step': 0.08, 'max_mm_per_step': 0.159}
+   above_blue: 343.363 mm, accel/decel 30/45, planned 229, moved 243 (+14 held), settled at 245 | original window: ref 0.0 mm, hand -0.3727 mm
+   carry: 284.842 mm, accel/decel 30/150, planned 249, moved 249 (+0 held), settled at 263 | original window: ref 0.0 mm, hand -1.0897 mm
+   per phase (post-step log; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     245  settled            -0.37    245              7.04       0.122 / 0.127           —            —          —    185.21
+   2 descend        139  height reached         —                        —                            2.35         2.72       1.14      2.93
+   3 grasp           12  fingers still          —                        —                               —            —          —      0.48
+   4 lift           144  height reached         —                        —                               —            —          —      5.03
+   5 carry          263  settled            -1.09    235              3.66      -0.011 / 0.002           —            —          —    284.51
+   6 place           50  cup seated             —                        —                           -0.59         1.08       2.76      2.78
+   7 release          7  fingers open           —                        —                               —            —          —      1.84
+   8 retreat         80  height reached         —                        —                               —            —          —      4.82
+   cups xy distance when the place starts: 2.93 mm
+   final blue - pink: dx -3.0 mm, dy 2.3 mm, dz 92.3 mm
+
+attempt 15: V7.8-C2 decel p1 45 / carry 150, saved True, label success, steps 867, official condition first met at 781
+   end reasons ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], capped [], V7.0 cap rule [], light [7633.537, 5431.728], yaw offset 0.1046
+   Jacobian vs position difference (mm/step): {'pairs': 866, 'median_mm_per_step': 0.0273, 'p95_mm_per_step': 0.0555, 'max_mm_per_step': 0.2298}
+   above_blue: 306.874 mm, accel/decel 30/45, planned 208, moved 222 (+14 held), settled at 224 | original window: ref 0.0 mm, hand -0.2444 mm
+   carry: 198.889 mm, accel/decel 30/150, planned 201, moved 201 (+0 held), settled at 208 | original window: ref 0.0 mm, hand -1.1402 mm
+   per phase (post-step log; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     224  settled            -0.24    224              3.24       0.147 / 0.150           —            —          —    106.08
+   2 descend        139  height reached         —                        —                            2.41         2.65       0.18      2.66
+   3 grasp           14  fingers still          —                        —                               —            —          —      1.12
+   4 lift           145  height reached         —                        —                               —            —          —      5.70
+   5 carry          208  settled            -1.14    191              2.59     -0.019 / -0.053           —            —          —    197.55
+   6 place           50  cup seated             —                        —                            0.26         1.63       3.01      3.15
+   7 release          7  fingers open           —                        —                               —            —          —      3.08
+   8 retreat         80  height reached         —                        —                               —            —          —      6.28
+   cups xy distance when the place starts: 2.87 mm
+   final blue - pink: dx -5.0 mm, dy 6.0 mm, dz 92.2 mm
+
+attempt 16: V7.8-C2 decel p1 45 / carry 150, saved True, label success, steps 983, official condition first met at 897
+   end reasons ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], capped [], V7.0 cap rule [], light [5483.503, 4829.488], yaw offset 0.0492
+   reject: overshoot phase 1: ref 0.0 mm, hand 0.1123 mm
+   reject: overshoot phase 5: ref 0.0 mm, hand 0.1802 mm
+   Jacobian vs position difference (mm/step): {'pairs': 982, 'median_mm_per_step': 0.0273, 'p95_mm_per_step': 0.0415, 'max_mm_per_step': 0.1203}
+   above_blue: 365.978 mm, accel/decel 30/45, planned 241, moved 255 (+14 held), settled at 263 | original window: ref 0.0 mm, hand 0.1123 mm
+   carry: 287.503 mm, accel/decel 30/150, planned 250, moved 262 (+12 held), settled at 286 | original window: ref 0.0 mm, hand 0.1802 mm
+   per phase (post-step log; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     263  settled             0.11    263      262     5.37       0.102 / 0.106           —            —          —    228.16
+   2 descend        139  height reached         —                        —                            2.54         2.43       0.48      2.47
+   3 grasp           11  fingers still          —                        —                               —            —          —      0.48
+   4 lift           147  height reached         —                        —                               —            —          —      5.99
+   5 carry          286  settled             0.18    286      223     4.62       0.013 / 0.040           —            —          —    286.89
+   6 place           50  cup seated             —                        —                            0.84         0.66       2.49      2.60
+   7 release          7  fingers open           —                        —                               —            —          —      2.32
+   8 retreat         80  height reached         —                        —                               —            —          —      4.12
+   cups xy distance when the place starts: 2.58 mm
+   final blue - pink: dx -3.5 mm, dy 3.9 mm, dz 92.3 mm
+
+attempt 17: V7.8-C2 decel p1 45 / carry 150, saved False, label success, steps 1072, official condition first met at 986
+   end reasons ['settled', 'height reached', 'fingers still', 'height reached', 'cap', 'cup seated', 'fingers open', 'height reached'], capped [4], V7.0 cap rule [], light [4024.628, 3084.028], yaw offset 0.0129
+   reject: capped phase 5 (hand not settled)
+   Jacobian vs position difference (mm/step): {'pairs': 1071, 'median_mm_per_step': 0.0328, 'p95_mm_per_step': 0.0539, 'max_mm_per_step': 0.2927}
+   above_blue: 327.851 mm, accel/decel 30/45, planned 220, moved 234 (+14 held), settled at 239 | original window: ref 0.0 mm, hand -0.0106 mm
+   carry: 117.691 mm, accel/decel 30/150, planned 154, moved None (+None held), settled at None | original window: ref 0.0 mm, hand -3.1028 mm
+   per phase (post-step log; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     239  settled            -0.01    239              3.13       0.122 / 0.126           —            —          —    159.07
+   2 descend        139  height reached         —                        —                            2.51         2.52       0.02      2.52
+   3 grasp           12  fingers still          —                        —                               —            —          —      0.85
+   4 lift           145  height reached         —                        —                               —            —          —      5.55
+   5 carry          400  cap                -3.10    146              2.99       0.000 / 0.026           —            —          —    116.52
+   6 place           50  cup seated             —                        —                           -0.77         2.60       3.96      4.74
+   7 release          7  fingers open           —                        —                               —            —          —      2.91
+   8 retreat         80  height reached         —                        —                               —            —          —      9.54
+   cups xy distance when the place starts: 4.09 mm
+   final blue - pink: dx -9.1 mm, dy 12.4 mm, dz 91.8 mm
+
+attempt 18: V7.8-C2 decel p1 45 / carry 150, saved False, label success, steps 902, official condition first met at 816
+   end reasons ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], capped [], V7.0 cap rule [], light [5648.346, 4278.692], yaw offset 0.0215
+   reject: overshoot phase 1: ref 0.0 mm, hand 0.1026 mm
+   Jacobian vs position difference (mm/step): {'pairs': 901, 'median_mm_per_step': 0.0307, 'p95_mm_per_step': 0.0461, 'max_mm_per_step': 0.15}
+   above_blue: 346.8 mm, accel/decel 30/45, planned 231, moved 246 (+15 held), settled at 252 | original window: ref 0.0 mm, hand 0.1026 mm
+   carry: 192.436 mm, accel/decel 30/150, planned 197, moved 197 (+0 held), settled at 216 | original window: ref 0.0 mm, hand -1.0743 mm
+   per phase (post-step log; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     252  settled             0.10    252      252     3.28       0.116 / 0.119           —            —          —    196.48
+   2 descend        139  height reached         —                        —                            2.56         2.45       0.05      2.45
+   3 grasp           11  fingers still          —                        —                               —            —          —      0.86
+   4 lift           146  height reached         —                        —                               —            —          —      5.77
+   5 carry          216  settled            -1.07    185              5.28      -0.013 / 0.022           —            —          —    192.61
+   6 place           51  cup seated             —                        —                           -1.27         0.67       3.22      3.99
+   7 release          7  fingers open           —                        —                               —            —          —      3.00
+   8 retreat         80  height reached         —                        —                               —            —          —      9.12
+   cups xy distance when the place starts: 3.13 mm
+   final blue - pink: dx -6.5 mm, dy 3.7 mm, dz 92.1 mm
+
+attempt 19: V7.8-C2 decel p1 45 / carry 150, saved False, label success, steps 885, official condition first met at 799
+   end reasons ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], capped [], V7.0 cap rule [], light [7616.379, 4236.012], yaw offset 0.0086
+   reject: overshoot phase 1: ref 0.0009 mm, hand -0.2224 mm
+   Jacobian vs position difference (mm/step): {'pairs': 884, 'median_mm_per_step': 0.0457, 'p95_mm_per_step': 0.2183, 'max_mm_per_step': 0.4166}
+   above_blue: 309.035 mm, accel/decel 30/45, planned 210, moved 224 (+14 held), settled at 226 | original window: ref 0.0009 mm, hand -0.2224 mm
+   carry: 240.299 mm, accel/decel 30/150, planned 224, moved 224 (+0 held), settled at 226 | original window: ref 0.0 mm, hand -1.9969 mm
+   per phase (post-step log; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     226  settled            -0.22    226              6.21       0.141 / 0.143           —            —          —    106.72
+   2 descend        139  height reached         —                        —                            2.36         2.58       0.53      2.64
+   3 grasp           13  fingers still          —                        —                               —            —          —      1.24
+   4 lift           145  height reached         —                        —                               —            —          —      6.18
+   5 carry          226  settled            -2.00    216              2.26     -0.014 / -0.132           —            —          —    238.83
+   6 place           49  cup seated             —                        —                           -0.37         1.72       2.03      2.51
+   7 release          7  fingers open           —                        —                               —            —          —      2.51
+   8 retreat         80  height reached         —                        —                               —            —          —      5.16
+   cups xy distance when the place starts: 3.22 mm
+   final blue - pink: dx -2.4 mm, dy 4.5 mm, dz 92.3 mm
+
+attempt 20: V7.8-C2 decel p1 45 / carry 150, saved False, label success, steps 985, official condition first met at 899
+   end reasons ['settled', 'height reached', 'fingers still', 'height reached', 'settled', 'cup seated', 'fingers open', 'height reached'], capped [], V7.0 cap rule [], light [6338.284, 3559.619], yaw offset -0.0002
+   reject: overshoot phase 1: ref 0.0 mm, hand 0.0036 mm
+   Jacobian vs position difference (mm/step): {'pairs': 984, 'median_mm_per_step': 0.0219, 'p95_mm_per_step': 0.0392, 'max_mm_per_step': 0.1078}
+   above_blue: 362.319 mm, accel/decel 30/45, planned 239, moved 253 (+14 held), settled at 259 | original window: ref 0.0 mm, hand 0.0036 mm
+   carry: 336.76 mm, accel/decel 30/150, planned 278, moved 278 (+0 held), settled at 293 | original window: ref 0.0 mm, hand -1.7111 mm
+   per phase (post-step log; mm and mm/step)
+   phase          steps  end            past goal  @step  first>0  lateral  end v (diff / jac)  cross prev  drift along  drift lat  xy drift
+   1 above blue     259  settled             0.00    259      259     6.39       0.100 / 0.104           —            —          —    220.49
+   2 descend        139  height reached         —                        —                            2.46         2.45       0.76      2.56
+   3 grasp           11  fingers still          —                        —                               —            —          —      0.56
+   4 lift           146  height reached         —                        —                               —            —          —      5.56
+   5 carry          293  settled            -1.71    263              4.92      -0.013 / 0.007           —            —          —    336.52
+   6 place           50  cup seated             —                        —                           -1.29         1.13       2.22      2.26
+   7 release          7  fingers open           —                        —                               —            —          —      2.12
+   8 retreat         80  height reached         —                        —                               —            —          —      5.84
+   cups xy distance when the place starts: 3.30 mm
+   final blue - pink: dx -3.6 mm, dy 2.0 mm, dz 92.3 mm
+
+V7.2 baseline (handoff 2.4.3; last carry row, mm)
+   attempt  along   lateral  hand xy  max hand over  cups at place  carry steps  end
+         1   +0.10    -1.79     1.79         0.0992           2.48          231  settled
+         2   -1.59    -1.50     2.19        -0.8992           2.88          205  settled
+         3   -0.63    -1.65     1.77        -0.0609           2.49          220  settled
+         4   +0.36    -1.73     1.76         0.4437           2.47          213  settled
+         5   -2.80    -0.59     2.86        -2.6806           3.74          229  settled
+         6   -2.15    -1.10     2.41        -1.7628           3.11          209  settled
+         7   +0.29    -1.77     1.79         0.4219           2.41          264  settled
+         8   -1.34    -1.69     2.16        -0.6224           2.80          329  settled
+         9   -2.59    -1.12     2.83        -2.5666           3.54          229  settled
+        10   -1.16    -1.54     1.93        -0.6788           2.72          235  settled
+        11   -1.42    -1.49     2.06        -0.6155           2.83          276  settled
+        12   -1.18    -1.56     1.96        -0.3193           2.74          287  settled
+        13   +0.19    -1.60     1.62         0.2596           2.25          308  settled
+        14   -1.67    -1.36     2.16        -1.0897           2.93          263  settled
+        15   -1.37    -1.56     2.08        -1.1402           2.87          208  settled
+        16   +0.18    -1.89     1.90         0.1802           2.58          286  settled
+        17   -3.37    +0.13     3.37        -3.1028           4.09          400  cap
+        18   -1.94    -1.61     2.52        -1.0743           3.13          216  settled
+        19   -2.10    -1.08     2.36        -1.9969           3.22          226  settled
+        20   -2.42    -1.04     2.63        -1.7111           3.30          293  settled
+
+V7.2 command replay from the pre-step log (causal; open loop: the hands are the logged ones)
+   attempt 1: goal from the first row vs logged end 0.0000 mm, replayed reference vs log max 0.0108 mm, 10 holds (logged 10; the log is rounded to 0.01 mm); decel starts at plan step 50 of 199, first b at carry step 50
+      b end +0.895 mm (max |b| 1.027), command past goal 0.0 mm, command change along 9e-13 mm, max command step 1.784 mm (above max(ref step, 1.8) by -0.016), counters {'active': 172, 'held_frozen': 10, 'limit_clips': 0, 'rate_clips': 19, 'speed_clips': 0}
+      recorded V7.2 commands: past goal -0.0108 mm, max step 1.785 mm, b end 0.8946 mm, b after the carry [0.8946], summary {'enabled': True, 'kp': 0.5, 'limit_mm': 2.0, 'rate_mm': 0.05, 'ramp': 20, 'dir': [0.99456, -0.10413], 'final_b_mm': 0.8946, 'max_abs_b_mm': 1.0253, 'frozen': True, 'steps': 231, 'active': 172, 'held_frozen': 10, 'limit_clips': 0, 'rate_clips': 19, 'speed_clips': 0, 'cups_xy_place_end_mm': [1.735, -1.852], 'cups_xy_release_end_mm': [-2.097, 1.814]}
+   attempt 2: goal from the first row vs logged end 0.0100 mm, replayed reference vs log max 0.0135 mm, 0 holds (logged 0; the log is rounded to 0.01 mm); decel starts at plan step 35 of 184, first b at carry step 35
+      b end +0.756 mm (max |b| 1.561), command past goal 0.0 mm, command change along 9e-13 mm, max command step 1.782 mm (above max(ref step, 1.8) by -0.018), counters {'active': 171, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 30, 'speed_clips': 0}
+      recorded V7.2 commands: past goal -0.0024 mm, max step 1.783 mm, b end 0.7517 mm, b after the carry [0.7517], summary {'enabled': True, 'kp': 0.5, 'limit_mm': 2.0, 'rate_mm': 0.05, 'ramp': 20, 'dir': [0.98205, 0.1886], 'final_b_mm': 0.7517, 'max_abs_b_mm': 1.5581, 'frozen': True, 'steps': 205, 'active': 171, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 30, 'speed_clips': 0, 'cups_xy_place_end_mm': [0.479, -2.716], 'cups_xy_release_end_mm': [-5.912, 1.934]}
+   attempt 3: goal from the first row vs logged end 0.0100 mm, replayed reference vs log max 0.0427 mm, 4 holds (logged 4; the log is rounded to 0.01 mm); decel starts at plan step 61 of 210, first b at carry step 61
+      b end +0.822 mm (max |b| 0.990), command past goal 0.0 mm, command change along 9e-13 mm, max command step 1.793 mm (above max(ref step, 1.8) by -0.007), counters {'active': 156, 'held_frozen': 4, 'limit_clips': 0, 'rate_clips': 18, 'speed_clips': 0}
+      recorded V7.2 commands: past goal 0.0007 mm, max step 1.794 mm, b end 0.8256 mm, b after the carry [0.8256], summary {'enabled': True, 'kp': 0.5, 'limit_mm': 2.0, 'rate_mm': 0.05, 'ramp': 20, 'dir': [0.99893, 0.04624], 'final_b_mm': 0.8256, 'max_abs_b_mm': 0.9905, 'frozen': True, 'steps': 220, 'active': 156, 'held_frozen': 4, 'limit_clips': 0, 'rate_clips': 18, 'speed_clips': 0, 'cups_xy_place_end_mm': [2.896, -4.545], 'cups_xy_release_end_mm': [-3.354, 0.092]}
+   attempt 4: goal from the first row vs logged end 0.0000 mm, replayed reference vs log max 0.0104 mm, 13 holds (logged 13; the log is rounded to 0.01 mm); decel starts at plan step 31 of 176, first b at carry step 31
+      b end +0.866 mm (max |b| 1.437), command past goal 0.0 mm, command change along 9e-13 mm, max command step 1.725 mm (above max(ref step, 1.8) by -0.075), counters {'active': 170, 'held_frozen': 13, 'limit_clips': 6, 'rate_clips': 41, 'speed_clips': 0}
+      recorded V7.2 commands: past goal -0.0165 mm, max step 1.725 mm, b end 0.8634 mm, b after the carry [0.8634], summary {'enabled': True, 'kp': 0.5, 'limit_mm': 2.0, 'rate_mm': 0.05, 'ramp': 20, 'dir': [0.99469, -0.10289], 'final_b_mm': 0.8634, 'max_abs_b_mm': 1.4355, 'frozen': True, 'steps': 213, 'active': 170, 'held_frozen': 13, 'limit_clips': 6, 'rate_clips': 41, 'speed_clips': 0, 'cups_xy_place_end_mm': [0.506, -0.219], 'cups_xy_release_end_mm': [-5.465, 4.249]}
+   attempt 5: goal from the first row vs logged end 0.0000 mm, replayed reference vs log max 0.0116 mm, 0 holds (logged 0; the log is rounded to 0.01 mm); decel starts at plan step 78 of 227, first b at carry step 78
+      b end +0.300 mm (max |b| 0.769), command past goal -0.0 mm, command change along 9e-13 mm, max command step 1.796 mm (above max(ref step, 1.8) by -0.004), counters {'active': 152, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 4, 'speed_clips': 0}
+      recorded V7.2 commands: past goal -0.0012 mm, max step 1.797 mm, b end 0.3003 mm, b after the carry [0.3003], summary {'enabled': True, 'kp': 0.5, 'limit_mm': 2.0, 'rate_mm': 0.05, 'ramp': 20, 'dir': [0.8672, 0.49796], 'final_b_mm': 0.3003, 'max_abs_b_mm': 0.7668, 'frozen': True, 'steps': 229, 'active': 152, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 4, 'speed_clips': 0, 'cups_xy_place_end_mm': [-2.805, 1.307], 'cups_xy_release_end_mm': [-2.781, 2.483]}
+   attempt 6: goal from the first row vs logged end 0.0100 mm, replayed reference vs log max 0.0122 mm, 0 holds (logged 0; the log is rounded to 0.01 mm); decel starts at plan step 51 of 200, first b at carry step 51
+      b end +0.559 mm (max |b| 0.937), command past goal 0.0 mm, command change along 1e-12 mm, max command step 1.795 mm (above max(ref step, 1.8) by -0.005), counters {'active': 159, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 17, 'speed_clips': 0}
+      recorded V7.2 commands: past goal 0.0015 mm, max step 1.795 mm, b end 0.5552 mm, b after the carry [0.5552], summary {'enabled': True, 'kp': 0.5, 'limit_mm': 2.0, 'rate_mm': 0.05, 'ramp': 20, 'dir': [0.94207, 0.33542], 'final_b_mm': 0.5552, 'max_abs_b_mm': 0.9344, 'frozen': True, 'steps': 209, 'active': 159, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 17, 'speed_clips': 0, 'cups_xy_place_end_mm': [-1.569, -0.019], 'cups_xy_release_end_mm': [-4.623, 2.249]}
+   attempt 7: goal from the first row vs logged end 0.0000 mm, replayed reference vs log max 0.0107 mm, 32 holds (logged 34; the log is rounded to 0.01 mm); decel starts at plan step 77 of 226, first b at carry step 77
+      b end +0.882 mm (max |b| 0.948), command past goal 0.0 mm, command change along 9e-13 mm, max command step 1.798 mm (above max(ref step, 1.8) by -0.002), counters {'active': 156, 'held_frozen': 32, 'limit_clips': 0, 'rate_clips': 15, 'speed_clips': 0}
+      recorded V7.2 commands: past goal -0.6266 mm, max step 1.798 mm, b end 0.8842 mm, b after the carry [0.8842], summary {'enabled': True, 'kp': 0.5, 'limit_mm': 2.0, 'rate_mm': 0.05, 'ramp': 20, 'dir': [0.97508, -0.22185], 'final_b_mm': 0.8842, 'max_abs_b_mm': 0.9474, 'frozen': True, 'steps': 264, 'active': 154, 'held_frozen': 34, 'limit_clips': 0, 'rate_clips': 15, 'speed_clips': 0, 'cups_xy_place_end_mm': [1.654, -2.071], 'cups_xy_release_end_mm': [-0.186, -0.136]}
+   attempt 8: goal from the first row vs logged end 0.0100 mm, replayed reference vs log max 0.0130 mm, 0 holds (logged 0; the log is rounded to 0.01 mm); decel starts at plan step 166 of 315, first b at carry step 166
+      b end +0.848 mm (max |b| 1.033), command past goal 0.0 mm, command change along 9e-13 mm, max command step 1.798 mm (above max(ref step, 1.8) by -0.002), counters {'active': 164, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 19, 'speed_clips': 0}
+      recorded V7.2 commands: past goal 0.0029 mm, max step 1.799 mm, b end 0.8447 mm, b after the carry [0.8447], summary {'enabled': True, 'kp': 0.5, 'limit_mm': 2.0, 'rate_mm': 0.05, 'ramp': 20, 'dir': [0.94927, -0.31446], 'final_b_mm': 0.8447, 'max_abs_b_mm': 1.0328, 'frozen': True, 'steps': 329, 'active': 164, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 19, 'speed_clips': 0, 'cups_xy_place_end_mm': [-0.663, -1.59], 'cups_xy_release_end_mm': [-2.838, 0.117]}
+   attempt 9: goal from the first row vs logged end 0.0100 mm, replayed reference vs log max 0.0115 mm, 0 holds (logged 0; the log is rounded to 0.01 mm); decel starts at plan step 78 of 227, first b at carry step 78
+      b end +0.568 mm (max |b| 1.358), command past goal -0.0 mm, command change along 9e-13 mm, max command step 1.794 mm (above max(ref step, 1.8) by -0.006), counters {'active': 152, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 26, 'speed_clips': 0}
+      recorded V7.2 commands: past goal 0.0001 mm, max step 1.794 mm, b end 0.5635 mm, b after the carry [0.5635], summary {'enabled': True, 'kp': 0.5, 'limit_mm': 2.0, 'rate_mm': 0.05, 'ramp': 20, 'dir': [0.9722, 0.23414], 'final_b_mm': 0.5635, 'max_abs_b_mm': 1.3589, 'frozen': True, 'steps': 229, 'active': 152, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 26, 'speed_clips': 0, 'cups_xy_place_end_mm': [-2.134, -0.292], 'cups_xy_release_end_mm': [-7.105, 6.584]}
+   attempt 10: goal from the first row vs logged end 0.0000 mm, replayed reference vs log max 0.0116 mm, 0 holds (logged 0; the log is rounded to 0.01 mm); decel starts at plan step 75 of 224, first b at carry step 75
+      b end +0.775 mm (max |b| 1.148), command past goal 0.0 mm, command change along 9e-13 mm, max command step 1.796 mm (above max(ref step, 1.8) by -0.004), counters {'active': 161, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 18, 'speed_clips': 0}
+      recorded V7.2 commands: past goal 0.0026 mm, max step 1.797 mm, b end 0.7718 mm, b after the carry [0.7718], summary {'enabled': True, 'kp': 0.5, 'limit_mm': 2.0, 'rate_mm': 0.05, 'ramp': 20, 'dir': [0.95571, 0.29432], 'final_b_mm': 0.7718, 'max_abs_b_mm': 1.1441, 'frozen': True, 'steps': 235, 'active': 161, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 18, 'speed_clips': 0, 'cups_xy_place_end_mm': [1.089, -2.823], 'cups_xy_release_end_mm': [-4.035, 1.887]}
+   attempt 11: goal from the first row vs logged end 0.0000 mm, replayed reference vs log max 0.0103 mm, 0 holds (logged 0; the log is rounded to 0.01 mm); decel starts at plan step 111 of 260, first b at carry step 111
+      b end +0.745 mm (max |b| 1.150), command past goal 0.0 mm, command change along 9e-13 mm, max command step 1.797 mm (above max(ref step, 1.8) by -0.003), counters {'active': 166, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 17, 'speed_clips': 0}
+      recorded V7.2 commands: past goal -0.0032 mm, max step 1.798 mm, b end 0.7457 mm, b after the carry [0.7457], summary {'enabled': True, 'kp': 0.5, 'limit_mm': 2.0, 'rate_mm': 0.05, 'ramp': 20, 'dir': [0.98526, 0.17106], 'final_b_mm': 0.7457, 'max_abs_b_mm': 1.1481, 'frozen': True, 'steps': 276, 'active': 166, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 17, 'speed_clips': 0, 'cups_xy_place_end_mm': [-0.981, 0.661], 'cups_xy_release_end_mm': [-2.52, 2.113]}
+   attempt 12: goal from the first row vs logged end 0.0100 mm, replayed reference vs log max 0.0113 mm, 0 holds (logged 0; the log is rounded to 0.01 mm); decel starts at plan step 122 of 271, first b at carry step 122
+      b end +0.782 mm (max |b| 1.143), command past goal 0.0 mm, command change along 9e-13 mm, max command step 1.797 mm (above max(ref step, 1.8) by -0.003), counters {'active': 166, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 18, 'speed_clips': 0}
+      recorded V7.2 commands: past goal -0.0035 mm, max step 1.798 mm, b end 0.7819 mm, b after the carry [0.7819], summary {'enabled': True, 'kp': 0.5, 'limit_mm': 2.0, 'rate_mm': 0.05, 'ramp': 20, 'dir': [0.99823, 0.05939], 'final_b_mm': 0.7819, 'max_abs_b_mm': 1.1408, 'frozen': True, 'steps': 287, 'active': 166, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 18, 'speed_clips': 0, 'cups_xy_place_end_mm': [-0.721, 0.004], 'cups_xy_release_end_mm': [-7.162, 3.249]}
+   attempt 13: goal from the first row vs logged end 0.0000 mm, replayed reference vs log max 0.1262 mm, 27 holds (logged 29; the log is rounded to 0.01 mm); decel starts at plan step 128 of 277, first b at carry step 128
+      b end +0.799 mm (max |b| 0.878), command past goal 0.0 mm, command change along 9e-13 mm, max command step 1.797 mm (above max(ref step, 1.8) by -0.003), counters {'active': 154, 'held_frozen': 27, 'limit_clips': 0, 'rate_clips': 16, 'speed_clips': 0}
+      recorded V7.2 commands: past goal -0.3318 mm, max step 1.798 mm, b end 0.7998 mm, b after the carry [0.7998], summary {'enabled': True, 'kp': 0.5, 'limit_mm': 2.0, 'rate_mm': 0.05, 'ramp': 20, 'dir': [0.84173, -0.5399], 'final_b_mm': 0.7998, 'max_abs_b_mm': 0.8781, 'frozen': True, 'steps': 308, 'active': 152, 'held_frozen': 29, 'limit_clips': 0, 'rate_clips': 16, 'speed_clips': 0, 'cups_xy_place_end_mm': [0.79, -2.255], 'cups_xy_release_end_mm': [-3.298, 1.844]}
+   attempt 14: goal from the first row vs logged end 0.0000 mm, replayed reference vs log max 0.0111 mm, 0 holds (logged 0; the log is rounded to 0.01 mm); decel starts at plan step 100 of 249, first b at carry step 100
+      b end +0.681 mm (max |b| 1.038), command past goal 0.0 mm, command change along 9e-13 mm, max command step 1.792 mm (above max(ref step, 1.8) by -0.008), counters {'active': 164, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 16, 'speed_clips': 0}
+      recorded V7.2 commands: past goal -0.0003 mm, max step 1.793 mm, b end 0.6844 mm, b after the carry [0.6844], summary {'enabled': True, 'kp': 0.5, 'limit_mm': 2.0, 'rate_mm': 0.05, 'ramp': 20, 'dir': [0.97284, 0.23149], 'final_b_mm': 0.6844, 'max_abs_b_mm': 1.0373, 'frozen': True, 'steps': 263, 'active': 164, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 16, 'speed_clips': 0, 'cups_xy_place_end_mm': [1.696, -3.053], 'cups_xy_release_end_mm': [-2.316, 1.623]}
+   attempt 15: goal from the first row vs logged end 0.0141 mm, replayed reference vs log max 0.0177 mm, 0 holds (logged 0; the log is rounded to 0.01 mm); decel starts at plan step 52 of 201, first b at carry step 52
+      b end +0.777 mm (max |b| 1.237), command past goal 0.0 mm, command change along 9e-13 mm, max command step 1.792 mm (above max(ref step, 1.8) by -0.008), counters {'active': 157, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 21, 'speed_clips': 0}
+      recorded V7.2 commands: past goal -0.0017 mm, max step 1.792 mm, b end 0.7799 mm, b after the carry [0.7799], summary {'enabled': True, 'kp': 0.5, 'limit_mm': 2.0, 'rate_mm': 0.05, 'ramp': 20, 'dir': [0.90956, 0.41558], 'final_b_mm': 0.7799, 'max_abs_b_mm': 1.2376, 'frozen': True, 'steps': 208, 'active': 157, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 21, 'speed_clips': 0, 'cups_xy_place_end_mm': [0.522, -0.541], 'cups_xy_release_end_mm': [-1.702, 1.618]}
+   attempt 16: goal from the first row vs logged end 0.0100 mm, replayed reference vs log max 0.1172 mm, 11 holds (logged 12; the log is rounded to 0.01 mm); decel starts at plan step 101 of 250, first b at carry step 101
+      b end +0.945 mm (max |b| 1.188), command past goal 0.0 mm, command change along 9e-13 mm, max command step 1.797 mm (above max(ref step, 1.8) by -0.003), counters {'active': 175, 'held_frozen': 11, 'limit_clips': 0, 'rate_clips': 18, 'speed_clips': 0}
+      recorded V7.2 commands: past goal -0.0035 mm, max step 1.798 mm, b end 0.9434 mm, b after the carry [0.9434], summary {'enabled': True, 'kp': 0.5, 'limit_mm': 2.0, 'rate_mm': 0.05, 'ramp': 20, 'dir': [0.99998, -0.00554], 'final_b_mm': 0.9434, 'max_abs_b_mm': 1.1858, 'frozen': True, 'steps': 286, 'active': 174, 'held_frozen': 12, 'limit_clips': 0, 'rate_clips': 18, 'speed_clips': 0, 'cups_xy_place_end_mm': [0.359, -1.37], 'cups_xy_release_end_mm': [-1.945, 2.126]}
+   attempt 17: goal from the first row vs logged end 0.0100 mm, replayed reference vs log max 0.0185 mm, 0 holds (logged None; the log is rounded to 0.01 mm); decel starts at plan step 27 of 154, first b at carry step 27
+      b end -0.069 mm (max |b| 0.833), command past goal 0.0 mm, command change along 9e-13 mm, max command step 1.529 mm (above max(ref step, 1.8) by -0.271), counters {'active': 374, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 44, 'speed_clips': 0}
+      recorded V7.2 commands: past goal 0.0047 mm, max step 1.529 mm, b end -0.0675 mm, b after the carry [-0.0675], summary {'enabled': True, 'kp': 0.5, 'limit_mm': 2.0, 'rate_mm': 0.05, 'ramp': 20, 'dir': [0.63145, 0.77542], 'final_b_mm': -0.0675, 'max_abs_b_mm': 0.8329, 'frozen': True, 'steps': 400, 'active': 374, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 43, 'speed_clips': 0, 'cups_xy_place_end_mm': [-1.581, 1.18], 'cups_xy_release_end_mm': [-3.039, 14.191]}
+   attempt 18: goal from the first row vs logged end 0.0100 mm, replayed reference vs log max 0.0181 mm, 0 holds (logged 0; the log is rounded to 0.01 mm); decel starts at plan step 48 of 197, first b at carry step 48
+      b end +0.800 mm (max |b| 1.618), command past goal 0.0 mm, command change along 9e-13 mm, max command step 1.799 mm (above max(ref step, 1.8) by -0.001), counters {'active': 169, 'held_frozen': 0, 'limit_clips': 9, 'rate_clips': 31, 'speed_clips': 0}
+      recorded V7.2 commands: past goal 0.0013 mm, max step 1.799 mm, b end 0.8036 mm, b after the carry [0.8036], summary {'enabled': True, 'kp': 0.5, 'limit_mm': 2.0, 'rate_mm': 0.05, 'ramp': 20, 'dir': [0.98559, -0.16918], 'final_b_mm': 0.8036, 'max_abs_b_mm': 1.6191, 'frozen': True, 'steps': 216, 'active': 169, 'held_frozen': 0, 'limit_clips': 9, 'rate_clips': 32, 'speed_clips': 0, 'cups_xy_place_end_mm': [-1.753, -1.011], 'cups_xy_release_end_mm': [-4.357, 2.021]}
+   attempt 19: goal from the first row vs logged end 0.0100 mm, replayed reference vs log max 0.0123 mm, 0 holds (logged 0; the log is rounded to 0.01 mm); decel starts at plan step 75 of 224, first b at carry step 75
+      b end +0.545 mm (max |b| 1.057), command past goal 0.0 mm, command change along 1e-12 mm, max command step 1.794 mm (above max(ref step, 1.8) by -0.006), counters {'active': 152, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 15, 'speed_clips': 0}
+      recorded V7.2 commands: past goal 0.0019 mm, max step 1.794 mm, b end 0.5454 mm, b after the carry [0.5454], summary {'enabled': True, 'kp': 0.5, 'limit_mm': 2.0, 'rate_mm': 0.05, 'ramp': 20, 'dir': [0.78426, 0.62043], 'final_b_mm': 0.5454, 'max_abs_b_mm': 1.0565, 'frozen': True, 'steps': 226, 'active': 152, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 15, 'speed_clips': 0, 'cups_xy_place_end_mm': [1.946, -3.713], 'cups_xy_release_end_mm': [-2.798, 4.971]}
+   attempt 20: goal from the first row vs logged end 0.0100 mm, replayed reference vs log max 0.0127 mm, 0 holds (logged 0; the log is rounded to 0.01 mm); decel starts at plan step 129 of 278, first b at carry step 129
+      b end +0.520 mm (max |b| 0.957), command past goal 0.0 mm, command change along 9e-13 mm, max command step 1.792 mm (above max(ref step, 1.8) by -0.008), counters {'active': 165, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 15, 'speed_clips': 0}
+      recorded V7.2 commands: past goal 0.0004 mm, max step 1.793 mm, b end 0.5217 mm, b after the carry [0.5217], summary {'enabled': True, 'kp': 0.5, 'limit_mm': 2.0, 'rate_mm': 0.05, 'ramp': 20, 'dir': [0.99233, 0.12362], 'final_b_mm': 0.5217, 'max_abs_b_mm': 0.959, 'frozen': True, 'steps': 293, 'active': 165, 'held_frozen': 0, 'limit_clips': 0, 'rate_clips': 15, 'speed_clips': 0, 'cups_xy_place_end_mm': [-0.898, -2.502], 'cups_xy_release_end_mm': [-3.418, 1.625]}
+
+V7.3-A command check (stored summary; float32 replay = estimate from the rounded log)
+   attempt 1: stored max -0.0086 mm, first positive at None -> consistent; lateral True
+      V7.2 construction: 232 window steps, past goal 17 (max 4.722e-07 m), corrected 0 steps (max 0.00e+00 m)
+      V7.3-A construction: 232 window steps, past goal 0 (max -3.710e-09 m), corrected 17 steps (max 9.54e-07 m)
+   attempt 2: stored max -0.0 mm, first positive at None -> consistent; lateral True
+      V7.2 construction: 206 window steps, past goal 12 (max 4.482e-07 m), corrected 0 steps (max 0.00e+00 m)
+      V7.3-A construction: 206 window steps, past goal 0 (max -3.863e-08 m), corrected 12 steps (max 9.54e-07 m)
+   attempt 3: stored max -0.0002 mm, first positive at None -> consistent; lateral True
+      V7.2 construction: 221 window steps, past goal 6 (max 4.596e-07 m), corrected 0 steps (max 0.00e+00 m)
+      V7.3-A construction: 221 window steps, past goal 0 (max -1.354e-07 m), corrected 6 steps (max 9.54e-07 m)
+   attempt 4: stored max -0.0154 mm, first positive at None -> consistent; lateral True
+      V7.2 construction: 214 window steps, past goal 4 (max 4.692e-07 m), corrected 0 steps (max 0.00e+00 m)
+      V7.3-A construction: 214 window steps, past goal 0 (max -3.813e-08 m), corrected 4 steps (max 9.54e-07 m)
+   attempt 5: stored max -0.0001 mm, first positive at None -> consistent; lateral True
+      V7.2 construction: 230 window steps, past goal 4 (max 3.701e-07 m), corrected 0 steps (max 0.00e+00 m)
+      V7.3-A construction: 230 window steps, past goal 0 (max -1.412e-08 m), corrected 4 steps (max 9.54e-07 m)
+   attempt 6: stored max -0.0 mm, first positive at None -> consistent; lateral True
+      V7.2 construction: 210 window steps, past goal 8 (max 4.979e-07 m), corrected 0 steps (max 0.00e+00 m)
+      V7.3-A construction: 210 window steps, past goal 0 (max -1.152e-07 m), corrected 8 steps (max 9.54e-07 m)
+   attempt 7: stored max -0.6306 mm, first positive at None -> consistent; lateral True
+      V7.2 construction: 265 window steps, past goal 7 (max 4.082e-07 m), corrected 0 steps (max 0.00e+00 m)
+      V7.3-A construction: 265 window steps, past goal 0 (max -7.629e-08 m), corrected 7 steps (max 9.54e-07 m)
+   attempt 8: stored max -0.0001 mm, first positive at None -> consistent; lateral True
+      V7.2 construction: 330 window steps, past goal 13 (max 3.899e-07 m), corrected 0 steps (max 0.00e+00 m)
+      V7.3-A construction: 330 window steps, past goal 0 (max -6.563e-08 m), corrected 13 steps (max 9.54e-07 m)
+   attempt 9: stored max -0.0 mm, first positive at None -> consistent; lateral True
+      V7.2 construction: 230 window steps, past goal 6 (max 4.368e-07 m), corrected 0 steps (max 0.00e+00 m)
+      V7.3-A construction: 230 window steps, past goal 0 (max -2.670e-07 m), corrected 6 steps (max 9.54e-07 m)
+   attempt 10: stored max -0.0002 mm, first positive at None -> consistent; lateral True
+      V7.2 construction: 236 window steps, past goal 13 (max 3.690e-07 m), corrected 0 steps (max 0.00e+00 m)
+      V7.3-A construction: 236 window steps, past goal 0 (max -1.943e-07 m), corrected 13 steps (max 9.54e-07 m)
+   attempt 11: stored max -0.0002 mm, first positive at None -> consistent; lateral True
+      V7.2 construction: 277 window steps, past goal 9 (max 4.717e-07 m), corrected 0 steps (max 0.00e+00 m)
+      V7.3-A construction: 277 window steps, past goal 0 (max -9.618e-08 m), corrected 9 steps (max 9.54e-07 m)
+   attempt 12: stored max -0.0001 mm, first positive at None -> consistent; lateral True
+      V7.2 construction: 288 window steps, past goal 9 (max 4.678e-07 m), corrected 0 steps (max 0.00e+00 m)
+      V7.3-A construction: 288 window steps, past goal 0 (max -1.820e-08 m), corrected 9 steps (max 9.54e-07 m)
+   attempt 13: stored max -0.3287 mm, first positive at None -> consistent; lateral True
+      V7.2 construction: 309 window steps, past goal 1 (max 6.739e-08 m), corrected 0 steps (max 0.00e+00 m)
+      V7.3-A construction: 309 window steps, past goal 0 (max -1.988e-08 m), corrected 1 steps (max 9.54e-07 m)
+   attempt 14: stored max -0.0 mm, first positive at None -> consistent; lateral True
+      V7.2 construction: 264 window steps, past goal 11 (max 4.816e-07 m), corrected 0 steps (max 0.00e+00 m)
+      V7.3-A construction: 264 window steps, past goal 0 (max -5.472e-08 m), corrected 11 steps (max 9.54e-07 m)
+   attempt 15: stored max -0.0 mm, first positive at None -> consistent; lateral True
+      V7.2 construction: 209 window steps, past goal 4 (max 3.856e-07 m), corrected 0 steps (max 0.00e+00 m)
+      V7.3-A construction: 209 window steps, past goal 0 (max -3.324e-08 m), corrected 4 steps (max 9.54e-07 m)
+   attempt 16: stored max -0.0026 mm, first positive at None -> consistent; lateral True
+      V7.2 construction: 287 window steps, past goal 10 (max 2.475e-07 m), corrected 0 steps (max 0.00e+00 m)
+      V7.3-A construction: 287 window steps, past goal 0 (max -5.057e-08 m), corrected 10 steps (max 9.54e-07 m)
+   attempt 17: stored max -0.0 mm, first positive at None -> consistent; lateral True
+      V7.2 construction: 401 window steps, past goal 127 (max 4.319e-07 m), corrected 0 steps (max 0.00e+00 m)
+      V7.3-A construction: 401 window steps, past goal 0 (max -7.159e-09 m), corrected 127 steps (max 9.54e-07 m)
+   attempt 18: stored max -0.0 mm, first positive at None -> consistent; lateral True
+      V7.2 construction: 217 window steps, past goal 15 (max 4.046e-07 m), corrected 0 steps (max 0.00e+00 m)
+      V7.3-A construction: 217 window steps, past goal 0 (max -1.767e-08 m), corrected 15 steps (max 9.54e-07 m)
+   attempt 19: stored max -0.0 mm, first positive at None -> consistent; lateral True
+      V7.2 construction: 227 window steps, past goal 4 (max 3.644e-07 m), corrected 0 steps (max 0.00e+00 m)
+      V7.3-A construction: 227 window steps, past goal 0 (max -1.441e-07 m), corrected 4 steps (max 9.54e-07 m)
+   attempt 20: stored max -0.0 mm, first positive at None -> consistent; lateral True
+      V7.2 construction: 294 window steps, past goal 13 (max 3.922e-07 m), corrected 0 steps (max 0.00e+00 m)
+      V7.3-A construction: 294 window steps, past goal 0 (max -6.447e-09 m), corrected 13 steps (max 9.54e-07 m)
+
+V7.3-B progress limiter, open-loop replay on the logged hands (look-ahead 12)
+   attempt 1: first change carry step 164 (ref 1.55 mm from the goal, ref speed 0.155 mm/step, hand ahead 0.039, v 0.231, remaining 1.51 mm); first hand crossing step 176; guard holds within 15 steps [170, 171, 172, 173, 174, 175, 176, 177, 178, 179]; limited 14 steps, deficit 6.2, min m 0.272; reference reaches the goal True (left 0.000 mm after 231 logged steps; original reached it at step 197; the log ends when the original phase ended, so a later arrival cannot show here)
+      limiter ran 6 steps, min m_target 0.272, min remaining / v 4.11 steps (guard bound: > 4, m >= 0.259); hand max past goal 0.097 mm at carry step 231 of 231, median of the last 10 steps +0.039 mm (steady lead: B cannot remove it)
+   attempt 2: first change never; first hand crossing step None; guard holds within 15 steps []; limited 0 steps, deficit 0.0, min m 1.000; reference reaches the goal True (left 0.000 mm after 205 logged steps; original reached it at step 172; the log ends when the original phase ended, so a later arrival cannot show here)
+      limiter ran 0 steps, min m_target —, min remaining / v — steps (guard bound: > 4, m >= 0.259); hand max past goal -0.892 mm at carry step 176 of 205, median of the last 10 steps -1.486 mm (transient: the case B targets)
+   attempt 3: first change carry step 187 (ref 0.33 mm from the goal, ref speed 0.051 mm/step, hand ahead 0.007, v 0.070, remaining 0.33 mm); first hand crossing step None; guard holds within 15 steps [188, 190, 192, 193]; limited 11 steps, deficit 5.0, min m 0.265; reference reaches the goal True (left 0.000 mm after 220 logged steps; original reached it at step 203; the log ends when the original phase ended, so a later arrival cannot show here)
+      limiter ran 5 steps, min m_target 0.265, min remaining / v 4.06 steps (guard bound: > 4, m >= 0.259); hand max past goal -0.060 mm at carry step 195 of 220, median of the last 10 steps -0.544 mm (transient: the case B targets)
+   attempt 4: first change carry step 139 (ref 1.97 mm from the goal, ref speed 0.185 mm/step, hand ahead 0.024, v 0.311, remaining 1.94 mm); first hand crossing step 148; guard holds within 15 steps [143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154]; limited 12 steps, deficit 4.8, min m 0.314; reference reaches the goal True (left 0.000 mm after 213 logged steps; original reached it at step 177; the log ends when the original phase ended, so a later arrival cannot show here)
+      limiter ran 4 steps, min m_target 0.314, min remaining / v 4.48 steps (guard bound: > 4, m >= 0.259); hand max past goal 0.442 mm at carry step 154 of 213, median of the last 10 steps +0.314 mm (steady lead: B cannot remove it)
+   attempt 5: first change never; first hand crossing step None; guard holds within 15 steps []; limited 0 steps, deficit 0.0, min m 1.000; reference reaches the goal True (left 0.000 mm after 229 logged steps; original reached it at step 216; the log ends when the original phase ended, so a later arrival cannot show here)
+      limiter ran 0 steps, min m_target —, min remaining / v — steps (guard bound: > 4, m >= 0.259); hand max past goal -2.682 mm at carry step 217 of 229, median of the last 10 steps -2.730 mm (transient: the case B targets)
+   attempt 6: first change never; first hand crossing step None; guard holds within 15 steps []; limited 0 steps, deficit 0.0, min m 1.000; reference reaches the goal True (left 0.000 mm after 209 logged steps; original reached it at step 189; the log ends when the original phase ended, so a later arrival cannot show here)
+      limiter ran 0 steps, min m_target —, min remaining / v — steps (guard bound: > 4, m >= 0.259); hand max past goal -1.765 mm at carry step 187 of 209, median of the last 10 steps -2.062 mm (transient: the case B targets)
+   attempt 7: first change carry step 182 (ref 3.55 mm from the goal, ref speed 0.277 mm/step, hand ahead 0.093, v 0.400, remaining 3.45 mm); first hand crossing step 196; guard holds within 15 steps [190, 191, 192, 193, 194, 195, 196, 197]; limited 16 steps, deficit 5.9, min m 0.315; reference reaches the goal True (left 0.000 mm after 264 logged steps; original reached it at step 227; the log ends when the original phase ended, so a later arrival cannot show here)
+      limiter ran 8 steps, min m_target 0.315, min remaining / v 4.48 steps (guard bound: > 4, m >= 0.259); hand max past goal 0.425 mm at carry step 252 of 264, median of the last 10 steps +0.373 mm (steady lead: B cannot remove it)
+   attempt 8: first change never; first hand crossing step None; guard holds within 15 steps []; limited 0 steps, deficit 0.0, min m 1.000; reference reaches the goal True (left 0.000 mm after 329 logged steps; original reached it at step 304; the log ends when the original phase ended, so a later arrival cannot show here)
+      limiter ran 0 steps, min m_target —, min remaining / v — steps (guard bound: > 4, m >= 0.259); hand max past goal -0.630 mm at carry step 300 of 329, median of the last 10 steps -1.263 mm (transient: the case B targets)
+   attempt 9: first change never; first hand crossing step None; guard holds within 15 steps []; limited 0 steps, deficit 0.0, min m 1.000; reference reaches the goal True (left 0.000 mm after 229 logged steps; original reached it at step 217; the log ends when the original phase ended, so a later arrival cannot show here)
+      limiter ran 0 steps, min m_target —, min remaining / v — steps (guard bound: > 4, m >= 0.259); hand max past goal -2.569 mm at carry step 224 of 229, median of the last 10 steps -2.575 mm (transient: the case B targets)
+   attempt 10: first change never; first hand crossing step None; guard holds within 15 steps []; limited 0 steps, deficit 0.0, min m 1.000; reference reaches the goal True (left 0.000 mm after 235 logged steps; original reached it at step 213; the log ends when the original phase ended, so a later arrival cannot show here)
+      limiter ran 0 steps, min m_target —, min remaining / v — steps (guard bound: > 4, m >= 0.259); hand max past goal -0.677 mm at carry step 211 of 235, median of the last 10 steps -1.069 mm (transient: the case B targets)
+   attempt 11: first change never; first hand crossing step None; guard holds within 15 steps []; limited 0 steps, deficit 0.0, min m 1.000; reference reaches the goal True (left 0.000 mm after 276 logged steps; original reached it at step 249; the log ends when the original phase ended, so a later arrival cannot show here)
+      limiter ran 0 steps, min m_target —, min remaining / v — steps (guard bound: > 4, m >= 0.259); hand max past goal -0.619 mm at carry step 245 of 276, median of the last 10 steps -1.351 mm (transient: the case B targets)
+   attempt 12: first change never; first hand crossing step None; guard holds within 15 steps []; limited 0 steps, deficit 0.0, min m 1.000; reference reaches the goal True (left 0.000 mm after 287 logged steps; original reached it at step 258; the log ends when the original phase ended, so a later arrival cannot show here)
+      limiter ran 0 steps, min m_target —, min remaining / v — steps (guard bound: > 4, m >= 0.259); hand max past goal -0.313 mm at carry step 255 of 287, median of the last 10 steps -1.093 mm (transient: the case B targets)
+   attempt 13: first change carry step 239 (ref 2.10 mm from the goal, ref speed 0.192 mm/step, hand ahead 0.016, v 0.297, remaining 2.08 mm); first hand crossing step 251; guard holds within 15 steps [245, 246, 247, 248, 249, 250, 251, 252, 253, 254]; limited 14 steps, deficit 5.8, min m 0.290; reference reaches the goal False (left 0.000 mm after 308 logged steps; original reached it at step 278; the log ends when the original phase ended, so a later arrival cannot show here)
+      limiter ran 6 steps, min m_target 0.290, min remaining / v 4.28 steps (guard bound: > 4, m >= 0.259); hand max past goal 0.257 mm at carry step 255 of 308, median of the last 10 steps +0.207 mm (steady lead: B cannot remove it)
+   attempt 14: first change never; first hand crossing step None; guard holds within 15 steps []; limited 0 steps, deficit 0.0, min m 1.000; reference reaches the goal True (left 0.000 mm after 263 logged steps; original reached it at step 237; the log ends when the original phase ended, so a later arrival cannot show here)
+      limiter ran 0 steps, min m_target —, min remaining / v — steps (guard bound: > 4, m >= 0.259); hand max past goal -1.091 mm at carry step 235 of 263, median of the last 10 steps -1.598 mm (transient: the case B targets)
+   attempt 15: first change never; first hand crossing step None; guard holds within 15 steps []; limited 0 steps, deficit 0.0, min m 1.000; reference reaches the goal True (left 0.000 mm after 208 logged steps; original reached it at step 189; the log ends when the original phase ended, so a later arrival cannot show here)
+      limiter ran 0 steps, min m_target —, min remaining / v — steps (guard bound: > 4, m >= 0.259); hand max past goal -1.129 mm at carry step 191 of 208, median of the last 10 steps -1.276 mm (transient: the case B targets)
+   attempt 16: first change carry step 212 (ref 2.10 mm from the goal, ref speed 0.192 mm/step, hand ahead 0.063, v 0.270, remaining 2.04 mm); first hand crossing step 224; guard holds within 15 steps [218, 219, 220, 221, 222, 223, 224, 225, 226, 227]; limited 14 steps, deficit 5.6, min m 0.309; reference reaches the goal True (left 0.000 mm after 286 logged steps; original reached it at step 250; the log ends when the original phase ended, so a later arrival cannot show here)
+      limiter ran 6 steps, min m_target 0.309, min remaining / v 4.44 steps (guard bound: > 4, m >= 0.259); hand max past goal 0.189 mm at carry step 286 of 286, median of the last 10 steps +0.128 mm (steady lead: B cannot remove it)
+   attempt 17: first change never; first hand crossing step None; guard holds within 15 steps []; limited 0 steps, deficit 0.0, min m 1.000; reference reaches the goal True (left 0.000 mm after 400 logged steps; original reached it at step 142; the log ends when the original phase ended, so a later arrival cannot show here)
+      limiter ran 0 steps, min m_target —, min remaining / v — steps (guard bound: > 4, m >= 0.259); hand max past goal -3.091 mm at carry step 146 of 400, median of the last 10 steps -3.359 mm (transient: the case B targets)
+   attempt 18: first change never; first hand crossing step None; guard holds within 15 steps []; limited 0 steps, deficit 0.0, min m 1.000; reference reaches the goal True (left 0.000 mm after 216 logged steps; original reached it at step 187; the log ends when the original phase ended, so a later arrival cannot show here)
+      limiter ran 0 steps, min m_target —, min remaining / v — steps (guard bound: > 4, m >= 0.259); hand max past goal -1.075 mm at carry step 185 of 216, median of the last 10 steps -1.853 mm (transient: the case B targets)
+   attempt 19: first change never; first hand crossing step None; guard holds within 15 steps []; limited 0 steps, deficit 0.0, min m 1.000; reference reaches the goal True (left 0.000 mm after 226 logged steps; original reached it at step 214; the log ends when the original phase ended, so a later arrival cannot show here)
+      limiter ran 0 steps, min m_target —, min remaining / v — steps (guard bound: > 4, m >= 0.259); hand max past goal -2.003 mm at carry step 216 of 226, median of the last 10 steps -2.039 mm (transient: the case B targets)
+   attempt 20: first change never; first hand crossing step None; guard holds within 15 steps []; limited 0 steps, deficit 0.0, min m 1.000; reference reaches the goal True (left 0.000 mm after 293 logged steps; original reached it at step 267; the log ends when the original phase ended, so a later arrival cannot show here)
+      limiter ran 0 steps, min m_target —, min remaining / v — steps (guard bound: > 4, m >= 0.259); hand max past goal -1.709 mm at carry step 263 of 293, median of the last 10 steps -2.340 mm (transient: the case B targets)
+
+V7.4 along feedback, causal replay on the logged hands (open loop; V7.3-A settings + Ki 0.2, 0.05 mm/step, 1 mm)
+   attempt 1: hand first ahead of the previous reference (decel) after step 163, first change at step 164, first guard hold at step 170 (6 steps to update before it), first crossing after step 175; pull-back at the first hold 0.186 mm, at the crossing 0.186 mm, at the end 0.052 mm (open loop)
+      active 172, held 10, rate 142, at 1 mm 0, at 0 140, speed 0, bound 0, infeasible 0, reversals 2, max backstep 0.0173 mm, max command step 1.785 mm; exact check: sent past goal 0 (max -3.71e-09 m), corrected 12
+      recorded V7.4: {'enabled': True, 'ki': 0.1, 'rate_mm': 0.05, 'max_mm': 1.0, 'final_a_mm': 0.0153, 'max_a_mm': 0.3678, 'first_update': 164, 'max_backstep_mm': 0.05, 'steps': 231, 'active': 172, 'held_frozen': 10, 'rate_clips': 106, 'sat_max': 0, 'sat_zero': 114, 'bound_clips': 0, 'speed_clips': 0, 'infeasible': 0, 'reversals': 14, 'hold_windows': 1, 'hold_retreat': 4, 'hold_no_speed': 0, 'hold_no_data': 0, 'aw_steps': 52, 'aw_cut': 9, 'aw_zero': 4, 'tail_steps': 35, 'tail_no_release': 0, 'damp_steps': 52, 'damp_no_data': 0, 'damp_at_limit': 0, 'damp_clips': 20, 'damp_infeasible': 0, 'damp_i_at_max': 0, 'anti_windup_on': True, 'tail_on': True, 'tail_steps_window': 12, 'tail_ki': 0.03, 'first_tail': 197, 'damp_on': True, 'kv': 0.5, 'd_lim_mm': 0.08, 'first_damp': 180, 'released': True, 'max_abs_d_mm': 0.0555, 'final_i_mm': 0.0086, 'final_d_mm': 0.0067, 'hold_retreat_on': True, 'budget_mm': 0.2, 'windows': [{'start': 170, 'steps': 10, 'a_entry_mm': 0.0963, 'a_exit_mm': 0.2963, 'retreat_mm': 0.2}], 'hold_retreat_total_mm': 0.2, 'max_step_sent_mm': 1.784702, 'n_step_over': 0}
+   attempt 2: hand first ahead of the previous reference (decel) after step None, first change at step None, first guard hold at step None (None steps to update before it), first crossing after step None; pull-back at the first hold — mm, at the crossing — mm, at the end 0.000 mm (open loop)
+      active 171, held 0, rate 170, at 1 mm 0, at 0 171, speed 0, bound 0, infeasible 0, reversals 0, max backstep 0.0 mm, max command step 1.783 mm; exact check: sent past goal 0 (max -3.86e-08 m), corrected 12
+      recorded V7.4: {'enabled': True, 'ki': 0.1, 'rate_mm': 0.05, 'max_mm': 1.0, 'final_a_mm': 0.0, 'max_a_mm': 0.0, 'first_update': None, 'max_backstep_mm': 0.0, 'steps': 205, 'active': 171, 'held_frozen': 0, 'rate_clips': 170, 'sat_max': 0, 'sat_zero': 171, 'bound_clips': 0, 'speed_clips': 0, 'infeasible': 0, 'reversals': 0, 'hold_windows': 0, 'hold_retreat': 0, 'hold_no_speed': 0, 'hold_no_data': 0, 'aw_steps': 0, 'aw_cut': 0, 'aw_zero': 0, 'tail_steps': 0, 'tail_no_release': 34, 'damp_steps': 0, 'damp_no_data': 0, 'damp_at_limit': 0, 'damp_clips': 0, 'damp_infeasible': 0, 'damp_i_at_max': 0, 'anti_windup_on': True, 'tail_on': True, 'tail_steps_window': 12, 'tail_ki': 0.03, 'first_tail': None, 'damp_on': True, 'kv': 0.5, 'd_lim_mm': 0.08, 'first_damp': None, 'released': False, 'max_abs_d_mm': 0.0, 'final_i_mm': 0.0, 'final_d_mm': 0.0, 'hold_retreat_on': True, 'budget_mm': 0.2, 'windows': [], 'hold_retreat_total_mm': 0, 'max_step_sent_mm': 1.782591, 'n_step_over': 0}
+   attempt 3: hand first ahead of the previous reference (decel) after step 186, first change at step 187, first guard hold at step 188 (1 steps to update before it), first crossing after step None; pull-back at the first hold 0.002 mm, at the crossing — mm, at the end 0.000 mm (open loop)
+      active 156, held 4, rate 131, at 1 mm 0, at 0 143, speed 0, bound 0, infeasible 0, reversals 1, max backstep 0.0 mm, max command step 1.793 mm; exact check: sent past goal 0 (max -1.35e-07 m), corrected 6
+      recorded V7.4: {'enabled': True, 'ki': 0.1, 'rate_mm': 0.05, 'max_mm': 1.0, 'final_a_mm': 0.0, 'max_a_mm': 0.0562, 'first_update': 187, 'max_backstep_mm': 0.0191, 'steps': 220, 'active': 156, 'held_frozen': 4, 'rate_clips': 111, 'sat_max': 0, 'sat_zero': 126, 'bound_clips': 0, 'speed_clips': 0, 'infeasible': 0, 'reversals': 3, 'hold_windows': 1, 'hold_retreat': 3, 'hold_no_speed': 0, 'hold_no_data': 0, 'aw_steps': 28, 'aw_cut': 5, 'aw_zero': 4, 'tail_steps': 19, 'tail_no_release': 0, 'damp_steps': 28, 'damp_no_data': 0, 'damp_at_limit': 0, 'damp_clips': 17, 'damp_infeasible': 0, 'damp_i_at_max': 0, 'anti_windup_on': True, 'tail_on': True, 'tail_steps_window': 12, 'tail_ki': 0.03, 'first_tail': 202, 'damp_on': True, 'kv': 0.5, 'd_lim_mm': 0.08, 'first_damp': 193, 'released': True, 'max_abs_d_mm': 0.018, 'final_i_mm': 0.0076, 'final_d_mm': -0.0076, 'hold_retreat_on': True, 'budget_mm': 0.2, 'windows': [{'start': 189, 'steps': 4, 'a_entry_mm': 0.0034, 'a_exit_mm': 0.0316, 'retreat_mm': 0.0282}], 'hold_retreat_total_mm': 0.0282, 'max_step_sent_mm': 1.793949, 'n_step_over': 0}
+   attempt 4: hand first ahead of the previous reference (decel) after step 138, first change at step 139, first guard hold at step 143 (4 steps to update before it), first crossing after step 147; pull-back at the first hold 0.125 mm, at the crossing 0.125 mm, at the end 0.488 mm (open loop)
+      active 170, held 13, rate 148, at 1 mm 0, at 0 127, speed 0, bound 0, infeasible 0, reversals 2, max backstep 0.05 mm, max command step 1.725 mm; exact check: sent past goal 0 (max -3.81e-08 m), corrected 1
+      recorded V7.4: {'enabled': True, 'ki': 0.1, 'rate_mm': 0.05, 'max_mm': 1.0, 'final_a_mm': 0.0914, 'max_a_mm': 0.4909, 'first_update': 139, 'max_backstep_mm': 0.05, 'steps': 213, 'active': 170, 'held_frozen': 13, 'rate_clips': 110, 'sat_max': 0, 'sat_zero': 108, 'bound_clips': 0, 'speed_clips': 0, 'infeasible': 0, 'reversals': 10, 'hold_windows': 1, 'hold_retreat': 4, 'hold_no_speed': 0, 'hold_no_data': 0, 'aw_steps': 58, 'aw_cut': 12, 'aw_zero': 4, 'tail_steps': 37, 'tail_no_release': 0, 'damp_steps': 58, 'damp_no_data': 0, 'damp_at_limit': 3, 'damp_clips': 16, 'damp_infeasible': 0, 'damp_i_at_max': 0, 'anti_windup_on': True, 'tail_on': True, 'tail_steps_window': 12, 'tail_ki': 0.03, 'first_tail': 177, 'damp_on': True, 'kv': 0.5, 'd_lim_mm': 0.08, 'first_damp': 156, 'released': True, 'max_abs_d_mm': 0.08, 'final_i_mm': 0.0861, 'final_d_mm': 0.0053, 'hold_retreat_on': True, 'budget_mm': 0.2, 'windows': [{'start': 143, 'steps': 13, 'a_entry_mm': 0.0695, 'a_exit_mm': 0.2695, 'retreat_mm': 0.2}], 'hold_retreat_total_mm': 0.2, 'max_step_sent_mm': 1.725168, 'n_step_over': 0}
+   attempt 5: hand first ahead of the previous reference (decel) after step None, first change at step None, first guard hold at step None (None steps to update before it), first crossing after step None; pull-back at the first hold — mm, at the crossing — mm, at the end 0.000 mm (open loop)
+      active 152, held 0, rate 151, at 1 mm 0, at 0 152, speed 0, bound 0, infeasible 0, reversals 0, max backstep 0.0 mm, max command step 1.796 mm; exact check: sent past goal 0 (max -1.41e-08 m), corrected 4
+      recorded V7.4: {'enabled': True, 'ki': 0.1, 'rate_mm': 0.05, 'max_mm': 1.0, 'final_a_mm': 0.0, 'max_a_mm': 0.0, 'first_update': None, 'max_backstep_mm': 0.0, 'steps': 229, 'active': 152, 'held_frozen': 0, 'rate_clips': 150, 'sat_max': 0, 'sat_zero': 152, 'bound_clips': 0, 'speed_clips': 0, 'infeasible': 0, 'reversals': 0, 'hold_windows': 0, 'hold_retreat': 0, 'hold_no_speed': 0, 'hold_no_data': 0, 'aw_steps': 0, 'aw_cut': 0, 'aw_zero': 0, 'tail_steps': 0, 'tail_no_release': 15, 'damp_steps': 0, 'damp_no_data': 0, 'damp_at_limit': 0, 'damp_clips': 0, 'damp_infeasible': 0, 'damp_i_at_max': 0, 'anti_windup_on': True, 'tail_on': True, 'tail_steps_window': 12, 'tail_ki': 0.03, 'first_tail': None, 'damp_on': True, 'kv': 0.5, 'd_lim_mm': 0.08, 'first_damp': None, 'released': False, 'max_abs_d_mm': 0.0, 'final_i_mm': 0.0, 'final_d_mm': 0.0, 'hold_retreat_on': True, 'budget_mm': 0.2, 'windows': [], 'hold_retreat_total_mm': 0, 'max_step_sent_mm': 1.796156, 'n_step_over': 0}
+   attempt 6: hand first ahead of the previous reference (decel) after step None, first change at step None, first guard hold at step None (None steps to update before it), first crossing after step None; pull-back at the first hold — mm, at the crossing — mm, at the end 0.000 mm (open loop)
+      active 159, held 0, rate 158, at 1 mm 0, at 0 159, speed 0, bound 0, infeasible 0, reversals 0, max backstep 0.0 mm, max command step 1.795 mm; exact check: sent past goal 0 (max -1.15e-07 m), corrected 8
+      recorded V7.4: {'enabled': True, 'ki': 0.1, 'rate_mm': 0.05, 'max_mm': 1.0, 'final_a_mm': 0.0, 'max_a_mm': 0.0, 'first_update': None, 'max_backstep_mm': 0.0, 'steps': 209, 'active': 159, 'held_frozen': 0, 'rate_clips': 158, 'sat_max': 0, 'sat_zero': 159, 'bound_clips': 0, 'speed_clips': 0, 'infeasible': 0, 'reversals': 0, 'hold_windows': 0, 'hold_retreat': 0, 'hold_no_speed': 0, 'hold_no_data': 0, 'aw_steps': 0, 'aw_cut': 0, 'aw_zero': 0, 'tail_steps': 0, 'tail_no_release': 22, 'damp_steps': 0, 'damp_no_data': 0, 'damp_at_limit': 0, 'damp_clips': 0, 'damp_infeasible': 0, 'damp_i_at_max': 0, 'anti_windup_on': True, 'tail_on': True, 'tail_steps_window': 12, 'tail_ki': 0.03, 'first_tail': None, 'damp_on': True, 'kv': 0.5, 'd_lim_mm': 0.08, 'first_damp': None, 'released': False, 'max_abs_d_mm': 0.0, 'final_i_mm': 0.0, 'final_d_mm': 0.0, 'hold_retreat_on': True, 'budget_mm': 0.2, 'windows': [], 'hold_retreat_total_mm': 0, 'max_step_sent_mm': 1.795383, 'n_step_over': 0}
+   attempt 7: hand first ahead of the previous reference (decel) after step 181, first change at step 182, first guard hold at step 190 (8 steps to update before it), first crossing after step 195; pull-back at the first hold 0.357 mm, at the crossing 0.357 mm, at the end 1.000 mm (open loop)
+      active 156, held 32, rate 140, at 1 mm 4, at 0 105, speed 0, bound 0, infeasible 0, reversals 2, max backstep 0.05 mm, max command step 1.798 mm; exact check: sent past goal 0 (max -3.57e-04 m), corrected 0
+      recorded V7.4: {'enabled': True, 'ki': 0.1, 'rate_mm': 0.05, 'max_mm': 1.0, 'final_a_mm': 0.9302, 'max_a_mm': 0.9302, 'first_update': 182, 'max_backstep_mm': 0.05, 'steps': 264, 'active': 154, 'held_frozen': 34, 'rate_clips': 107, 'sat_max': 0, 'sat_zero': 105, 'bound_clips': 0, 'speed_clips': 0, 'infeasible': 0, 'reversals': 2, 'hold_windows': 2, 'hold_retreat': 10, 'hold_no_speed': 0, 'hold_no_data': 0, 'aw_steps': 41, 'aw_cut': 26, 'aw_zero': 5, 'tail_steps': 17, 'tail_no_release': 0, 'damp_steps': 41, 'damp_no_data': 0, 'damp_at_limit': 5, 'damp_clips': 1, 'damp_infeasible': 0, 'damp_i_at_max': 0, 'anti_windup_on': True, 'tail_on': True, 'tail_steps_window': 12, 'tail_ki': 0.03, 'first_tail': 226, 'damp_on': True, 'kv': 0.5, 'd_lim_mm': 0.08, 'first_damp': 202, 'released': True, 'max_abs_d_mm': 0.08, 'final_i_mm': 0.9388, 'final_d_mm': -0.0086, 'hold_retreat_on': True, 'budget_mm': 0.2, 'windows': [{'start': 190, 'steps': 12, 'a_entry_mm': 0.2917, 'a_exit_mm': 0.4917, 'retreat_mm': 0.2}, {'start': 232, 'steps': 22, 'a_entry_mm': 0.6282, 'a_exit_mm': 0.8282, 'retreat_mm': 0.2}], 'hold_retreat_total_mm': 0.4, 'max_step_sent_mm': 1.798508, 'n_step_over': 0}
+   attempt 8: hand first ahead of the previous reference (decel) after step None, first change at step None, first guard hold at step None (None steps to update before it), first crossing after step None; pull-back at the first hold — mm, at the crossing — mm, at the end 0.000 mm (open loop)
+      active 164, held 0, rate 163, at 1 mm 0, at 0 164, speed 0, bound 0, infeasible 0, reversals 0, max backstep 0.0 mm, max command step 1.798 mm; exact check: sent past goal 0 (max -6.56e-08 m), corrected 12
+      recorded V7.4: {'enabled': True, 'ki': 0.1, 'rate_mm': 0.05, 'max_mm': 1.0, 'final_a_mm': 0.0, 'max_a_mm': 0.0, 'first_update': None, 'max_backstep_mm': 0.0, 'steps': 329, 'active': 164, 'held_frozen': 0, 'rate_clips': 162, 'sat_max': 0, 'sat_zero': 164, 'bound_clips': 0, 'speed_clips': 0, 'infeasible': 0, 'reversals': 0, 'hold_windows': 0, 'hold_retreat': 0, 'hold_no_speed': 0, 'hold_no_data': 0, 'aw_steps': 0, 'aw_cut': 0, 'aw_zero': 0, 'tail_steps': 0, 'tail_no_release': 27, 'damp_steps': 0, 'damp_no_data': 0, 'damp_at_limit': 0, 'damp_clips': 0, 'damp_infeasible': 0, 'damp_i_at_max': 0, 'anti_windup_on': True, 'tail_on': True, 'tail_steps_window': 12, 'tail_ki': 0.03, 'first_tail': None, 'damp_on': True, 'kv': 0.5, 'd_lim_mm': 0.08, 'first_damp': None, 'released': False, 'max_abs_d_mm': 0.0, 'final_i_mm': 0.0, 'final_d_mm': 0.0, 'hold_retreat_on': True, 'budget_mm': 0.2, 'windows': [], 'hold_retreat_total_mm': 0, 'max_step_sent_mm': 1.79905, 'n_step_over': 0}
+   attempt 9: hand first ahead of the previous reference (decel) after step None, first change at step None, first guard hold at step None (None steps to update before it), first crossing after step None; pull-back at the first hold — mm, at the crossing — mm, at the end 0.000 mm (open loop)
+      active 152, held 0, rate 151, at 1 mm 0, at 0 152, speed 0, bound 0, infeasible 0, reversals 0, max backstep 0.0 mm, max command step 1.794 mm; exact check: sent past goal 0 (max -2.67e-07 m), corrected 5
+      recorded V7.4: {'enabled': True, 'ki': 0.1, 'rate_mm': 0.05, 'max_mm': 1.0, 'final_a_mm': 0.0, 'max_a_mm': 0.0, 'first_update': None, 'max_backstep_mm': 0.0, 'steps': 229, 'active': 152, 'held_frozen': 0, 'rate_clips': 151, 'sat_max': 0, 'sat_zero': 152, 'bound_clips': 0, 'speed_clips': 0, 'infeasible': 0, 'reversals': 0, 'hold_windows': 0, 'hold_retreat': 0, 'hold_no_speed': 0, 'hold_no_data': 0, 'aw_steps': 0, 'aw_cut': 0, 'aw_zero': 0, 'tail_steps': 0, 'tail_no_release': 15, 'damp_steps': 0, 'damp_no_data': 0, 'damp_at_limit': 0, 'damp_clips': 0, 'damp_infeasible': 0, 'damp_i_at_max': 0, 'anti_windup_on': True, 'tail_on': True, 'tail_steps_window': 12, 'tail_ki': 0.03, 'first_tail': None, 'damp_on': True, 'kv': 0.5, 'd_lim_mm': 0.08, 'first_damp': None, 'released': False, 'max_abs_d_mm': 0.0, 'final_i_mm': 0.0, 'final_d_mm': 0.0, 'hold_retreat_on': True, 'budget_mm': 0.2, 'windows': [], 'hold_retreat_total_mm': 0, 'max_step_sent_mm': 1.794183, 'n_step_over': 0}
+   attempt 10: hand first ahead of the previous reference (decel) after step None, first change at step None, first guard hold at step None (None steps to update before it), first crossing after step None; pull-back at the first hold — mm, at the crossing — mm, at the end 0.000 mm (open loop)
+      active 161, held 0, rate 160, at 1 mm 0, at 0 161, speed 0, bound 0, infeasible 0, reversals 0, max backstep 0.0 mm, max command step 1.797 mm; exact check: sent past goal 0 (max -1.94e-07 m), corrected 12
+      recorded V7.4: {'enabled': True, 'ki': 0.1, 'rate_mm': 0.05, 'max_mm': 1.0, 'final_a_mm': 0.0, 'max_a_mm': 0.0, 'first_update': None, 'max_backstep_mm': 0.0, 'steps': 235, 'active': 161, 'held_frozen': 0, 'rate_clips': 159, 'sat_max': 0, 'sat_zero': 161, 'bound_clips': 0, 'speed_clips': 0, 'infeasible': 0, 'reversals': 0, 'hold_windows': 0, 'hold_retreat': 0, 'hold_no_speed': 0, 'hold_no_data': 0, 'aw_steps': 0, 'aw_cut': 0, 'aw_zero': 0, 'tail_steps': 0, 'tail_no_release': 24, 'damp_steps': 0, 'damp_no_data': 0, 'damp_at_limit': 0, 'damp_clips': 0, 'damp_infeasible': 0, 'damp_i_at_max': 0, 'anti_windup_on': True, 'tail_on': True, 'tail_steps_window': 12, 'tail_ki': 0.03, 'first_tail': None, 'damp_on': True, 'kv': 0.5, 'd_lim_mm': 0.08, 'first_damp': None, 'released': False, 'max_abs_d_mm': 0.0, 'final_i_mm': 0.0, 'final_d_mm': 0.0, 'hold_retreat_on': True, 'budget_mm': 0.2, 'windows': [], 'hold_retreat_total_mm': 0, 'max_step_sent_mm': 1.796373, 'n_step_over': 0}
+   attempt 11: hand first ahead of the previous reference (decel) after step None, first change at step None, first guard hold at step None (None steps to update before it), first crossing after step None; pull-back at the first hold — mm, at the crossing — mm, at the end 0.000 mm (open loop)
+      active 166, held 0, rate 165, at 1 mm 0, at 0 166, speed 0, bound 0, infeasible 0, reversals 0, max backstep 0.0 mm, max command step 1.797 mm; exact check: sent past goal 0 (max -9.62e-08 m), corrected 9
+      recorded V7.4: {'enabled': True, 'ki': 0.1, 'rate_mm': 0.05, 'max_mm': 1.0, 'final_a_mm': 0.0, 'max_a_mm': 0.0, 'first_update': None, 'max_backstep_mm': 0.0, 'steps': 276, 'active': 166, 'held_frozen': 0, 'rate_clips': 164, 'sat_max': 0, 'sat_zero': 166, 'bound_clips': 0, 'speed_clips': 0, 'infeasible': 0, 'reversals': 0, 'hold_windows': 0, 'hold_retreat': 0, 'hold_no_speed': 0, 'hold_no_data': 0, 'aw_steps': 0, 'aw_cut': 0, 'aw_zero': 0, 'tail_steps': 0, 'tail_no_release': 29, 'damp_steps': 0, 'damp_no_data': 0, 'damp_at_limit': 0, 'damp_clips': 0, 'damp_infeasible': 0, 'damp_i_at_max': 0, 'anti_windup_on': True, 'tail_on': True, 'tail_steps_window': 12, 'tail_ki': 0.03, 'first_tail': None, 'damp_on': True, 'kv': 0.5, 'd_lim_mm': 0.08, 'first_damp': None, 'released': False, 'max_abs_d_mm': 0.0, 'final_i_mm': 0.0, 'final_d_mm': 0.0, 'hold_retreat_on': True, 'budget_mm': 0.2, 'windows': [], 'hold_retreat_total_mm': 0, 'max_step_sent_mm': 1.798317, 'n_step_over': 0}
+   attempt 12: hand first ahead of the previous reference (decel) after step None, first change at step None, first guard hold at step None (None steps to update before it), first crossing after step None; pull-back at the first hold — mm, at the crossing — mm, at the end 0.000 mm (open loop)
+      active 166, held 0, rate 155, at 1 mm 0, at 0 166, speed 0, bound 0, infeasible 0, reversals 0, max backstep 0.0 mm, max command step 1.798 mm; exact check: sent past goal 0 (max -1.82e-08 m), corrected 9
+      recorded V7.4: {'enabled': True, 'ki': 0.1, 'rate_mm': 0.05, 'max_mm': 1.0, 'final_a_mm': 0.0, 'max_a_mm': 0.0, 'first_update': None, 'max_backstep_mm': 0.0, 'steps': 287, 'active': 166, 'held_frozen': 0, 'rate_clips': 137, 'sat_max': 0, 'sat_zero': 166, 'bound_clips': 0, 'speed_clips': 0, 'infeasible': 0, 'reversals': 0, 'hold_windows': 0, 'hold_retreat': 0, 'hold_no_speed': 0, 'hold_no_data': 0, 'aw_steps': 0, 'aw_cut': 0, 'aw_zero': 0, 'tail_steps': 0, 'tail_no_release': 29, 'damp_steps': 0, 'damp_no_data': 0, 'damp_at_limit': 0, 'damp_clips': 0, 'damp_infeasible': 0, 'damp_i_at_max': 0, 'anti_windup_on': True, 'tail_on': True, 'tail_steps_window': 12, 'tail_ki': 0.03, 'first_tail': None, 'damp_on': True, 'kv': 0.5, 'd_lim_mm': 0.08, 'first_damp': None, 'released': False, 'max_abs_d_mm': 0.0, 'final_i_mm': 0.0, 'final_d_mm': 0.0, 'hold_retreat_on': True, 'budget_mm': 0.2, 'windows': [], 'hold_retreat_total_mm': 0, 'max_step_sent_mm': 1.79799, 'n_step_over': 0}
+   attempt 13: hand first ahead of the previous reference (decel) after step 238, first change at step 239, first guard hold at step 245 (6 steps to update before it), first crossing after step 250; pull-back at the first hold 0.202 mm, at the crossing 0.202 mm, at the end 0.247 mm (open loop)
+      active 154, held 27, rate 130, at 1 mm 0, at 0 113, speed 0, bound 0, infeasible 0, reversals 2, max backstep 0.042 mm, max command step 1.797 mm; exact check: sent past goal 0 (max -1.72e-07 m), corrected 0
+      recorded V7.4: {'enabled': True, 'ki': 0.1, 'rate_mm': 0.05, 'max_mm': 1.0, 'final_a_mm': 0.5536, 'max_a_mm': 0.5536, 'first_update': 239, 'max_backstep_mm': 0.05, 'steps': 308, 'active': 152, 'held_frozen': 29, 'rate_clips': 107, 'sat_max': 0, 'sat_zero': 111, 'bound_clips': 0, 'speed_clips': 0, 'infeasible': 0, 'reversals': 2, 'hold_windows': 2, 'hold_retreat': 12, 'hold_no_speed': 0, 'hold_no_data': 0, 'aw_steps': 35, 'aw_cut': 17, 'aw_zero': 5, 'tail_steps': 15, 'tail_no_release': 0, 'damp_steps': 35, 'damp_no_data': 0, 'damp_at_limit': 0, 'damp_clips': 1, 'damp_infeasible': 0, 'damp_i_at_max': 0, 'anti_windup_on': True, 'tail_on': True, 'tail_steps_window': 12, 'tail_ki': 0.03, 'first_tail': 277, 'damp_on': True, 'kv': 0.5, 'd_lim_mm': 0.08, 'first_damp': 257, 'released': True, 'max_abs_d_mm': 0.0704, 'final_i_mm': 0.5577, 'final_d_mm': -0.004, 'hold_retreat_on': True, 'budget_mm': 0.2, 'windows': [{'start': 245, 'steps': 12, 'a_entry_mm': 0.121, 'a_exit_mm': 0.321, 'retreat_mm': 0.2}, {'start': 287, 'steps': 17, 'a_entry_mm': 0.3289, 'a_exit_mm': 0.5289, 'retreat_mm': 0.2}], 'hold_retreat_total_mm': 0.4, 'max_step_sent_mm': 1.797867, 'n_step_over': 0}
+   attempt 14: hand first ahead of the previous reference (decel) after step None, first change at step None, first guard hold at step None (None steps to update before it), first crossing after step None; pull-back at the first hold — mm, at the crossing — mm, at the end 0.000 mm (open loop)
+      active 164, held 0, rate 163, at 1 mm 0, at 0 164, speed 0, bound 0, infeasible 0, reversals 0, max backstep 0.0 mm, max command step 1.792 mm; exact check: sent past goal 0 (max -5.47e-08 m), corrected 10
+      recorded V7.4: {'enabled': True, 'ki': 0.1, 'rate_mm': 0.05, 'max_mm': 1.0, 'final_a_mm': 0.0, 'max_a_mm': 0.0, 'first_update': None, 'max_backstep_mm': 0.0, 'steps': 263, 'active': 164, 'held_frozen': 0, 'rate_clips': 162, 'sat_max': 0, 'sat_zero': 164, 'bound_clips': 0, 'speed_clips': 0, 'infeasible': 0, 'reversals': 0, 'hold_windows': 0, 'hold_retreat': 0, 'hold_no_speed': 0, 'hold_no_data': 0, 'aw_steps': 0, 'aw_cut': 0, 'aw_zero': 0, 'tail_steps': 0, 'tail_no_release': 27, 'damp_steps': 0, 'damp_no_data': 0, 'damp_at_limit': 0, 'damp_clips': 0, 'damp_infeasible': 0, 'damp_i_at_max': 0, 'anti_windup_on': True, 'tail_on': True, 'tail_steps_window': 12, 'tail_ki': 0.03, 'first_tail': None, 'damp_on': True, 'kv': 0.5, 'd_lim_mm': 0.08, 'first_damp': None, 'released': False, 'max_abs_d_mm': 0.0, 'final_i_mm': 0.0, 'final_d_mm': 0.0, 'hold_retreat_on': True, 'budget_mm': 0.2, 'windows': [], 'hold_retreat_total_mm': 0, 'max_step_sent_mm': 1.792351, 'n_step_over': 0}
+   attempt 15: hand first ahead of the previous reference (decel) after step None, first change at step None, first guard hold at step None (None steps to update before it), first crossing after step None; pull-back at the first hold — mm, at the crossing — mm, at the end 0.000 mm (open loop)
+      active 157, held 0, rate 156, at 1 mm 0, at 0 157, speed 0, bound 0, infeasible 0, reversals 0, max backstep 0.0 mm, max command step 1.793 mm; exact check: sent past goal 0 (max -3.32e-08 m), corrected 4
+      recorded V7.4: {'enabled': True, 'ki': 0.1, 'rate_mm': 0.05, 'max_mm': 1.0, 'final_a_mm': 0.0, 'max_a_mm': 0.0, 'first_update': None, 'max_backstep_mm': 0.0, 'steps': 208, 'active': 157, 'held_frozen': 0, 'rate_clips': 155, 'sat_max': 0, 'sat_zero': 157, 'bound_clips': 0, 'speed_clips': 0, 'infeasible': 0, 'reversals': 0, 'hold_windows': 0, 'hold_retreat': 0, 'hold_no_speed': 0, 'hold_no_data': 0, 'aw_steps': 0, 'aw_cut': 0, 'aw_zero': 0, 'tail_steps': 0, 'tail_no_release': 20, 'damp_steps': 0, 'damp_no_data': 0, 'damp_at_limit': 0, 'damp_clips': 0, 'damp_infeasible': 0, 'damp_i_at_max': 0, 'anti_windup_on': True, 'tail_on': True, 'tail_steps_window': 12, 'tail_ki': 0.03, 'first_tail': None, 'damp_on': True, 'kv': 0.5, 'd_lim_mm': 0.08, 'first_damp': None, 'released': False, 'max_abs_d_mm': 0.0, 'final_i_mm': 0.0, 'final_d_mm': 0.0, 'hold_retreat_on': True, 'budget_mm': 0.2, 'windows': [], 'hold_retreat_total_mm': 0, 'max_step_sent_mm': 1.792185, 'n_step_over': 0}
+   attempt 16: hand first ahead of the previous reference (decel) after step 211, first change at step 212, first guard hold at step 218 (6 steps to update before it), first crossing after step 223; pull-back at the first hold 0.231 mm, at the crossing 0.231 mm, at the end 0.175 mm (open loop)
+      active 175, held 11, rate 147, at 1 mm 0, at 0 136, speed 0, bound 0, infeasible 0, reversals 2, max backstep 0.0362 mm, max command step 1.798 mm; exact check: sent past goal 0 (max -5.06e-08 m), corrected 10
+      recorded V7.4: {'enabled': True, 'ki': 0.1, 'rate_mm': 0.05, 'max_mm': 1.0, 'final_a_mm': 0.0304, 'max_a_mm': 0.4506, 'first_update': 212, 'max_backstep_mm': 0.05, 'steps': 286, 'active': 174, 'held_frozen': 12, 'rate_clips': 110, 'sat_max': 0, 'sat_zero': 111, 'bound_clips': 0, 'speed_clips': 0, 'infeasible': 0, 'reversals': 14, 'hold_windows': 1, 'hold_retreat': 5, 'hold_no_speed': 0, 'hold_no_data': 0, 'aw_steps': 57, 'aw_cut': 10, 'aw_zero': 4, 'tail_steps': 37, 'tail_no_release': 0, 'damp_steps': 57, 'damp_no_data': 0, 'damp_at_limit': 0, 'damp_clips': 25, 'damp_infeasible': 0, 'damp_i_at_max': 0, 'anti_windup_on': True, 'tail_on': True, 'tail_steps_window': 12, 'tail_ki': 0.03, 'first_tail': 250, 'damp_on': True, 'kv': 0.5, 'd_lim_mm': 0.08, 'first_damp': 230, 'released': True, 'max_abs_d_mm': 0.0735, 'final_i_mm': 0.0242, 'final_d_mm': 0.0062, 'hold_retreat_on': True, 'budget_mm': 0.2, 'windows': [{'start': 218, 'steps': 12, 'a_entry_mm': 0.1308, 'a_exit_mm': 0.3308, 'retreat_mm': 0.2}], 'hold_retreat_total_mm': 0.2, 'max_step_sent_mm': 1.798122, 'n_step_over': 0}
+   attempt 17: hand first ahead of the previous reference (decel) after step None, first change at step None, first guard hold at step None (None steps to update before it), first crossing after step None; pull-back at the first hold — mm, at the crossing — mm, at the end 0.000 mm (open loop)
+      active 374, held 0, rate 373, at 1 mm 0, at 0 374, speed 0, bound 0, infeasible 0, reversals 0, max backstep 0.0 mm, max command step 1.529 mm; exact check: sent past goal 0 (max -7.16e-09 m), corrected 126
+      recorded V7.4: {'enabled': True, 'ki': 0.1, 'rate_mm': 0.05, 'max_mm': 1.0, 'final_a_mm': 0.0, 'max_a_mm': 0.0, 'first_update': None, 'max_backstep_mm': 0.0, 'steps': 400, 'active': 374, 'held_frozen': 0, 'rate_clips': 372, 'sat_max': 0, 'sat_zero': 374, 'bound_clips': 0, 'speed_clips': 0, 'infeasible': 0, 'reversals': 0, 'hold_windows': 0, 'hold_retreat': 0, 'hold_no_speed': 0, 'hold_no_data': 0, 'aw_steps': 0, 'aw_cut': 0, 'aw_zero': 0, 'tail_steps': 0, 'tail_no_release': 259, 'damp_steps': 0, 'damp_no_data': 0, 'damp_at_limit': 0, 'damp_clips': 0, 'damp_infeasible': 0, 'damp_i_at_max': 0, 'anti_windup_on': True, 'tail_on': True, 'tail_steps_window': 12, 'tail_ki': 0.03, 'first_tail': None, 'damp_on': True, 'kv': 0.5, 'd_lim_mm': 0.08, 'first_damp': None, 'released': False, 'max_abs_d_mm': 0.0, 'final_i_mm': 0.0, 'final_d_mm': 0.0, 'hold_retreat_on': True, 'budget_mm': 0.2, 'windows': [], 'hold_retreat_total_mm': 0, 'max_step_sent_mm': 1.529406, 'n_step_over': 0}
+   attempt 18: hand first ahead of the previous reference (decel) after step None, first change at step None, first guard hold at step None (None steps to update before it), first crossing after step None; pull-back at the first hold — mm, at the crossing — mm, at the end 0.000 mm (open loop)
+      active 169, held 0, rate 168, at 1 mm 0, at 0 169, speed 0, bound 0, infeasible 0, reversals 0, max backstep 0.0 mm, max command step 1.799 mm; exact check: sent past goal 0 (max -1.77e-08 m), corrected 14
+      recorded V7.4: {'enabled': True, 'ki': 0.1, 'rate_mm': 0.05, 'max_mm': 1.0, 'final_a_mm': 0.0, 'max_a_mm': 0.0, 'first_update': None, 'max_backstep_mm': 0.0, 'steps': 216, 'active': 169, 'held_frozen': 0, 'rate_clips': 168, 'sat_max': 0, 'sat_zero': 169, 'bound_clips': 0, 'speed_clips': 0, 'infeasible': 0, 'reversals': 0, 'hold_windows': 0, 'hold_retreat': 0, 'hold_no_speed': 0, 'hold_no_data': 0, 'aw_steps': 0, 'aw_cut': 0, 'aw_zero': 0, 'tail_steps': 0, 'tail_no_release': 32, 'damp_steps': 0, 'damp_no_data': 0, 'damp_at_limit': 0, 'damp_clips': 0, 'damp_infeasible': 0, 'damp_i_at_max': 0, 'anti_windup_on': True, 'tail_on': True, 'tail_steps_window': 12, 'tail_ki': 0.03, 'first_tail': None, 'damp_on': True, 'kv': 0.5, 'd_lim_mm': 0.08, 'first_damp': None, 'released': False, 'max_abs_d_mm': 0.0, 'final_i_mm': 0.0, 'final_d_mm': 0.0, 'hold_retreat_on': True, 'budget_mm': 0.2, 'windows': [], 'hold_retreat_total_mm': 0, 'max_step_sent_mm': 1.799637, 'n_step_over': 0}
+   attempt 19: hand first ahead of the previous reference (decel) after step None, first change at step None, first guard hold at step None (None steps to update before it), first crossing after step None; pull-back at the first hold — mm, at the crossing — mm, at the end 0.000 mm (open loop)
+      active 152, held 0, rate 151, at 1 mm 0, at 0 152, speed 0, bound 0, infeasible 0, reversals 0, max backstep 0.0 mm, max command step 1.794 mm; exact check: sent past goal 0 (max -1.44e-07 m), corrected 4
+      recorded V7.4: {'enabled': True, 'ki': 0.1, 'rate_mm': 0.05, 'max_mm': 1.0, 'final_a_mm': 0.0, 'max_a_mm': 0.0, 'first_update': None, 'max_backstep_mm': 0.0, 'steps': 226, 'active': 152, 'held_frozen': 0, 'rate_clips': 150, 'sat_max': 0, 'sat_zero': 152, 'bound_clips': 0, 'speed_clips': 0, 'infeasible': 0, 'reversals': 0, 'hold_windows': 0, 'hold_retreat': 0, 'hold_no_speed': 0, 'hold_no_data': 0, 'aw_steps': 0, 'aw_cut': 0, 'aw_zero': 0, 'tail_steps': 0, 'tail_no_release': 15, 'damp_steps': 0, 'damp_no_data': 0, 'damp_at_limit': 0, 'damp_clips': 0, 'damp_infeasible': 0, 'damp_i_at_max': 0, 'anti_windup_on': True, 'tail_on': True, 'tail_steps_window': 12, 'tail_ki': 0.03, 'first_tail': None, 'damp_on': True, 'kv': 0.5, 'd_lim_mm': 0.08, 'first_damp': None, 'released': False, 'max_abs_d_mm': 0.0, 'final_i_mm': 0.0, 'final_d_mm': 0.0, 'hold_retreat_on': True, 'budget_mm': 0.2, 'windows': [], 'hold_retreat_total_mm': 0, 'max_step_sent_mm': 1.794171, 'n_step_over': 0}
+   attempt 20: hand first ahead of the previous reference (decel) after step None, first change at step None, first guard hold at step None (None steps to update before it), first crossing after step None; pull-back at the first hold — mm, at the crossing — mm, at the end 0.000 mm (open loop)
+      active 165, held 0, rate 164, at 1 mm 0, at 0 165, speed 0, bound 0, infeasible 0, reversals 0, max backstep 0.0 mm, max command step 1.792 mm; exact check: sent past goal 0 (max -6.45e-09 m), corrected 12
+      recorded V7.4: {'enabled': True, 'ki': 0.1, 'rate_mm': 0.05, 'max_mm': 1.0, 'final_a_mm': 0.0, 'max_a_mm': 0.0, 'first_update': None, 'max_backstep_mm': 0.0, 'steps': 293, 'active': 165, 'held_frozen': 0, 'rate_clips': 163, 'sat_max': 0, 'sat_zero': 165, 'bound_clips': 0, 'speed_clips': 0, 'infeasible': 0, 'reversals': 0, 'hold_windows': 0, 'hold_retreat': 0, 'hold_no_speed': 0, 'hold_no_data': 0, 'aw_steps': 0, 'aw_cut': 0, 'aw_zero': 0, 'tail_steps': 0, 'tail_no_release': 28, 'damp_steps': 0, 'damp_no_data': 0, 'damp_at_limit': 0, 'damp_clips': 0, 'damp_infeasible': 0, 'damp_i_at_max': 0, 'anti_windup_on': True, 'tail_on': True, 'tail_steps_window': 12, 'tail_ki': 0.03, 'first_tail': None, 'damp_on': True, 'kv': 0.5, 'd_lim_mm': 0.08, 'first_damp': None, 'released': False, 'max_abs_d_mm': 0.0, 'final_i_mm': 0.0, 'final_d_mm': 0.0, 'hold_retreat_on': True, 'budget_mm': 0.2, 'windows': [], 'hold_retreat_total_mm': 0, 'max_step_sent_mm': 1.791757, 'n_step_over': 0}
+
+V7.5-B (Ki 0.10, hold freeze kept) vs V7.4 (Ki 0.20), same causal open-loop replay on the logged hands
+
+carry summary (handoff 2.4.17 table): max hand past goal, end-10 along median / range, lowest after the peak, last step, a max (mm)
+   V7.8-C2 attempt 1: max 0.0992, median +0.0311, range 0.173, lowest after peak +0.099, last post-step +0.012, a max 0.3678
+      decision window (mm/step): v_h [0.016472, 0.015523, 0.013428] (along_log, along_log, along_log), same-step da [-0.000162, 0.001751, 0.00158]
+   V7.8-C2 attempt 2: max -0.8992, median -1.5048, range 0.197, lowest after peak -1.588, last post-step -0.016, a max 0.0
+      decision window (mm/step): v_h [-0.01983, -0.019036, -0.01609] (post diff, post diff, post diff), same-step da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 3: max -0.0609, median -0.5567, range 0.184, lowest after peak -0.632, last post-step -0.013, a max 0.0562
+      decision window (mm/step): v_h [-0.017104, -0.019009, -0.01522] (along_log, along_log, along_log), same-step da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 4: max 0.4437, median +0.3053, range 0.186, lowest after peak -0.830, last post-step +0.007, a max 0.4909
+      decision window (mm/step): v_h [0.01732, 0.014278, 0.010533] (along_log, along_log, along_log), same-step da [0.008541, 0.008871, 0.008835]
+   V7.8-C2 attempt 5: max -2.6806, median -2.7351, range 0.113, lowest after peak -2.801, last post-step -0.016, a max 0.0
+      decision window (mm/step): v_h [-0.013858, -0.015721, -0.014356] (post diff, post diff, post diff), same-step da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 6: max -1.7628, median -2.0699, range 0.175, lowest after peak -2.147, last post-step -0.015, a max 0.0
+      decision window (mm/step): v_h [-0.018841, -0.017293, -0.016015] (post diff, post diff, post diff), same-step da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 7: max 0.4219, median +0.3629, range 0.117, lowest after peak +0.293, last post-step -0.018, a max 0.9302
+      decision window (mm/step): v_h [-0.01357, -0.014711, -0.017289] (along_log, along_log, along_log), same-step da [0.007848, 0.007524, 0.005978]
+   V7.8-C2 attempt 8: max -0.6224, median -1.2665, range 0.184, lowest after peak -1.340, last post-step -0.013, a max 0.0
+      decision window (mm/step): v_h [-0.019288, -0.017075, -0.012964] (post diff, post diff, post diff), same-step da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 9: max -2.5666, median -2.5733, range 0.028, lowest after peak -2.595, last post-step -0.008, a max 0.0
+      decision window (mm/step): v_h [-0.003186, -0.004897, -0.008047] (post diff, post diff, post diff), same-step da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 10: max -0.6788, median -1.0823, range 0.188, lowest after peak -1.162, last post-step -0.017, a max 0.0
+      decision window (mm/step): v_h [-0.02007, -0.017864, -0.014336] (post diff, post diff, post diff), same-step da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 11: max -0.6155, median -1.3568, range 0.176, lowest after peak -1.423, last post-step -0.012, a max 0.0
+      decision window (mm/step): v_h [-0.016578, -0.014779, -0.012637] (post diff, post diff, post diff), same-step da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 12: max -0.3193, median -1.1089, range 0.178, lowest after peak -1.178, last post-step -0.012, a max 0.0
+      decision window (mm/step): v_h [-0.016851, -0.015853, -0.013916] (post diff, post diff, post diff), same-step da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 13: max 0.2596, median +0.2099, range 0.027, lowest after peak -0.365, last post-step -0.008, a max 0.5536
+      decision window (mm/step): v_h [-0.004529, -0.005074, -0.008027] (along_log, along_log, along_log), same-step da [0.004239, 0.005225, 0.003425]
+   V7.8-C2 attempt 14: max -1.0897, median -1.6078, range 0.161, lowest after peak -1.672, last post-step -0.011, a max 0.0
+      decision window (mm/step): v_h [-0.015565, -0.015565, -0.011906] (post diff, post diff, post diff), same-step da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 15: max -1.1402, median -1.2980, range 0.148, lowest after peak -1.369, last post-step -0.019, a max 0.0
+      decision window (mm/step): v_h [-0.011385, -0.019281, -0.01006] (post diff, post diff, post diff), same-step da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 16: max 0.1802, median +0.1079, range 0.197, lowest after peak +0.180, last post-step +0.013, a max 0.4506
+      decision window (mm/step): v_h [0.019092, 0.017174, 0.012416] (along_log, along_log, along_log), same-step da [0.002238, 0.003703, 0.002655]
+   V7.8-C2 attempt 17: max -3.1028, median -3.3712, range 0.005, lowest after peak -3.497, last post-step +0.000, a max 0.0
+      decision window unavailable (not settled or incomplete)
+   V7.8-C2 attempt 18: max -1.0743, median -1.8626, range 0.190, lowest after peak -1.935, last post-step -0.013, a max 0.0
+      decision window (mm/step): v_h [-0.017601, -0.018248, -0.013151] (post diff, post diff, post diff), same-step da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 19: max -1.9969, median -2.0389, range 0.096, lowest after peak -2.097, last post-step -0.014, a max 0.0
+      decision window (mm/step): v_h [-0.011799, -0.012747, -0.013988] (post diff, post diff, post diff), same-step da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 20: max -1.7111, median -2.3511, range 0.171, lowest after peak -2.418, last post-step -0.013, a max 0.0
+      decision window (mm/step): v_h [-0.017615, -0.013645, -0.0129] (post diff, post diff, post diff), same-step da [0.0, 0.0, 0.0]
+
+V7.7-C (handoff 2.4.26): B / C1 / C2 changeover replayed on the recorded carry, nominal arrival -> recorded changeover (C1 |v_h| <= 0.020, C2 also |da| <= 0.010 mm/step, 3 in a row; "not in data" = would still wait at the recorded end)
+   V7.8-C2 attempt 1: arrival 209, recorded changeover 231; first B 211, C1 231, C2 231; last 3 v_h [0.016472, 0.015523, 0.013428], da [-0.000162, 0.001751, 0.00158]; along_log v_h vs sm_log difference max 0.0086 mm
+   V7.8-C2 attempt 2: arrival 184, recorded changeover 205; first B 186, C1 205, C2 205; last 3 v_h [-0.019641, -0.019641, -0.011706], da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 3: arrival 214, recorded changeover 220; first B 216, C1 220, C2 220; last 3 v_h [-0.017104, -0.019009, -0.01522], da [0.0, 0.0, 0.0]; along_log v_h vs sm_log difference max 0.0072 mm
+   V7.8-C2 attempt 4: arrival 189, recorded changeover 213; first B 191, C1 213, C2 213; last 3 v_h [0.01732, 0.014278, 0.010533], da [0.008541, 0.008871, 0.008835]; along_log v_h vs sm_log difference max 0.0070 mm
+   V7.8-C2 attempt 5: arrival 227, recorded changeover 229; first B 229, C1 229, C2 229; last 3 v_h [-0.012364, -0.017344, -0.012364], da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 6: arrival 200, recorded changeover 209; first B 202, C1 206, C2 206; last 3 v_h [-0.018841, -0.018841, -0.018841], da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 7: arrival 260, recorded changeover 264; first B 262, C1 262, C2 264; last 3 v_h [-0.01357, -0.014711, -0.017289], da [0.007848, 0.007524, 0.005978]; along_log v_h vs sm_log difference max 0.0059 mm
+   V7.8-C2 attempt 8: arrival 315, recorded changeover 329; first B 317, C1 not in data, C2 not in data; last 3 v_h [-0.02213, -0.02213, -0.009493], da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 9: arrival 227, recorded changeover 229; first B 229, C1 229, C2 229; last 3 v_h [-0.007381, 0.0, -0.009722], da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 10: arrival 224, recorded changeover 235; first B 226, C1 234, C2 234; last 3 v_h [-0.019114, -0.019114, -0.019114], da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 11: arrival 260, recorded changeover 276; first B 262, C1 274, C2 274; last 3 v_h [-0.019705, -0.019705, -0.009853], da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 12: arrival 271, recorded changeover 287; first B 273, C1 285, C2 285; last 3 v_h [-0.019371, -0.009982, -0.009982], da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 13: arrival 306, recorded changeover 308; first B 308, C1 308, C2 308; last 3 v_h [-0.004529, -0.005074, -0.008027], da [0.004239, 0.005225, 0.003425]; along_log v_h vs sm_log difference max 0.0045 mm
+   V7.8-C2 attempt 14: arrival 249, recorded changeover 263; first B 251, C1 261, C2 261; last 3 v_h [-0.009728, -0.019457, -0.009728], da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 15: arrival 201, recorded changeover 208; first B 203, C1 208, C2 208; last 3 v_h [-0.014035, -0.009096, -0.014035], da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 16: arrival 262, recorded changeover 286; first B 264, C1 286, C2 286; last 3 v_h [0.019092, 0.017174, 0.012416], da [0.002238, 0.003703, 0.002655]; along_log v_h vs sm_log difference max 0.0076 mm
+   V7.8-C2 attempt 18: arrival 197, recorded changeover 216; first B 199, C1 215, C2 215; last 3 v_h [-0.011548, -0.019712, -0.019712], da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 19: arrival 224, recorded changeover 226; first B 226, C1 226, C2 226; last 3 v_h [-0.009481, -0.009481, -0.015685], da [0.0, 0.0, 0.0]
+   V7.8-C2 attempt 20: arrival 278, recorded changeover 293; first B 280, C1 290, C2 290; last 3 v_h [-0.019847, -0.009923, -0.019847], da [0.0, 0.0, 0.0]
+
+V7.8 (handoff 2.4.29): tail gain 0.03 for R <= 12, on V7.7-B / V7.7-C2 files (along_log replay; open loop, hands fixed: checks the arithmetic, the R count and the first tail step, not the convergence)
+
+V7.7-A base table (handoff 2.4.21; V7.6 files) and open-loop replay of the damping on the logged hands
+
+V7.7-B anti-windup, open loop on the recorded errors of V7.7-A files (along_log; arithmetic and timing only)
+
+hold rule (V7.5-A / V7.6), each guard hold window recomputed from the recorded state of the main file (arithmetic and timing only; on a Ki 0.20 hold-frozen file = V7.5-A, on a Ki 0.10 one = V7.6)
+   attempt 1: hold at carry steps 170-179 (10 steps), a_entry 0.096 mm (the recorded run kept it), first step x -0.477 v +0.140 p 0.084 w 1.000 mm; first positive request at step 170 (tracking error e 0.301807 mm); a at the end 0.296 mm (cap 0.296)
+   attempt 1 recorded V7.5-A windows: [{'start': 170, 'steps': 10, 'a_entry_mm': 0.0963, 'a_exit_mm': 0.2963, 'retreat_mm': 0.2}]
+   attempt 2 recorded V7.5-A windows: []
+   attempt 3: hold at carry steps 189-192 (4 steps), a_entry 0.003 mm (the recorded run kept it), first step x -0.205 v +0.050 p 0.000 w 1.000 mm; first positive request at step 190 (tracking error e 0.077962 mm); a at the end 0.050 mm (cap 0.203)
+   attempt 3 recorded V7.5-A windows: [{'start': 189, 'steps': 4, 'a_entry_mm': 0.0034, 'a_exit_mm': 0.0316, 'retreat_mm': 0.0282}]
+   attempt 4: hold at carry steps 143-155 (13 steps), a_entry 0.069 mm (the recorded run kept it), first step x -0.888 v +0.241 p 0.075 w 1.000 mm; first positive request at step 143 (tracking error e 0.410905 mm); a at the end 0.269 mm (cap 0.269)
+   attempt 4 recorded V7.5-A windows: [{'start': 143, 'steps': 13, 'a_entry_mm': 0.0695, 'a_exit_mm': 0.2695, 'retreat_mm': 0.2}]
+   attempt 5 recorded V7.5-A windows: []
+   attempt 6 recorded V7.5-A windows: []
+   attempt 7: hold at carry steps 190-201 (12 steps), a_entry 0.292 mm (the recorded run kept it), first step x -0.949 v +0.247 p 0.040 w 1.000 mm; first positive request at step 190 (tracking error e 0.775914 mm); a at the end 0.492 mm (cap 0.492)
+   attempt 7: hold at carry steps 232-253 (22 steps), a_entry 0.628 mm (the recorded run kept it), first step x -0.139 v +0.043 p 0.035 w 1.000 mm; first positive request at step 232 (tracking error e -0.140128 mm); a at the end 0.828 mm (cap 0.828)
+   attempt 7 recorded V7.5-A windows: [{'start': 190, 'steps': 12, 'a_entry_mm': 0.2917, 'a_exit_mm': 0.4917, 'retreat_mm': 0.2}, {'start': 232, 'steps': 22, 'a_entry_mm': 0.6282, 'a_exit_mm': 0.8282, 'retreat_mm': 0.2}]
+   attempt 8 recorded V7.5-A windows: []
+   attempt 9 recorded V7.5-A windows: []
+   attempt 10 recorded V7.5-A windows: []
+   attempt 11 recorded V7.5-A windows: []
+   attempt 12 recorded V7.5-A windows: []
+   attempt 13: hold at carry steps 245-256 (12 steps), a_entry 0.121 mm (the recorded run kept it), first step x -0.700 v +0.189 p 0.054 w 1.000 mm; first positive request at step 245 (tracking error e 0.430793 mm); a at the end 0.321 mm (cap 0.321)
+   attempt 13: hold at carry steps 287-303 (17 steps), a_entry 0.329 mm (the recorded run kept it), first step x -0.130 v +0.036 p 0.015 w 1.000 mm; first positive request at step 287 (tracking error e -0.128203 mm); a at the end 0.529 mm (cap 0.529)
+   attempt 13 recorded V7.5-A windows: [{'start': 245, 'steps': 12, 'a_entry_mm': 0.121, 'a_exit_mm': 0.321, 'retreat_mm': 0.2}, {'start': 287, 'steps': 17, 'a_entry_mm': 0.3289, 'a_exit_mm': 0.5289, 'retreat_mm': 0.2}]
+   attempt 14 recorded V7.5-A windows: []
+   attempt 15 recorded V7.5-A windows: []
+   attempt 16: hold at carry steps 218-229 (12 steps), a_entry 0.131 mm (the recorded run kept it), first step x -0.718 v +0.180 p 0.002 w 1.000 mm; first positive request at step 218 (tracking error e 0.411958 mm); a at the end 0.331 mm (cap 0.331)
+   attempt 16 recorded V7.5-A windows: [{'start': 218, 'steps': 12, 'a_entry_mm': 0.1308, 'a_exit_mm': 0.3308, 'retreat_mm': 0.2}]
+   attempt 17 recorded V7.5-A windows: []
+   attempt 18 recorded V7.5-A windows: []
+   attempt 19 recorded V7.5-A windows: []
+   attempt 20 recorded V7.5-A windows: []
+
+phases 6-8 (place, release, retreat): cups from the place start (post-step log; phase, step in phase)
+   attempt 1 blue: max 10.48 mm at [8, 55], first > 1 mm at [6, 7], largest one-step jump 1.67 mm at [7, 5], net per phase {'6': 3.185, '7': 7.23, '8': 0.486}
+   attempt 1 pink: max 5.41 mm at [8, 3], first > 1 mm at [6, 47], largest one-step jump 0.90 mm at [6, 46], net per phase {'6': 3.262, '7': 1.944, '8': 0.125}
+      around the blue jump: hand z above blue 68.6 -> 68.5 mm, width 79.8 -> 80.0 mm, blue z 1056.5 -> 1056.5 mm, hand xy to blue 4.91 mm
+      cups xy at phase ends {'5': 2.477, '6': 2.538, '7': 2.773, '8': 3.131}, width at phase ends {'5': 52.009, '6': 52.022, '7': 79.999, '8': 80.0}
+   attempt 2 blue: max 11.60 mm at [7, 6], first > 1 mm at [6, 8], largest one-step jump 1.96 mm at [7, 3], net per phase {'6': 3.65, '7': 8.563, '8': 0.921}
+   attempt 2 pink: max 5.39 mm at [7, 1], first > 1 mm at [6, 46], largest one-step jump 1.02 mm at [6, 47], net per phase {'6': 4.621, '7': 0.682, '8': 0.014}
+      around the blue jump: hand z above blue 67.8 -> 69.5 mm, width 67.6 -> 74.4 mm, blue z 1058.1 -> 1056.5 mm, hand xy to blue 3.11 mm
+      cups xy at phase ends {'5': 2.879, '6': 2.758, '7': 6.22, '8': 5.316}, width at phase ends {'5': 52.47, '6': 52.464, '7': 79.999, '8': 80.0}
+   attempt 3 blue: max 11.51 mm at [8, 2], first > 1 mm at [6, 7], largest one-step jump 3.09 mm at [7, 4], net per phase {'6': 3.045, '7': 6.944, '8': 1.69}
+   attempt 3 pink: max 6.54 mm at [6, 50], first > 1 mm at [6, 46], largest one-step jump 1.58 mm at [6, 50], net per phase {'6': 6.535, '7': 0.872, '8': 0.017}
+      around the blue jump: hand z above blue 68.4 -> 68.8 mm, width 74.2 -> 79.7 mm, blue z 1056.5 -> 1055.9 mm, hand xy to blue 4.94 mm
+      cups xy at phase ends {'5': 2.493, '6': 5.389, '7': 3.355, '8': 4.611}, width at phase ends {'5': 51.617, '6': 51.686, '7': 80.0, '8': 80.0}
+   attempt 4 blue: max 18.95 mm at [8, 4], first > 1 mm at [6, 7], largest one-step jump 4.04 mm at [7, 4], net per phase {'6': 4.588, '7': 9.517, '8': 2.332}
+   attempt 4 pink: max 5.63 mm at [8, 1], first > 1 mm at [6, 46], largest one-step jump 1.97 mm at [6, 46], net per phase {'6': 2.73, '7': 2.117, '8': 0.489}
+      around the blue jump: hand z above blue 70.3 -> 71.7 mm, width 74.2 -> 79.7 mm, blue z 1056.7 -> 1055.3 mm, hand xy to blue 4.88 mm
+      cups xy at phase ends {'5': 2.47, '6': 0.551, '7': 6.922, '8': 8.623}, width at phase ends {'5': 52.521, '6': 51.737, '7': 79.999, '8': 80.0}
+   attempt 5 blue: max 22.33 mm at [8, 6], first > 1 mm at [6, 8], largest one-step jump 3.72 mm at [8, 3], net per phase {'6': 4.725, '7': 5.459, '8': 9.021}
+   attempt 5 pink: max 7.13 mm at [8, 2], first > 1 mm at [6, 44], largest one-step jump 1.44 mm at [8, 3], net per phase {'6': 0.749, '7': 4.494, '8': 0.108}
+      around the blue jump: hand z above blue 71.7 -> 71.7 mm, width 80.0 -> 80.0 mm, blue z 1056.2 -> 1056.0 mm, hand xy to blue 12.78 mm
+      cups xy at phase ends {'5': 3.742, '6': 3.095, '7': 3.728, '8': 12.536}, width at phase ends {'5': 51.246, '6': 52.666, '7': 80.0, '8': 80.0}
+   attempt 6 blue: max 18.37 mm at [8, 15], first > 1 mm at [6, 7], largest one-step jump 2.25 mm at [8, 15], net per phase {'6': 3.579, '7': 5.159, '8': 7.312}
+   attempt 6 pink: max 5.41 mm at [8, 32], first > 1 mm at [6, 46], largest one-step jump 1.31 mm at [8, 2], net per phase {'6': 1.326, '7': 1.394, '8': 2.611}
+      around the blue jump: hand z above blue 69.6 -> 70.4 mm, width 80.0 -> 80.0 mm, blue z 1056.0 -> 1055.7 mm, hand xy to blue 18.22 mm
+      cups xy at phase ends {'5': 3.112, '6': 1.569, '7': 5.141, '8': 9.52}, width at phase ends {'5': 52.439, '6': 52.435, '7': 79.999, '8': 80.0}
+   attempt 7 blue: max 9.47 mm at [8, 9], first > 1 mm at [6, 7], largest one-step jump 1.53 mm at [6, 48], net per phase {'6': 3.589, '7': 3.873, '8': 2.216}
+   attempt 7 pink: max 5.38 mm at [8, 3], first > 1 mm at [6, 48], largest one-step jump 1.03 mm at [7, 1], net per phase {'6': 4.085, '7': 1.207, '8': 0.038}
+      around the blue jump: hand z above blue 66.8 -> 67.0 mm, width 52.5 -> 52.7 mm, blue z 1056.1 -> 1056.3 mm, hand xy to blue 1.44 mm
+      cups xy at phase ends {'5': 2.414, '6': 2.65, '7': 0.23, '8': 2.189}, width at phase ends {'5': 52.932, '6': 52.765, '7': 80.0, '8': 80.0}
+   attempt 8 blue: max 10.55 mm at [8, 9], first > 1 mm at [6, 7], largest one-step jump 1.38 mm at [7, 3], net per phase {'6': 2.565, '7': 5.195, '8': 3.14}
+   attempt 8 pink: max 5.40 mm at [8, 5], first > 1 mm at [6, 47], largest one-step jump 0.96 mm at [6, 47], net per phase {'6': 2.888, '7': 2.47, '8': 0.021}
+      around the blue jump: hand z above blue 67.6 -> 68.5 mm, width 67.6 -> 74.4 mm, blue z 1057.3 -> 1056.5 mm, hand xy to blue 2.48 mm
+      cups xy at phase ends {'5': 2.796, '6': 1.723, '7': 2.84, '8': 5.427}, width at phase ends {'5': 52.54, '6': 52.544, '7': 80.0, '8': 80.0}
+   attempt 9 blue: max 14.92 mm at [8, 3], first > 1 mm at [6, 8], largest one-step jump 2.40 mm at [6, 47], net per phase {'6': 5.168, '7': 9.763, '8': 1.352}
+   attempt 9 pink: max 5.36 mm at [8, 3], first > 1 mm at [6, 45], largest one-step jump 1.57 mm at [6, 45], net per phase {'6': 3.357, '7': 1.279, '8': 0.692}
+      around the blue jump: hand z above blue 67.0 -> 67.0 mm, width 53.1 -> 52.9 mm, blue z 1055.6 -> 1056.3 mm, hand xy to blue 1.34 mm
+      cups xy at phase ends {'5': 3.544, '6': 2.154, '7': 9.687, '8': 7.673}, width at phase ends {'5': 53.085, '6': 53.081, '7': 79.999, '8': 80.0}
+   attempt 10 blue: max 10.79 mm at [7, 7], first > 1 mm at [6, 8], largest one-step jump 1.93 mm at [7, 1], net per phase {'6': 2.995, '7': 8.323, '8': 0.192}
+   attempt 10 pink: max 5.35 mm at [7, 2], first > 1 mm at [6, 45], largest one-step jump 1.09 mm at [6, 45], net per phase {'6': 3.963, '7': 1.38, '8': 0.038}
+      cups xy at phase ends {'5': 2.716, '6': 3.026, '7': 4.454, '8': 4.31}, width at phase ends {'5': 51.588, '6': 51.688, '7': 79.999, '8': 80.0}
+   attempt 11 blue: max 18.28 mm at [8, 10], first > 1 mm at [6, 8], largest one-step jump 2.31 mm at [8, 8], net per phase {'6': 3.67, '7': 3.632, '8': 10.714}
+   attempt 11 pink: max 5.40 mm at [8, 9], first > 1 mm at [6, 45], largest one-step jump 1.65 mm at [6, 46], net per phase {'6': 0.707, '7': 1.528, '8': 3.128}
+      around the blue jump: hand z above blue 69.3 -> 69.3 mm, width 80.0 -> 80.0 mm, blue z 1056.2 -> 1056.0 mm, hand xy to blue 12.79 mm
+      cups xy at phase ends {'5': 2.827, '6': 1.183, '7': 3.289, '8': 10.816}, width at phase ends {'5': 52.899, '6': 52.78, '7': 79.999, '8': 80.0}
+   attempt 12 blue: max 22.39 mm at [8, 8], first > 1 mm at [6, 8], largest one-step jump 2.51 mm at [6, 47], net per phase {'6': 3.233, '7': 8.129, '8': 9.83}
+   attempt 12 pink: max 6.73 mm at [8, 5], first > 1 mm at [6, 44], largest one-step jump 2.67 mm at [6, 45], net per phase {'6': 1.113, '7': 1.003, '8': 3.369}
+      around the blue jump: hand z above blue 68.3 -> 68.3 mm, width 52.8 -> 52.8 mm, blue z 1056.8 -> 1057.4 mm, hand xy to blue 1.68 mm
+      cups xy at phase ends {'5': 2.736, '6': 0.721, '7': 7.864, '8': 14.36}, width at phase ends {'5': 52.0, '6': 52.386, '7': 80.0, '8': 80.0}
+   attempt 13 blue: max 10.39 mm at [8, 13], first > 1 mm at [6, 7], largest one-step jump 1.56 mm at [7, 1], net per phase {'6': 2.834, '7': 7.33, '8': 0.521}
+   attempt 13 pink: max 5.43 mm at [7, 2], first > 1 mm at [6, 48], largest one-step jump 0.96 mm at [6, 48], net per phase {'6': 3.795, '7': 1.55, '8': 0.022}
+      cups xy at phase ends {'5': 2.247, '6': 2.389, '7': 3.779, '8': 4.223}, width at phase ends {'5': 51.891, '6': 52.397, '7': 80.0, '8': 80.0}
+   attempt 14 blue: max 10.14 mm at [8, 45], first > 1 mm at [6, 8], largest one-step jump 1.88 mm at [7, 4], net per phase {'6': 3.653, '7': 6.19, '8': 0.927}
+   attempt 14 pink: max 5.41 mm at [7, 6], first > 1 mm at [6, 46], largest one-step jump 1.25 mm at [6, 49], net per phase {'6': 5.349, '7': 0.031, '8': 0.051}
+      around the blue jump: hand z above blue 68.1 -> 68.1 mm, width 74.7 -> 79.9 mm, blue z 1056.5 -> 1056.4 mm, hand xy to blue 5.06 mm
+      cups xy at phase ends {'5': 2.927, '6': 3.492, '7': 2.828, '8': 3.799}, width at phase ends {'5': 53.066, '6': 52.967, '7': 79.999, '8': 80.0}
+   attempt 15 blue: max 15.39 mm at [8, 3], first > 1 mm at [6, 1], largest one-step jump 2.81 mm at [6, 49], net per phase {'6': 4.417, '7': 5.645, '8': 5.429}
+   attempt 15 pink: max 5.44 mm at [8, 3], first > 1 mm at [6, 45], largest one-step jump 1.75 mm at [6, 45], net per phase {'6': 2.798, '7': 2.56, '8': 0.032}
+      around the blue jump: hand z above blue 67.6 -> 67.6 mm, width 51.9 -> 51.6 mm, blue z 1057.1 -> 1058.0 mm, hand xy to blue 4.49 mm
+      cups xy at phase ends {'5': 2.867, '6': 0.752, '7': 2.348, '8': 7.785}, width at phase ends {'5': 51.444, '6': 51.521, '7': 80.0, '8': 80.0}
+   attempt 16 blue: max 12.87 mm at [8, 31], first > 1 mm at [6, 8], largest one-step jump 1.30 mm at [6, 47], net per phase {'6': 2.977, '7': 5.613, '8': 4.217}
+   attempt 16 pink: max 5.42 mm at [8, 4], first > 1 mm at [6, 46], largest one-step jump 0.97 mm at [6, 46], net per phase {'6': 2.082, '7': 1.429, '8': 1.84}
+      around the blue jump: hand z above blue 66.6 -> 66.8 mm, width 52.6 -> 52.7 mm, blue z 1056.3 -> 1056.4 mm, hand xy to blue 1.31 mm
+      cups xy at phase ends {'5': 2.585, '6': 1.416, '7': 2.881, '8': 5.26}, width at phase ends {'5': 52.997, '6': 53.173, '7': 80.0, '8': 80.0}
+   attempt 17 blue: max 24.73 mm at [8, 4], first > 1 mm at [6, 8], largest one-step jump 4.54 mm at [7, 5], net per phase {'6': 5.621, '7': 13.779, '8': 7.966}
+   attempt 17 pink: max 5.41 mm at [8, 16], first > 1 mm at [6, 45], largest one-step jump 1.84 mm at [8, 3], net per phase {'6': 1.393, '7': 0.799, '8': 3.149}
+      around the blue jump: hand z above blue 73.6 -> 74.6 mm, width 79.9 -> 80.0 mm, blue z 1056.8 -> 1056.2 mm, hand xy to blue 8.26 mm
+      cups xy at phase ends {'5': 4.085, '6': 1.973, '7': 14.513, '8': 15.388}, width at phase ends {'5': 52.878, '6': 52.73, '7': 79.999, '8': 80.0}
+   attempt 18 blue: max 12.75 mm at [8, 2], first > 1 mm at [6, 8], largest one-step jump 1.86 mm at [6, 48], net per phase {'6': 4.65, '7': 5.209, '8': 2.74}
+   attempt 18 pink: max 5.39 mm at [7, 4], first > 1 mm at [6, 46], largest one-step jump 1.21 mm at [6, 46], net per phase {'6': 4.14, '7': 1.214, '8': 0.021}
+      around the blue jump: hand z above blue 67.0 -> 66.9 mm, width 52.9 -> 52.5 mm, blue z 1055.8 -> 1056.4 mm, hand xy to blue 1.54 mm
+      cups xy at phase ends {'5': 3.129, '6': 2.024, '7': 4.803, '8': 7.515}, width at phase ends {'5': 52.826, '6': 52.875, '7': 79.999, '8': 80.0}
+   attempt 19 blue: max 13.20 mm at [8, 5], first > 1 mm at [6, 8], largest one-step jump 2.91 mm at [7, 6], net per phase {'6': 3.374, '7': 8.131, '8': 1.912}
+   attempt 19 pink: max 6.98 mm at [7, 1], first > 1 mm at [6, 46], largest one-step jump 1.80 mm at [7, 1], net per phase {'6': 5.18, '7': 1.792, '8': 2.53}
+      around the blue jump: hand z above blue 70.7 -> 71.1 mm, width 80.0 -> 80.0 mm, blue z 1056.5 -> 1056.2 mm, hand xy to blue 5.61 mm
+      cups xy at phase ends {'5': 3.216, '6': 4.192, '7': 5.704, '8': 5.097}, width at phase ends {'5': 51.891, '6': 51.571, '7': 80.0, '8': 80.0}
+   attempt 20 blue: max 9.42 mm at [8, 1], first > 1 mm at [6, 8], largest one-step jump 1.22 mm at [7, 6], net per phase {'6': 2.719, '7': 5.991, '8': 0.683}
+   attempt 20 pink: max 5.39 mm at [8, 1], first > 1 mm at [6, 47], largest one-step jump 0.93 mm at [6, 47], net per phase {'6': 3.887, '7': 1.16, '8': 0.308}
+      around the blue jump: hand z above blue 68.7 -> 68.7 mm, width 80.0 -> 80.0 mm, blue z 1056.5 -> 1056.4 mm, hand xy to blue 4.66 mm
+      cups xy at phase ends {'5': 3.296, '6': 2.658, '7': 3.785, '8': 4.089}, width at phase ends {'5': 52.554, '6': 52.586, '7': 80.0, '8': 80.0}

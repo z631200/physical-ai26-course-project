@@ -1,0 +1,21 @@
+checks: {"V7.8-C2": {"header": true, "argv": true, "episodes": 5, "attach_failed": 0, "diag_episode_lines": 5, "config": {"n_action_steps": 100, "chunk_size": 100, "temporal_ensemble_coeff": null}, "changed_in_working_copy": ["config.json"]}, "V5": {"header": true, "argv": true, "episodes": 5, "attach_failed": 0, "diag_episode_lines": 5, "config": {"n_action_steps": 100, "chunk_size": 100, "temporal_ensemble_coeff": null}, "changed_in_working_copy": []}}
+pairs: [{'ep': 0, 'matched': True, 'v78': 'succeeded', 'v5': 'failed'}, {'ep': 1, 'matched': True, 'v78': 'failed', 'v5': 'failed'}, {'ep': 2, 'matched': True, 'v78': 'failed', 'v5': 'failed'}, {'ep': 3, 'matched': True, 'v78': 'failed', 'v5': 'failed'}, {'ep': 4, 'matched': True, 'v78': 'failed', 'v5': 'succeeded'}] | cells {'both': 0, 'only_v78': 1, 'only_v5': 1, 'neither': 3}
+V7.8-C2 {'n': 5, 'successes': 1, 'lifted': 4, 'A': 3, 'X': 2, 'B': 0, 'D': 3, 'Z': 2, 'R': 2, 'exclusive': {'success': 1, 'not lifted': 1, 'lifted, never aligned': 1, 'aligned, failed': 2}} wilson95 [0.036, 0.624]
+V5 {'n': 5, 'successes': 1, 'lifted': 3, 'A': 3, 'X': 3, 'B': 2, 'D': 2, 'Z': 2, 'R': 2, 'exclusive': {'success': 1, 'not lifted': 2, 'lifted, never aligned': 0, 'aligned, failed': 2}} wilson95 [0.036, 0.624]
+model    ep status    excl                    lift    A    X    B    D   D3   D7    Z    R  left  minDZal  stall0.1(dz,xy)      D_class
+V7.8-C2  0  succeeded success                 451  633    —    —  703  700  707    —    —    —    100.9  5@687 (132.1,3.2)  aligned through descent success terminal frame unavailable; open command not observed
+V7.8-C2  1  failed    aligned, failed         471  736  944    — 1104 1101 1110 1138 1142   58    128.4  19@979 (129.1,23.9)  misaligned before D misaligned before D; timeout terminal frame unavailable
+V7.8-C2  2  failed    aligned, failed         481  742  782    —  862  856  867  897  901  299    132.2  4@794 (132.2,28.7)  misaligned before D misaligned before D; timeout terminal frame unavailable
+V7.8-C2  3  failed    not lifted                —    —    —    —    —    —    —    —    —    —     None  —@None (None,None)  not lifted timeout terminal frame unavailable
+V7.8-C2  4  failed    lifted, never aligned   446    —    —    —    —    —    —    —    —    —     None  2@874 (124.4,163.5)  D unknown timeout terminal frame unavailable; open command not observed; D not found
+V5       0  failed    aligned, failed         494  643  721    —  810  771  813  827  842  358    125.2  2@743 (122.5,30.9)  misaligned before D misaligned before D; timeout terminal frame unavailable
+V5       1  failed    aligned, failed         539  765  792  803    —  779    —  838  835  365    109.7  0@None (None,None)  D unknown (uncertain) entered band after open cmd; timeout terminal frame unavailable; D not found
+V5       2  failed    not lifted                —    —    —    —    —    —    —    —    —    —     None  —@None (None,None)  not lifted timeout terminal frame unavailable
+V5       3  failed    not lifted                —    —    —    —    —    —    —    —    —    —     None  —@None (None,None)  not lifted timeout terminal frame unavailable
+V5       4  succeeded success                 495  687  711  741  723  719  727    —    —    —    100.8  0@None (None,None)  misaligned before D misaligned before D; realigned during descent; success terminal frame unavailable; open command not observed
+ep 0 cells [[1, 0], [0, 1]] training episodes with this pair: V7.8-C2 2, V5 2
+ep 1 cells [[0, 0], [1, 0]] training episodes with this pair: V7.8-C2 0, V5 0
+ep 2 cells [[0, 1], [2, 0]] training episodes with this pair: V7.8-C2 0, V5 0
+ep 3 cells [[1, 0], [2, 2]] training episodes with this pair: V7.8-C2 0, V5 1
+ep 4 cells [[1, 0], [0, 2]] training episodes with this pair: V7.8-C2 0, V5 1
+wrote /home/cheng/桌面/phyai_team/offline-checks/../experiment_records/p3c

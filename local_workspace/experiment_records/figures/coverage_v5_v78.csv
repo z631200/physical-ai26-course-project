@@ -1,0 +1,5 @@
+store,episodes,cup,cells_covered,counts_row_y0_to_y2,outside_area_episodes
+cup_v5_eval,50,blue_cup,9/9,"[[4, 5, 7], [2, 8, 7], [8, 3, 5]]",ep18 X +2.21 mm
+cup_v5_eval,50,pink_cup,9/9,"[[2, 7, 6], [3, 4, 9], [8, 3, 7]]",ep34 X +0.57 mm
+cup_v78_c2_act,50,blue_cup,9/9,"[[3, 4, 5], [4, 10, 6], [8, 5, 4]]",ep10 X +2.21 mm
+cup_v78_c2_act,50,pink_cup,9/9,"[[2, 5, 8], [4, 5, 11], [4, 2, 8]]",ep25 X +0.57 mm

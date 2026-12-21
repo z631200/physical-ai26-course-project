@@ -1,0 +1,37 @@
+checks ok: evaluator, rollout.py, display :1, seed 20261217 unused, sources, output dirs free
+gpu: NVIDIA GeForce RTX 5070 Ti, 14221 MiB
+disk free: 707G
+=== v3 (V3 058630) start 2026-12-19 22:18:22 run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p4/v3
+    [v3] screenshots: simulator window accepted
+=== v3 end 2026-12-19 22:55:11 rc=0 official=[20261219-221840.jsonl] shots=539
+[Evaluation] Final success rate: 0.160  [8/50]
+    official log ok: 50 episodes, 8 succeeded
+      covered: 9/9 sampled cells, 50/50 runs (100%)
+      success: 8/50 covered vs 0/0 not covered
+      covered: 9/9 sampled cells, 50/50 runs (100%)
+      success: 8/50 covered vs 0/0 not covered
+    In distribution (covered on every axis: object_pose): 50/50 runs (100%)
+    RESULT: the dataset covers every rollout run
+=== v5 (V5 056170) start 2026-12-19 22:55:13 run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p4/v5
+    [v5] screenshots: simulator window accepted
+=== v5 end 2026-12-19 23:27:04 rc=0 official=[20261219-225532.jsonl] shots=466
+[Evaluation] Final success rate: 0.360  [18/50]
+    official log ok: 50 episodes, 18 succeeded
+      covered: 9/9 sampled cells, 50/50 runs (100%)
+      success: 18/50 covered vs 0/0 not covered
+      covered: 9/9 sampled cells, 50/50 runs (100%)
+      success: 18/50 covered vs 0/0 not covered
+    In distribution (covered on every axis: object_pose): 50/50 runs (100%)
+    RESULT: the dataset covers every rollout run
+=== v78 (V7.8-C2 056170) start 2026-12-19 23:27:06 run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p4/v78
+    [v78] screenshots: simulator window accepted
+=== v78 end 2026-12-20 00:00:11 rc=0 official=[20261219-232724.jsonl] shots=484
+[Evaluation] Final success rate: 0.340  [17/50]
+    official log ok: 50 episodes, 17 succeeded
+      covered: 9/9 sampled cells, 50/50 runs (100%)
+      success: 17/50 covered vs 0/0 not covered
+      covered: 9/9 sampled cells, 50/50 runs (100%)
+      success: 17/50 covered vs 0/0 not covered
+    In distribution (covered on every axis: object_pose): 50/50 runs (100%)
+    RESULT: the dataset covers every rollout run
+=== P4 runs finished 2026-12-20 00:00:13; next: python -I offline-checks/p4_check.py
