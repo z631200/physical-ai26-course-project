@@ -1,0 +1,14 @@
+1 25 extra steps 37 total 976
+6 40 extra steps 55 total 942
+11 25 extra steps 38 total 896
+16 40 extra steps 56 total 1080
+21 25 extra steps 38 total 895
+26 40 extra steps 56 total 1027
+31 25 extra steps 38 total 889
+36 40 extra steps 55 total 1006
+41 25 extra steps 37 total 891
+46 40 extra steps 55 total 850
+Expected rejection 0.005 C1 needs one environment and a defined carry direction
+Expected rejection 0.56 C1 carry exceeds phase budget
+Expected rejection 0.9 C1 return incomplete
+PASS CPU stub, offsets (mm): {25: 5, 0: 40, 40: 5} max steps: 1080

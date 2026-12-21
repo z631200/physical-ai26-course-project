@@ -1,0 +1,15 @@
+864a05b5a452ef4b6c3f62f993c5ff248cea73ec29fb9107916081811250e5e7  physical-ai26-course-project/datasets/local/cup_p5c_recovery/data/chunk-000/file-000.parquet
+7877d6362367c1c952242bddd68c6573c3d6939b61edbc7111f19d318614e8d8  physical-ai26-course-project/datasets/local/cup_p5c_recovery/meta/episodes/chunk-000/file-000.parquet
+3df00f91e0f201590fffefc3b1a03437fe58024294286858ec3b50e43e31e2b2  physical-ai26-course-project/datasets/local/cup_p5c_recovery/meta/info.json
+42bb397f0e4da08d78af1cb8a959ce8dcd6f957dc331442f45aa88f88cbe913a  physical-ai26-course-project/datasets/local/cup_p5c_recovery/meta/stats.json
+f94732cab3963823619b8fb2176311e388ebb9ced9c23351e3ae3d01d46d6711  physical-ai26-course-project/datasets/local/cup_p5c_recovery/meta/tasks.parquet
+4e065de58e75e9282d408af641b893fb410a51680213d1027cbd5760450e5936  physical-ai26-course-project/datasets/local/cup_p5c_recovery/videos/observation.images.front/chunk-000/file-000.mp4
+599269e462310b7a63fa6fda64fb03712598066ea7cc2aab9f59fdcb3197e283  physical-ai26-course-project/datasets/local/cup_p5c_recovery/videos/observation.images.front/chunk-000/file-001.mp4
+d9764cab0dc3db46ba481a1adf4218553ff7256470425b9bb129df04bd236563  physical-ai26-course-project/datasets/local/cup_p5c_recovery/videos/observation.images.front/chunk-000/file-002.mp4
+fb8f71cdfa78249019c9e54b24d8dbeb0d2352997455b1658b3179cdcf5544e7  physical-ai26-course-project/datasets/local/cup_p5c_recovery/videos/observation.images.front/chunk-000/file-003.mp4
+91079f38e2f6722d7b9a77c58e61870d98d41f3e626450e9275f019cbf7f4f8b  physical-ai26-course-project/datasets/local/cup_p5c_recovery/videos/observation.images.front/chunk-000/file-004.mp4
+7ccc534718baa6ee00e8ad77d2d96a51d5834d88b72c57a96e323d9bc5f190ed  physical-ai26-course-project/datasets/local/cup_p5c_recovery/videos/observation.images.wrist/chunk-000/file-000.mp4
+bceb0aca2649b10f581dfbdf8acf62033bec856155b62276ef371fd52170bcfe  physical-ai26-course-project/datasets/local/cup_p5c_recovery/videos/observation.images.wrist/chunk-000/file-001.mp4
+2ebaf96db874dcf5c2069bb566abdecc4a507492e4c0ed431a8c45f2e1679fd8  physical-ai26-course-project/datasets/local/cup_p5c_recovery/videos/observation.images.wrist/chunk-000/file-002.mp4
+cd0ba45e851a0cb7854ff1a1f0f9b8f9fae2c967fd186b251d2bee012dfa3475  physical-ai26-course-project/datasets/local/cup_p5c_recovery/videos/observation.images.wrist/chunk-000/file-003.mp4
+351ad4602da53bcc59e6f8efbd296bc30534b12ed57e2191592caec3cccfa7ef  physical-ai26-course-project/datasets/local/cup_p5c_recovery/videos/observation.images.wrist/chunk-000/file-004.mp4

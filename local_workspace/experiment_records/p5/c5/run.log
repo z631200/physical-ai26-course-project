@@ -1,0 +1,12 @@
+checks ok: evaluator, rollout.py, display :1, seed 20261223 unused, sources, output dirs free
+NVIDIA GeForce RTX 5070 Ti, 14432 MiB
+disk free: 689G
+=== v5 (V5 056170) start 2026-12-21 11:09:06 run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/c/v5
+=== v5 end 2026-12-21 11:42:39 rc=0 official=[20261221-110934.jsonl] shots=526
+[Evaluation] Final success rate: 0.420  [21/50]
+    official log ok: 50 episodes, 21 succeeded
+=== c1 (C1 056170) start 2026-12-21 11:42:41 run=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/c/c1
+=== c1 end 2026-12-21 12:15:26 rc=0 official=[20261221-114259.jsonl] shots=530
+[Evaluation] Final success rate: 0.400  [20/50]
+    official log ok: 50 episodes, 20 succeeded
+C5 formal runs complete Mon Dec 21 12:15:27 CST 2026

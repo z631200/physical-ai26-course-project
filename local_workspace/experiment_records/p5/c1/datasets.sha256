@@ -1,0 +1,14 @@
+904c60910443860bec07b2d4933a30c5ae7c34282cecf8ca5ebbe2d80955181c  p5c/trials/r2/probe/datasets/local/p5c_trial_probe/data/chunk-000/file-000.parquet
+3ff4db421bcd3cf34ba2954a413211e5f2f140866b46071c29e602905dba7d47  p5c/trials/r2/probe/datasets/local/p5c_trial_probe/meta/episodes/chunk-000/file-000.parquet
+65529d1e4e8c7d23bb68b841db1cdbd43bb23cf5839ca64a08b722076411fd9e  p5c/trials/r2/probe/datasets/local/p5c_trial_probe/meta/info.json
+0a97559e5daa6dcfac6787645a82224f0afe0afd2772b91e3b3c1c47b06aa65f  p5c/trials/r2/probe/datasets/local/p5c_trial_probe/meta/stats.json
+4f17a34d689797255e62e0de5864736003f08caa9ebcb6d7bda295a18a876d09  p5c/trials/r2/probe/datasets/local/p5c_trial_probe/meta/tasks.parquet
+7b49825aa250329fc63429f152cadc00a66b5bb1ef76713f927f034a255b5e35  p5c/trials/r2/probe/datasets/local/p5c_trial_probe/videos/observation.images.front/chunk-000/file-000.mp4
+20890c50c41858d6530fcf3f5dacf6f8ba9b98e74e2bc09cd406cbca8f6485bd  p5c/trials/r2/probe/datasets/local/p5c_trial_probe/videos/observation.images.wrist/chunk-000/file-000.mp4
+fc0c91d33c6eec7eee99c571144a4333c19a3ecabe436affdf42bc7073f0b22a  p5c/trials/r2/rest/datasets/local/p5c_trial_rest/data/chunk-000/file-000.parquet
+429f7b9b4f4c8d7a3930bc6ece1211706cbe17066f39a0cc04e6b7fbe8e56a39  p5c/trials/r2/rest/datasets/local/p5c_trial_rest/meta/episodes/chunk-000/file-000.parquet
+f14615be4093b88bef29386e6ebaf68c4ed37680c62ae9a4c9dbf9cc488efba8  p5c/trials/r2/rest/datasets/local/p5c_trial_rest/meta/info.json
+82a0f0b20d57efa2cfcc7c05ba7271538eae896a51623cca739f62fb9245491a  p5c/trials/r2/rest/datasets/local/p5c_trial_rest/meta/stats.json
+4f17a34d689797255e62e0de5864736003f08caa9ebcb6d7bda295a18a876d09  p5c/trials/r2/rest/datasets/local/p5c_trial_rest/meta/tasks.parquet
+c46923a5b29b7e86b2d617fa189ae2e74753e2980d42d35e1cb2817411d0627d  p5c/trials/r2/rest/datasets/local/p5c_trial_rest/videos/observation.images.front/chunk-000/file-000.mp4
+8f85591e4633bddca2007a64c6bdf3f2c5e960ffc7ab14da78732b71a17ba62b  p5c/trials/r2/rest/datasets/local/p5c_trial_rest/videos/observation.images.wrist/chunk-000/file-000.mp4

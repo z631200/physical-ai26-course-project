@@ -1,0 +1,9 @@
+PASS 11 25 peak/place/release mm 28.213 5.582 1.668
+PASS 16 40 peak/place/release mm 45.996 6.985 3.597
+PASS 21 25 peak/place/release mm 29.926 4.46 1.772
+PASS 26 40 peak/place/release mm 43.388 9.326 1.863
+PASS 31 25 peak/place/release mm 32.39 6.877 1.341
+PASS 36 40 peak/place/release mm 41.333 10.168 1.517
+PASS 41 25 peak/place/release mm 25.807 8.576 0.924
+PASS 46 40 peak/place/release mm 43.89 5.799 2.068
+C1 PASS rest 8 7641 frames per camera 48 sampled

@@ -1,0 +1,15 @@
+864a05b5a452ef4b6c3f62f993c5ff248cea73ec29fb9107916081811250e5e7  p5c/scratch/c2/c2_offline_only/data/chunk-000/file-000.parquet
+5509a9c70bc13e2a8e24637a951aee97a57f5ba672c97988afba4374e3d6ee2c  p5c/scratch/c2/c2_offline_only/meta/episodes/chunk-000/file-000.parquet
+3df00f91e0f201590fffefc3b1a03437fe58024294286858ec3b50e43e31e2b2  p5c/scratch/c2/c2_offline_only/meta/info.json
+0a3754cbe0d2b62d9f678007940d538595e71e1c1e78d8b048d7794ddbb71624  p5c/scratch/c2/c2_offline_only/meta/stats.json
+f94732cab3963823619b8fb2176311e388ebb9ced9c23351e3ae3d01d46d6711  p5c/scratch/c2/c2_offline_only/meta/tasks.parquet
+77feb3677182f7fb9337857d83d1f7e3acbcc0b209fc2368e24820cd39304a4d  p5c/scratch/c2/c2_offline_only/videos/observation.images.front/chunk-000/file-000.mp4
+c766ad362dd273872108cc222cae050771ef663f57835d95b09711c52e6d2b2e  p5c/scratch/c2/c2_offline_only/videos/observation.images.front/chunk-000/file-001.mp4
+9a88442fa8696448aa04c29cb7baee2cd7656ea1762e21694501dca9e9a3f935  p5c/scratch/c2/c2_offline_only/videos/observation.images.front/chunk-000/file-002.mp4
+6b012c53df1e34aa66464e7eb3c4c0c212359ec377761cbc69d8b96726177588  p5c/scratch/c2/c2_offline_only/videos/observation.images.front/chunk-000/file-003.mp4
+b811de0701e51849d0270ae62166fe84bafe0bc834a2935f15849392627b483b  p5c/scratch/c2/c2_offline_only/videos/observation.images.front/chunk-000/file-004.mp4
+cd9d317e3a02ee9c9c7d8f5133b94897f72dd0a8ba8a7cf7369fb12897d5242d  p5c/scratch/c2/c2_offline_only/videos/observation.images.wrist/chunk-000/file-000.mp4
+5727d966b9ff4f11d81c2fc942050b839ae246b6fce434ed65a7e9699f9187c6  p5c/scratch/c2/c2_offline_only/videos/observation.images.wrist/chunk-000/file-001.mp4
+7b59fafb7ab42b3ddd3acd454f17b1b0105c2d0c8773d7bde4a2de6b0d199f4b  p5c/scratch/c2/c2_offline_only/videos/observation.images.wrist/chunk-000/file-002.mp4
+ce99d255fbc1750ae21280da79440d339a304e62586f2ad438513604145782b3  p5c/scratch/c2/c2_offline_only/videos/observation.images.wrist/chunk-000/file-003.mp4
+60e1b3fe92a8312dffa18fbf90f86af833a9ef45e18e829519f82067d0470341  p5c/scratch/c2/c2_offline_only/videos/observation.images.wrist/chunk-000/file-004.mp4

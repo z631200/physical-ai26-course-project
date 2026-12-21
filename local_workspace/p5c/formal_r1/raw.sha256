@@ -1,0 +1,9 @@
+c7c298b4968ac2dce2dd454919a1a7e02da4a3904bfa58b7d61644902f8226b3  p5c/formal_r1/datasets/local/cup_p5c_ten/data/chunk-000/file-000.parquet
+97ad1121cf262332cba7735cd5ecb003cbbc1670847168e2a662947b0ed796e9  p5c/formal_r1/datasets/local/cup_p5c_ten/meta/episodes/chunk-000/file-000.parquet
+4f51bd729d8cd4e161df6f98418cce581aa070508d49c0c024974544b899241d  p5c/formal_r1/datasets/local/cup_p5c_ten/meta/info.json
+40cd6e46baadde3ba4b91bcbaa9e91185b1c5240cf83928ff9642141993b928a  p5c/formal_r1/datasets/local/cup_p5c_ten/meta/stats.json
+4f17a34d689797255e62e0de5864736003f08caa9ebcb6d7bda295a18a876d09  p5c/formal_r1/datasets/local/cup_p5c_ten/meta/tasks.parquet
+955fdb2d01dd897f4428754180db29fb9c8192f3747d3b2cc22445d02a2c0ca8  p5c/formal_r1/datasets/local/cup_p5c_ten/videos/observation.images.front/chunk-000/file-000.mp4
+fd3e5a2d7c8d54396fe57eb4bf0250e0e9d9866285076a18eb3f8a785ad6218d  p5c/formal_r1/datasets/local/cup_p5c_ten/videos/observation.images.wrist/chunk-000/file-000.mp4
+fe13803118f60e9e7544cb788af583e5afe9ab98150239ba9602d74399c235e3  p5c/formal_r1/diag.jsonl
+5e19829b18fce5466bcd2d29f2814c325a37682780f4179eb8b5ac13ff887a7c  p5c/formal_r1/sim.log

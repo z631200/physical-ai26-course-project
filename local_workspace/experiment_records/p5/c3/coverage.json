@@ -1,0 +1,38 @@
+{
+  "unique_starts": 50,
+  "unique_actions": 50,
+  "out_of_bounds_zero_based": [
+    [
+      18,
+      "blue"
+    ],
+    [
+      34,
+      "pink"
+    ]
+  ],
+  "cells": {
+    "blue": 9,
+    "pink": 9
+  },
+  "minimum": {
+    "blue": 2,
+    "pink": 2
+  },
+  "both_in_bounds": 48,
+  "pairs_once": 21,
+  "pairs_repeated": 13,
+  "phases": {
+    "frames": 45400,
+    "share": {
+      "above_blue": 0.2557,
+      "descend": 0.1674,
+      "grasp": 0.0341,
+      "lift": 0.1684,
+      "carry": 0.1962,
+      "place": 0.0603,
+      "release": 0.0297,
+      "retreat": 0.0881
+    }
+  }
+}

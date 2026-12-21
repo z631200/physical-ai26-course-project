@@ -1,0 +1,17 @@
+Store   : /home/cheng/桌面/phyai_team/p5c/scratch/c2/stores/c2_offline_only
+Spec    : object_pose  (/home/cheng/桌面/phyai_team/physical-ai26-course-project/my_specs/object_pose.ttl)
+Episodes: 50
+
+[blue_cup] x=8.800..9.000  y=6.380..6.580  covered 9/9 cells (>= 2 each)
+
+[pink_cup] x=9.000..9.200  y=6.380..6.580  covered 9/9 cells (>= 2 each)
+
+WARNING   Episode 18: initial position of 'blue_cup' at (9.002213, 6.557432) is outside the required area; it does not count toward coverage  [c2_offline_only]
+WARNING   Episode 34: initial position of 'pink_cup' at (9.200574, 6.426886) is outside the required area; it does not count toward coverage  [c2_offline_only]
+
+RESULT: coverage spec met
+
+Findings written to /home/cheng/桌面/phyai_team/p5c/scratch/c2/stores/c2_offline_only/findings/
+Figures written to /home/cheng/桌面/phyai_team/p5c/scratch/c2/stores/c2_offline_only/figures/ (2):
+  /home/cheng/桌面/phyai_team/p5c/scratch/c2/stores/c2_offline_only/figures/object_pose__blue_cup.png
+  /home/cheng/桌面/phyai_team/p5c/scratch/c2/stores/c2_offline_only/figures/object_pose__pink_cup.png

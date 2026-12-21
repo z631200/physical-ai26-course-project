@@ -1,0 +1,22 @@
+SHA256 PASS 56
+SHA256 PASS 8
+Loss count, first, last, last 10 mean 112 5.502 0.044 0.04469999999999999
+11234 training state + weights PASS
+22468 training state + weights PASS
+33702 training state + weights PASS
+44936 training state + weights PASS
+56170 training state + weights PASS
+CUDA NVIDIA GeForce RTX 5070 Ti 2.7.0+cu128
+Loading weights from local directory
+cup_p5c_recovery 011234 CUDA inference PASS 8 (1, 100, 8)
+Loading weights from local directory
+cup_p5c_recovery 022468 CUDA inference PASS 8 (1, 100, 8)
+Loading weights from local directory
+cup_p5c_recovery 033702 CUDA inference PASS 8 (1, 100, 8)
+Loading weights from local directory
+cup_p5c_recovery 044936 CUDA inference PASS 8 (1, 100, 8)
+Loading weights from local directory
+cup_p5c_recovery 056170 CUDA inference PASS 8 (1, 100, 8)
+Loading weights from local directory
+cup_v5_eval 056170 CUDA inference PASS 8 (1, 100, 8)
+C4 FULL PASS

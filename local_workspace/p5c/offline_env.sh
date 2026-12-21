@@ -1,0 +1,2 @@
+export HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 CUDA_VISIBLE_DEVICES="" OMP_NUM_THREADS=2
+export HF_HOME="$PWD/p5c/scratch/cache" HF_LEROBOT_HOME="$PWD/p5c/scratch/cache/lerobot"

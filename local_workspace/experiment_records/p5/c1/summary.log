@@ -1,0 +1,41 @@
+1 peak, XY before place, XY before release, D5, reexit 30.05 9.24 2.47 840 False
+6 peak, XY before place, XY before release, D5, reexit 47.78 8.74 2.89 805 False
+11 peak, XY before place, XY before release, D5, reexit 28.21 5.58 1.67 762 False
+16 peak, XY before place, XY before release, D5, reexit 46.0 6.98 3.6 942 False
+21 peak, XY before place, XY before release, D5, reexit 29.93 4.46 1.77 760 False
+26 peak, XY before place, XY before release, D5, reexit 43.39 9.33 1.86 888 False
+31 peak, XY before place, XY before release, D5, reexit 32.39 6.88 1.34 753 False
+36 peak, XY before place, XY before release, D5, reexit 41.33 10.17 1.52 868 False
+41 peak, XY before place, XY before release, D5, reexit 25.81 8.58 0.92 754 False
+46 peak, XY before place, XY before release, D5, reexit 43.89 5.8 2.07 715 False
+peak_mm min/median/max 25.807 36.862 47.781
+before_place_mm min/median/max 4.46 7.78 10.168
+before_release_mm min/median/max 0.924 1.817 3.597
+before_place_along_mm min/median/max -9.231 -6.743 -0.142
+grip_drift_mm min/median/max 0.824 1.111 1.29
+pink_motion_mm min/median/max 5.389 5.627 6.353
+carry_min_dz_mm min/median/max 122.975 124.248 128.841
+D_xy_mm min/median/max 2.193 4.548 7.616
+V5_D_xy_mm min/median/max 2.14 2.488 3.002
+V5_place_xy_mm min/median/max 3.166 3.648 5.327
+V5_release_xy_mm min/median/max 1.025 2.159 4.134
+reentered 10
+reexit 0
+aligned_D3 10
+aligned_D5 10
+aligned_D7 10
+V5_reentered 0
+25 peak_mm min/median/max 25.807 29.926 32.39
+25 lateral_peak_step_mm min/median/max -9.193 -6.166 -0.058
+25 before_place_mm min/median/max 4.46 6.877 9.242
+25 before_release_mm min/median/max 0.924 1.668 2.467
+25 extra_steps min/median/max 37 38 38
+40 peak_mm min/median/max 41.333 43.89 47.781
+40 lateral_peak_step_mm min/median/max -9.04 -7.45 -1.688
+40 before_place_mm min/median/max 5.799 8.736 10.168
+40 before_release_mm min/median/max 1.517 2.068 3.597
+40 extra_steps min/median/max 55 55 56
+place_xy_mm median C1, V5, paired delta, C1 larger count 7.779 3.648 3.725 10
+D_xy_mm median C1, V5, paired delta, C1 larger count 4.548 2.488 2.023 8
+release_xy_mm median C1, V5, paired delta, C1 larger count 1.82 2.159 0.321 6
+max steps 1096 saved frames 9583

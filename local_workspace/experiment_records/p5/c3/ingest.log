@@ -1,0 +1,2 @@
+Wrote /home/cheng/桌面/phyai_team/physical-ai26-course-project/stores/cup_p5c_recovery/dataset.ttl: 50 episode(s), objects blue_cup, pink_cup
+Next: verify --store /home/cheng/桌面/phyai_team/physical-ai26-course-project/stores/cup_p5c_recovery --spec <your spec>.ttl (one --spec per axis; copies of specs/<task>/*.ttl, filled in)

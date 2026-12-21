@@ -1,0 +1,887 @@
+{
+  "status": "PASS",
+  "stage": "rest",
+  "sensors": [
+    "ee_frame",
+    "wrist",
+    "front"
+  ],
+  "measurements": [
+    {
+      "start": 11,
+      "shift_mm": 25,
+      "steps": 917,
+      "extra_steps": 38,
+      "peak_step": 707,
+      "peak_mm": 28.212823411099368,
+      "lateral_peak_step_mm": -6.166446486208501,
+      "peak_dx_mm": 27.881622314453125,
+      "peak_dy_mm": -7.523536682128906,
+      "recovered_step": 717,
+      "before_place_mm": 5.582117853052208,
+      "before_place_along_mm": -5.367064734339988,
+      "before_place_lat_mm": -1.5344887952566553,
+      "before_release_mm": 1.6681083291122754,
+      "max_after_return_mm": 21.456727775350608,
+      "carry_min_dz_mm": 128.84068489074707,
+      "grip_drift_mm": 0.8235121296667546,
+      "pink_motion_mm": 5.388854867443312,
+      "release_step": 811,
+      "lift_step": 470,
+      "final_mm": [
+        -3.3,
+        3.4,
+        92.3
+      ]
+    },
+    {
+      "start": 16,
+      "shift_mm": 40,
+      "steps": 1096,
+      "extra_steps": 55,
+      "peak_step": 879,
+      "peak_mm": 45.996095612081696,
+      "lateral_peak_step_mm": -5.428890265644703,
+      "peak_dx_mm": 41.86534881591797,
+      "peak_dy_mm": -19.809246063232422,
+      "recovered_step": 900,
+      "before_place_mm": 6.984735124384864,
+      "before_place_along_mm": -6.553548186401946,
+      "before_place_lat_mm": -2.4160982857333044,
+      "before_release_mm": 3.5966022617644495,
+      "max_after_return_mm": 23.06095106143843,
+      "carry_min_dz_mm": 123.64828586578369,
+      "grip_drift_mm": 1.081289272048258,
+      "pink_motion_mm": 5.404838864614431,
+      "release_step": 990,
+      "lift_step": 531,
+      "final_mm": [
+        -5.2,
+        6.6,
+        92.1
+      ]
+    },
+    {
+      "start": 21,
+      "shift_mm": 25,
+      "steps": 914,
+      "extra_steps": 38,
+      "peak_step": 703,
+      "peak_mm": 29.925847253367568,
+      "lateral_peak_step_mm": -0.05805380990311647,
+      "peak_dx_mm": 20.349502563476562,
+      "peak_dy_mm": -21.942138671875,
+      "recovered_step": 709,
+      "before_place_mm": 4.460230376086341,
+      "before_place_along_mm": -0.14240661180275052,
+      "before_place_lat_mm": -4.457956411258208,
+      "before_release_mm": 1.771879465004628,
+      "max_after_return_mm": 26.848523131788223,
+      "carry_min_dz_mm": 125.29540061950684,
+      "grip_drift_mm": 1.1401721880672442,
+      "pink_motion_mm": 5.410276096640951,
+      "release_step": 808,
+      "lift_step": 509,
+      "final_mm": [
+        -5.0,
+        1.6,
+        92.3
+      ]
+    },
+    {
+      "start": 26,
+      "shift_mm": 40,
+      "steps": 1043,
+      "extra_steps": 55,
+      "peak_step": 824,
+      "peak_mm": 43.38782588837931,
+      "lateral_peak_step_mm": -9.039866396685108,
+      "peak_dx_mm": 44.259071350097656,
+      "peak_dy_mm": 2.3145675659179688,
+      "recovered_step": 848,
+      "before_place_mm": 9.326266499331563,
+      "before_place_along_mm": -9.036710941011306,
+      "before_place_lat_mm": 2.305884252333752,
+      "before_release_mm": 1.8630598941636503,
+      "max_after_return_mm": 20.962439036677917,
+      "carry_min_dz_mm": 124.08506870269775,
+      "grip_drift_mm": 1.215074739933275,
+      "pink_motion_mm": 6.042070597657674,
+      "release_step": 937,
+      "lift_step": 500,
+      "final_mm": [
+        -5.3,
+        1.8,
+        92.3
+      ]
+    },
+    {
+      "start": 31,
+      "shift_mm": 25,
+      "steps": 908,
+      "extra_steps": 38,
+      "peak_step": 699,
+      "peak_mm": 32.39013140461286,
+      "lateral_peak_step_mm": -3.613543587479951,
+      "peak_dx_mm": 31.124114990234375,
+      "peak_dy_mm": -9.66787338256836,
+      "recovered_step": 713,
+      "before_place_mm": 6.876642299576205,
+      "before_place_along_mm": -5.872947518210453,
+      "before_place_lat_mm": -3.5772470930404565,
+      "before_release_mm": 1.3409640980439412,
+      "max_after_return_mm": 20.892354867103478,
+      "carry_min_dz_mm": 126.4309287071228,
+      "grip_drift_mm": 0.931040303369336,
+      "pink_motion_mm": 6.352693870306411,
+      "release_step": 802,
+      "lift_step": 496,
+      "final_mm": [
+        -4.1000000000000005,
+        4.0,
+        92.1
+      ]
+    },
+    {
+      "start": 36,
+      "shift_mm": 40,
+      "steps": 1023,
+      "extra_steps": 56,
+      "peak_step": 803,
+      "peak_mm": 41.33303162460477,
+      "lateral_peak_step_mm": -8.75903276678735,
+      "peak_dx_mm": 41.60594940185547,
+      "peak_dy_mm": 7.354259490966797,
+      "recovered_step": 827,
+      "before_place_mm": 10.167871667094584,
+      "before_place_along_mm": -9.230528306231568,
+      "before_place_lat_mm": 4.264148382310654,
+      "before_release_mm": 1.51663753343816,
+      "max_after_return_mm": 20.384281866012593,
+      "carry_min_dz_mm": 123.09616804122925,
+      "grip_drift_mm": 1.2899309367790361,
+      "pink_motion_mm": 5.972266700463411,
+      "release_step": 917,
+      "lift_step": 485,
+      "final_mm": [
+        -4.7,
+        2.5,
+        92.3
+      ]
+    },
+    {
+      "start": 41,
+      "shift_mm": 25,
+      "steps": 909,
+      "extra_steps": 38,
+      "peak_step": 697,
+      "peak_mm": 25.806588295798267,
+      "lateral_peak_step_mm": -8.016148990685746,
+      "peak_dx_mm": 24.492263793945312,
+      "peak_dy_mm": 11.417865753173828,
+      "recovered_step": 712,
+      "before_place_mm": 8.575608203137985,
+      "before_place_along_mm": -7.723844514512106,
+      "before_place_lat_mm": 3.726027639372628,
+      "before_release_mm": 0.9237103782314804,
+      "max_after_return_mm": 19.243101922402285,
+      "carry_min_dz_mm": 124.4117021560669,
+      "grip_drift_mm": 1.2052142890994093,
+      "pink_motion_mm": 5.390687096216138,
+      "release_step": 803,
+      "lift_step": 483,
+      "final_mm": [
+        -5.5,
+        2.7,
+        92.2
+      ]
+    },
+    {
+      "start": 46,
+      "shift_mm": 40,
+      "steps": 871,
+      "extra_steps": 55,
+      "peak_step": 652,
+      "peak_mm": 43.89010263107909,
+      "lateral_peak_step_mm": -7.4496471051101905,
+      "peak_dx_mm": 44.45362091064453,
+      "peak_dy_mm": -2.3903846740722656,
+      "recovered_step": 674,
+      "before_place_mm": 5.799262485537175,
+      "before_place_along_mm": -5.661318986771389,
+      "before_place_lat_mm": -1.2573435116071463,
+      "before_release_mm": 2.0681227944937226,
+      "max_after_return_mm": 19.333514268124574,
+      "carry_min_dz_mm": 127.83318758010864,
+      "grip_drift_mm": 0.9481640487186827,
+      "pink_motion_mm": 5.444438052930404,
+      "release_step": 765,
+      "lift_step": 471,
+      "final_mm": [
+        -7.0,
+        5.8,
+        92.1
+      ]
+    }
+  ],
+  "root": "/home/cheng/\u684c\u9762/phyai_team/p5c/trials/r2/rest/datasets/local/p5c_trial_rest",
+  "frames": 7641,
+  "episodes": [
+    {
+      "episode": 0,
+      "frames": 912,
+      "blue": [
+        8.955245971679688,
+        6.4111247062683105,
+        0.9666263461112976
+      ],
+      "pink": [
+        9.184235572814941,
+        6.399349212646484,
+        0.9640606641769409
+      ],
+      "light": [
+        6312.84814453125,
+        5211.09326171875
+      ],
+      "task": "pick up the blue cup and place it on the pink cup."
+    },
+    {
+      "episode": 1,
+      "frames": 1091,
+      "blue": [
+        8.806487083435059,
+        6.548372268676758,
+        0.9666263461112976
+      ],
+      "pink": [
+        9.199642181396484,
+        6.414914608001709,
+        0.9640606641769409
+      ],
+      "light": [
+        4878.607421875,
+        5596.388671875
+      ],
+      "task": "pick up the blue cup and place it on the pink cup."
+    },
+    {
+      "episode": 2,
+      "frames": 909,
+      "blue": [
+        8.95643138885498,
+        6.5527729988098145,
+        0.9666263461112976
+      ],
+      "pink": [
+        9.06205940246582,
+        6.435948371887207,
+        0.9640606641769409
+      ],
+      "light": [
+        3338.8515625,
+        4225.56591796875
+      ],
+      "task": "pick up the blue cup and place it on the pink cup."
+    },
+    {
+      "episode": 3,
+      "frames": 1038,
+      "blue": [
+        8.805707931518555,
+        6.422662734985352,
+        0.9666263461112976
+      ],
+      "pink": [
+        9.166202545166016,
+        6.5184173583984375,
+        0.9640606641769409
+      ],
+      "light": [
+        4892.4853515625,
+        4787.447265625
+      ],
+      "task": "pick up the blue cup and place it on the pink cup."
+    },
+    {
+      "episode": 4,
+      "frames": 903,
+      "blue": [
+        8.89990234375,
+        6.492441654205322,
+        0.9666263461112976
+      ],
+      "pink": [
+        9.065895080566406,
+        6.460872173309326,
+        0.9640606641769409
+      ],
+      "light": [
+        6569.0185546875,
+        3431.314208984375
+      ],
+      "task": "pick up the blue cup and place it on the pink cup."
+    },
+    {
+      "episode": 5,
+      "frames": 1018,
+      "blue": [
+        8.854548454284668,
+        6.412778377532959,
+        0.9666263461112976
+      ],
+      "pink": [
+        9.190363883972168,
+        6.549231052398682,
+        0.9640606641769409
+      ],
+      "light": [
+        4832.07958984375,
+        5209.2900390625
+      ],
+      "task": "pick up the blue cup and place it on the pink cup."
+    },
+    {
+      "episode": 6,
+      "frames": 904,
+      "blue": [
+        8.894917488098145,
+        6.439767837524414,
+        0.9666263461112976
+      ],
+      "pink": [
+        9.038656234741211,
+        6.571584224700928,
+        0.9640606641769409
+      ],
+      "light": [
+        6440.892578125,
+        5318.861328125
+      ],
+      "task": "pick up the blue cup and place it on the pink cup."
+    },
+    {
+      "episode": 7,
+      "frames": 866,
+      "blue": [
+        8.997854232788086,
+        6.425182342529297,
+        0.9666263461112976
+      ],
+      "pink": [
+        9.110636711120605,
+        6.438801288604736,
+        0.9640606641769409
+      ],
+      "light": [
+        6830.49365234375,
+        6394.68212890625
+      ],
+      "task": "pick up the blue cup and place it on the pink cup."
+    }
+  ],
+  "stats_errors": {
+    "observation.state/mean": 6.938893903907228e-18,
+    "observation.state/std": 2.057393311272193e-09,
+    "observation.state/min": 0.0,
+    "observation.state/max": 0.0,
+    "action/mean": 6.938893903907228e-18,
+    "action/std": 5.865967933615934e-09,
+    "action/min": 0.0,
+    "action/max": 0.0,
+    "object_position.blue_cup/mean": 0.0,
+    "object_position.blue_cup/std": 9.887559798693601e-10,
+    "object_position.blue_cup/min": 0.0,
+    "object_position.blue_cup/max": 0.0,
+    "object_position.pink_cup/mean": 0.0,
+    "object_position.pink_cup/std": 8.927156236460121e-11,
+    "object_position.pink_cup/min": 0.0,
+    "object_position.pink_cup/max": 0.0,
+    "lighting.rect_light/mean": 0.0,
+    "lighting.rect_light/std": 3.4991671782336198e-09,
+    "lighting.rect_light/min": 0.0,
+    "lighting.rect_light/max": 0.0
+  },
+  "video_samples": [
+    {
+      "camera": "observation.images.front",
+      "episode": 0,
+      "frame": 0,
+      "rgb_mean": [
+        133.61,
+        125.15,
+        112.22
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 0,
+      "frame": 456,
+      "rgb_mean": [
+        138.7,
+        129.73,
+        116.05
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 0,
+      "frame": 911,
+      "rgb_mean": [
+        138.29,
+        129.28,
+        115.62
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 1,
+      "frame": 0,
+      "rgb_mean": [
+        132.62,
+        122.89,
+        109.51
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 1,
+      "frame": 545,
+      "rgb_mean": [
+        131.99,
+        124.38,
+        112.73
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 1,
+      "frame": 1090,
+      "rgb_mean": [
+        131.8,
+        124.06,
+        112.51
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 2,
+      "frame": 0,
+      "rgb_mean": [
+        134.19,
+        121.99,
+        104.44
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 2,
+      "frame": 454,
+      "rgb_mean": [
+        127.89,
+        116.59,
+        100.27
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 2,
+      "frame": 908,
+      "rgb_mean": [
+        127.67,
+        116.21,
+        100.01
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 3,
+      "frame": 0,
+      "rgb_mean": [
+        135.79,
+        124.05,
+        107.42
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 3,
+      "frame": 519,
+      "rgb_mean": [
+        134.04,
+        123.85,
+        108.94
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 3,
+      "frame": 1037,
+      "rgb_mean": [
+        133.94,
+        123.73,
+        108.77
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 4,
+      "frame": 0,
+      "rgb_mean": [
+        140.27,
+        124.34,
+        102.89
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 4,
+      "frame": 451,
+      "rgb_mean": [
+        146.67,
+        128.63,
+        103.75
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 4,
+      "frame": 902,
+      "rgb_mean": [
+        146.37,
+        128.19,
+        103.54
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 5,
+      "frame": 0,
+      "rgb_mean": [
+        134.17,
+        125.3,
+        112.49
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 5,
+      "frame": 509,
+      "rgb_mean": [
+        132.69,
+        123.93,
+        111.0
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 5,
+      "frame": 1017,
+      "rgb_mean": [
+        132.53,
+        123.73,
+        110.82
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 6,
+      "frame": 0,
+      "rgb_mean": [
+        139.09,
+        129.78,
+        116.44
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 6,
+      "frame": 452,
+      "rgb_mean": [
+        138.86,
+        130.24,
+        117.21
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 6,
+      "frame": 903,
+      "rgb_mean": [
+        138.61,
+        129.92,
+        117.12
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 7,
+      "frame": 0,
+      "rgb_mean": [
+        135.84,
+        129.87,
+        120.51
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 7,
+      "frame": 433,
+      "rgb_mean": [
+        137.72,
+        132.1,
+        123.22
+      ]
+    },
+    {
+      "camera": "observation.images.front",
+      "episode": 7,
+      "frame": 865,
+      "rgb_mean": [
+        137.32,
+        131.68,
+        122.94
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 0,
+      "frame": 0,
+      "rgb_mean": [
+        125.05,
+        101.55,
+        79.29
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 0,
+      "frame": 456,
+      "rgb_mean": [
+        118.18,
+        98.54,
+        80.18
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 0,
+      "frame": 911,
+      "rgb_mean": [
+        118.44,
+        98.08,
+        78.63
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 1,
+      "frame": 0,
+      "rgb_mean": [
+        125.53,
+        101.88,
+        79.72
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 1,
+      "frame": 545,
+      "rgb_mean": [
+        118.01,
+        98.3,
+        79.73
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 1,
+      "frame": 1090,
+      "rgb_mean": [
+        117.87,
+        97.76,
+        78.37
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 2,
+      "frame": 0,
+      "rgb_mean": [
+        124.83,
+        101.04,
+        78.27
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 2,
+      "frame": 454,
+      "rgb_mean": [
+        117.42,
+        97.73,
+        79.21
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 2,
+      "frame": 908,
+      "rgb_mean": [
+        117.81,
+        97.32,
+        77.74
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 3,
+      "frame": 0,
+      "rgb_mean": [
+        125.01,
+        101.08,
+        78.71
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 3,
+      "frame": 519,
+      "rgb_mean": [
+        118.17,
+        98.35,
+        79.78
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 3,
+      "frame": 1037,
+      "rgb_mean": [
+        117.96,
+        97.54,
+        78.09
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 4,
+      "frame": 0,
+      "rgb_mean": [
+        126.8,
+        102.33,
+        78.98
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 4,
+      "frame": 451,
+      "rgb_mean": [
+        119.38,
+        98.36,
+        79.59
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 4,
+      "frame": 902,
+      "rgb_mean": [
+        119.18,
+        98.0,
+        77.8
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 5,
+      "frame": 0,
+      "rgb_mean": [
+        124.84,
+        101.09,
+        79.09
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 5,
+      "frame": 509,
+      "rgb_mean": [
+        118.02,
+        98.34,
+        79.9
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 5,
+      "frame": 1017,
+      "rgb_mean": [
+        117.79,
+        97.5,
+        78.07
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 6,
+      "frame": 0,
+      "rgb_mean": [
+        125.66,
+        101.79,
+        79.57
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 6,
+      "frame": 452,
+      "rgb_mean": [
+        120.75,
+        96.89,
+        83.16
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 6,
+      "frame": 903,
+      "rgb_mean": [
+        118.18,
+        97.82,
+        78.36
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 7,
+      "frame": 0,
+      "rgb_mean": [
+        125.66,
+        102.3,
+        80.14
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 7,
+      "frame": 433,
+      "rgb_mean": [
+        122.57,
+        94.9,
+        86.87
+      ]
+    },
+    {
+      "camera": "observation.images.wrist",
+      "episode": 7,
+      "frame": 865,
+      "rgb_mean": [
+        118.36,
+        98.25,
+        79.19
+      ]
+    }
+  ]
+}

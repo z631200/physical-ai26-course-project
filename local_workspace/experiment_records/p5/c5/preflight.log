@@ -1,0 +1,13 @@
+checks ok: evaluator, rollout.py, display :1, seed 20261223 unused, sources, output dirs free
+NVIDIA GeForce RTX 5070 Ti, 14432 MiB
+disk free: 689G
+[dry-run] v5 (V5 056170): source /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/train/cup_v5_eval/checkpoints/056170/pretrained_model
+[dry-run]   sha ok 963cbf4ed7aa; run dir /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/c/v5
+[dry-run]   config n_action_steps 100 chunk 100 temporal_ensemble_coeff None
+[dry-run]   (cd /home/cheng/桌面/phyai_team/physical-ai26-course-project; source /home/cheng/桌面/phyai_team/activate-sim.sh; python -u ../rollout-p5w.py --diag-out /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/c/v5/diag.jsonl --task=eval/cup_stacking_eval.py --policy_type=lerobot-act --policy_checkpoint_path=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/c/v5/pretrained_model --device=cuda --enable_cameras --eval_rounds=50 --seed=20261223 --num_envs=1 --policy_action_horizon=100 --episode_length_s=20)
+[dry-run]   shots: front + wrist every 100 steps
+[dry-run] c1 (C1 056170): source /home/cheng/桌面/phyai_team/glows-results/p5c/physical-ai26-course-project/outputs/train/cup_p5c_recovery/checkpoints/056170/pretrained_model
+[dry-run]   sha ok bb81d3d068a8; run dir /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/c/c1
+[dry-run]   config n_action_steps 100 chunk 100 temporal_ensemble_coeff None
+[dry-run]   (cd /home/cheng/桌面/phyai_team/physical-ai26-course-project; source /home/cheng/桌面/phyai_team/activate-sim.sh; python -u ../rollout-p5w.py --diag-out /home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/c/c1/diag.jsonl --task=eval/cup_stacking_eval.py --policy_type=lerobot-act --policy_checkpoint_path=/home/cheng/桌面/phyai_team/physical-ai26-course-project/outputs/p5/c/c1/pretrained_model --device=cuda --enable_cameras --eval_rounds=50 --seed=20261223 --num_envs=1 --policy_action_horizon=100 --episode_length_s=20)
+[dry-run]   shots: front + wrist every 100 steps

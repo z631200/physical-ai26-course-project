@@ -1,0 +1,10 @@
+e7fb7a2c3acb68c6c7aa4c3c840bdf9fd6263da6b1080aae00c7bc95e84c8d6e  physical-ai26-course-project/datasets/local/cup_v5_eval/data/chunk-000/file-000.parquet
+2250ba3d4bb6a2c970a4b3de54400bd29a246388b522adc62f406b198752d438  physical-ai26-course-project/datasets/local/cup_v5_eval/meta/episodes/chunk-000/file-000.parquet
+fe6d6582cfd796d98cd79963eafb6a50a5de768a2e04172c20cd04e93194d572  physical-ai26-course-project/datasets/local/cup_v5_eval/meta/info.json
+8456c246b35663f3395277cce0e06453d297e3ca7c34fecc3e505640d7b6f05e  physical-ai26-course-project/datasets/local/cup_v5_eval/meta/stats.json
+a7d5e5c9a4244ce6978fba5d331885820b832e5520afd3c9b45db02f0ba4163b  physical-ai26-course-project/datasets/local/cup_v5_eval/meta/tasks.parquet
+d493a16ad375c7e143215269f920930cd15d418b5e0585fd73bc2f2a05454ed2  physical-ai26-course-project/datasets/local/cup_v5_eval/videos/observation.images.front/chunk-000/file-000.mp4
+40793fc28588e7c919b8b95d7a9bab26173f8c98379f24bbccded041e7051e14  physical-ai26-course-project/datasets/local/cup_v5_eval/videos/observation.images.front/chunk-000/file-001.mp4
+e262f7e3290efbcb4b437546e658253e0b06e02a3b5c51a1e5736d094c538b5b  physical-ai26-course-project/datasets/local/cup_v5_eval/videos/observation.images.wrist/chunk-000/file-000.mp4
+34467420531540ebe257e34105a287c96c65a9ede64a9df949a37e7a082837ea  physical-ai26-course-project/datasets/local/cup_v5_eval/videos/observation.images.wrist/chunk-000/file-001.mp4
+905dda44a34d153b39781e9a29d75539535fc7d9d6ebe36a9ea4080431bad78e  diagnostics/cup_v5_eval.jsonl

@@ -1,0 +1,14 @@
+PLAN PASS /home/cheng/桌面/phyai_team/p5c/scratch/c2
+BUILT /home/cheng/桌面/phyai_team/p5c/scratch/c2/c2_offline_only 45400
+PIXELS PASS observation.images.front 10 9303
+PIXELS PASS observation.images.wrist 10 9303
+PIXELS PASS observation.images.front 20 18485
+PIXELS PASS observation.images.wrist 20 18485
+PIXELS PASS observation.images.front 30 27474
+PIXELS PASS observation.images.wrist 30 27474
+PIXELS PASS observation.images.front 40 36677
+PIXELS PASS observation.images.wrist 40 36677
+PIXELS PASS observation.images.front 50 45400
+PIXELS PASS observation.images.wrist 50 45400
+ACT ACCESS PASS 150
+PASS {'frames': 45400, 'episodes': 50, 'pixel_matches': {'observation.images.front': 45400, 'observation.images.wrist': 45400}, 'stats_errors': {'observation.state/mean': 0.0, 'observation.state/std': 2.722623626549847e-09, 'observation.state/min': 0.0, 'observation.state/max': 0.0, 'action/mean': 0.0, 'action/std': 1.1538031918778557e-09, 'action/min': 0.0, 'action/max': 0.0, 'object_position.blue_cup/mean': 0.0, 'object_position.blue_cup/std': 3.6301404937599813e-10, 'object_position.blue_cup/min': 0.0, 'object_position.blue_cup/max': 0.0, 'object_position.pink_cup/mean': 0.0, 'object_position.pink_cup/std': 2.3466908971592204e-11, 'object_position.pink_cup/min': 0.0, 'object_position.pink_cup/max': 0.0, 'lighting.rect_light/mean': 0.0, 'lighting.rect_light/std': 1.6895000953809358e-09, 'lighting.rect_light/min': 0.0, 'lighting.rect_light/max': 0.0}, 'negative_tests': ['missing', 'order', 'duplicate', 'shifted image'], 'act_samples': 150, 'mode': 'offline', 'source_frames': {'p5c/trials/r2/probe/datasets/local/p5c_trial_probe': 1942, 'p5c/trials/r2/rest/datasets/local/p5c_trial_rest': 7641, 'physical-ai26-course-project/datasets/local/cup_v5_eval': 35817}, 'status': 'PASS'}

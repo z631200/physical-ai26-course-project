@@ -1,0 +1,372 @@
+[
+  {
+    "measured": {
+      "start": 1,
+      "shift_mm": 25,
+      "steps": 993,
+      "extra_steps": 37,
+      "peak_step": 785,
+      "peak_mm": 30.048571239569238,
+      "lateral_peak_step_mm": -9.193141859877777,
+      "peak_dx_mm": 31.042098999023438,
+      "peak_dy_mm": -4.880428314208984,
+      "recovered_step": 801,
+      "before_place_mm": 9.24163109228573,
+      "before_place_along_mm": -9.188676260056269,
+      "before_place_lat_mm": 0.9879138797388508,
+      "before_release_mm": 2.4665348174032635,
+      "max_after_return_mm": 22.08433733652258,
+      "carry_min_dz_mm": 123.9919662475586,
+      "grip_drift_mm": 1.1731606103843515,
+      "pink_motion_mm": 5.809624198382017,
+      "release_step": 887,
+      "lift_step": 503,
+      "final_mm": [
+        -3.5,
+        4.3,
+        92.2
+      ]
+    },
+    "delta_vs_E69": {
+      "steps": 0,
+      "peak_mm": 0.0,
+      "lateral_peak_step_mm": 0.0,
+      "before_place_mm": 0.0,
+      "before_release_mm": 0.0,
+      "grip_drift_mm": 0.0
+    }
+  },
+  {
+    "measured": {
+      "start": 6,
+      "shift_mm": 40,
+      "steps": 959,
+      "extra_steps": 55,
+      "peak_step": 742,
+      "peak_mm": 47.7806879388999,
+      "lateral_peak_step_mm": -1.6875446955392746,
+      "peak_dx_mm": 41.68128967285156,
+      "peak_dy_mm": -23.420333862304688,
+      "recovered_step": 765,
+      "before_place_mm": 8.735602716524593,
+      "before_place_along_mm": -6.932338275556872,
+      "before_place_lat_mm": -5.315396584846798,
+      "before_release_mm": 2.894323778443069,
+      "max_after_return_mm": 23.415414460081628,
+      "carry_min_dz_mm": 122.9751706123352,
+      "grip_drift_mm": 1.0818141550581242,
+      "pink_motion_mm": 5.8598968278460095,
+      "release_step": 853,
+      "lift_step": 519,
+      "final_mm": [
+        -2.7,
+        1.5,
+        92.3
+      ]
+    },
+    "delta_vs_E69": {
+      "steps": 0,
+      "peak_mm": 0.0,
+      "lateral_peak_step_mm": 0.0,
+      "before_place_mm": 0.0,
+      "before_release_mm": 0.0,
+      "grip_drift_mm": 0.0
+    }
+  },
+  {
+    "measured": {
+      "start": 11,
+      "shift_mm": 25,
+      "steps": 917,
+      "extra_steps": 38,
+      "peak_step": 707,
+      "peak_mm": 28.212823411099368,
+      "lateral_peak_step_mm": -6.166446486208501,
+      "peak_dx_mm": 27.881622314453125,
+      "peak_dy_mm": -7.523536682128906,
+      "recovered_step": 717,
+      "before_place_mm": 5.582117853052208,
+      "before_place_along_mm": -5.367064734339988,
+      "before_place_lat_mm": -1.5344887952566553,
+      "before_release_mm": 1.6681083291122754,
+      "max_after_return_mm": 21.456727775350608,
+      "carry_min_dz_mm": 128.84068489074707,
+      "grip_drift_mm": 0.8235121296667546,
+      "pink_motion_mm": 5.388854867443312,
+      "release_step": 811,
+      "lift_step": 470,
+      "final_mm": [
+        -3.3,
+        3.4,
+        92.3
+      ]
+    },
+    "delta_vs_E69": {
+      "steps": 0,
+      "peak_mm": 0.0,
+      "lateral_peak_step_mm": 0.0,
+      "before_place_mm": 0.0,
+      "before_release_mm": 0.0,
+      "grip_drift_mm": 0.0
+    }
+  },
+  {
+    "measured": {
+      "start": 16,
+      "shift_mm": 40,
+      "steps": 1096,
+      "extra_steps": 55,
+      "peak_step": 879,
+      "peak_mm": 45.996095612081696,
+      "lateral_peak_step_mm": -5.428890265644703,
+      "peak_dx_mm": 41.86534881591797,
+      "peak_dy_mm": -19.809246063232422,
+      "recovered_step": 900,
+      "before_place_mm": 6.984735124384864,
+      "before_place_along_mm": -6.553548186401946,
+      "before_place_lat_mm": -2.4160982857333044,
+      "before_release_mm": 3.5966022617644495,
+      "max_after_return_mm": 23.06095106143843,
+      "carry_min_dz_mm": 123.64828586578369,
+      "grip_drift_mm": 1.081289272048258,
+      "pink_motion_mm": 5.404838864614431,
+      "release_step": 990,
+      "lift_step": 531,
+      "final_mm": [
+        -5.2,
+        6.6,
+        92.1
+      ]
+    },
+    "delta_vs_E69": {
+      "steps": 0,
+      "peak_mm": 0.0,
+      "lateral_peak_step_mm": 0.0,
+      "before_place_mm": 0.0,
+      "before_release_mm": 0.0,
+      "grip_drift_mm": 0.0
+    }
+  },
+  {
+    "measured": {
+      "start": 21,
+      "shift_mm": 25,
+      "steps": 914,
+      "extra_steps": 38,
+      "peak_step": 703,
+      "peak_mm": 29.925847253367568,
+      "lateral_peak_step_mm": -0.05805380990311647,
+      "peak_dx_mm": 20.349502563476562,
+      "peak_dy_mm": -21.942138671875,
+      "recovered_step": 709,
+      "before_place_mm": 4.460230376086341,
+      "before_place_along_mm": -0.14240661180275052,
+      "before_place_lat_mm": -4.457956411258208,
+      "before_release_mm": 1.771879465004628,
+      "max_after_return_mm": 26.848523131788223,
+      "carry_min_dz_mm": 125.29540061950684,
+      "grip_drift_mm": 1.1401721880672442,
+      "pink_motion_mm": 5.410276096640951,
+      "release_step": 808,
+      "lift_step": 509,
+      "final_mm": [
+        -5.0,
+        1.6,
+        92.3
+      ]
+    },
+    "delta_vs_E69": {
+      "steps": 0,
+      "peak_mm": 0.0,
+      "lateral_peak_step_mm": 0.0,
+      "before_place_mm": 0.0,
+      "before_release_mm": 0.0,
+      "grip_drift_mm": 0.0
+    }
+  },
+  {
+    "measured": {
+      "start": 26,
+      "shift_mm": 40,
+      "steps": 1043,
+      "extra_steps": 55,
+      "peak_step": 824,
+      "peak_mm": 43.38782588837931,
+      "lateral_peak_step_mm": -9.039866396685108,
+      "peak_dx_mm": 44.259071350097656,
+      "peak_dy_mm": 2.3145675659179688,
+      "recovered_step": 848,
+      "before_place_mm": 9.326266499331563,
+      "before_place_along_mm": -9.036710941011306,
+      "before_place_lat_mm": 2.305884252333752,
+      "before_release_mm": 1.8630598941636503,
+      "max_after_return_mm": 20.962439036677917,
+      "carry_min_dz_mm": 124.08506870269775,
+      "grip_drift_mm": 1.215074739933275,
+      "pink_motion_mm": 6.042070597657674,
+      "release_step": 937,
+      "lift_step": 500,
+      "final_mm": [
+        -5.3,
+        1.8,
+        92.3
+      ]
+    },
+    "delta_vs_E69": {
+      "steps": 0,
+      "peak_mm": 0.0,
+      "lateral_peak_step_mm": 0.0,
+      "before_place_mm": 0.0,
+      "before_release_mm": 0.0,
+      "grip_drift_mm": 0.0
+    }
+  },
+  {
+    "measured": {
+      "start": 31,
+      "shift_mm": 25,
+      "steps": 908,
+      "extra_steps": 38,
+      "peak_step": 699,
+      "peak_mm": 32.39013140461286,
+      "lateral_peak_step_mm": -3.613543587479951,
+      "peak_dx_mm": 31.124114990234375,
+      "peak_dy_mm": -9.66787338256836,
+      "recovered_step": 713,
+      "before_place_mm": 6.876642299576205,
+      "before_place_along_mm": -5.872947518210453,
+      "before_place_lat_mm": -3.5772470930404565,
+      "before_release_mm": 1.3409640980439412,
+      "max_after_return_mm": 20.892354867103478,
+      "carry_min_dz_mm": 126.4309287071228,
+      "grip_drift_mm": 0.931040303369336,
+      "pink_motion_mm": 6.352693870306411,
+      "release_step": 802,
+      "lift_step": 496,
+      "final_mm": [
+        -4.1000000000000005,
+        4.0,
+        92.1
+      ]
+    },
+    "delta_vs_E69": {
+      "steps": 0,
+      "peak_mm": 0.0,
+      "lateral_peak_step_mm": 0.0,
+      "before_place_mm": 0.0,
+      "before_release_mm": 0.0,
+      "grip_drift_mm": 0.0
+    }
+  },
+  {
+    "measured": {
+      "start": 36,
+      "shift_mm": 40,
+      "steps": 1023,
+      "extra_steps": 56,
+      "peak_step": 803,
+      "peak_mm": 41.33303162460477,
+      "lateral_peak_step_mm": -8.75903276678735,
+      "peak_dx_mm": 41.60594940185547,
+      "peak_dy_mm": 7.354259490966797,
+      "recovered_step": 827,
+      "before_place_mm": 10.167871667094584,
+      "before_place_along_mm": -9.230528306231568,
+      "before_place_lat_mm": 4.264148382310654,
+      "before_release_mm": 1.51663753343816,
+      "max_after_return_mm": 20.384281866012593,
+      "carry_min_dz_mm": 123.09616804122925,
+      "grip_drift_mm": 1.2899309367790361,
+      "pink_motion_mm": 5.972266700463411,
+      "release_step": 917,
+      "lift_step": 485,
+      "final_mm": [
+        -4.7,
+        2.5,
+        92.3
+      ]
+    },
+    "delta_vs_E69": {
+      "steps": 0,
+      "peak_mm": 0.0,
+      "lateral_peak_step_mm": 0.0,
+      "before_place_mm": 0.0,
+      "before_release_mm": 0.0,
+      "grip_drift_mm": 0.0
+    }
+  },
+  {
+    "measured": {
+      "start": 41,
+      "shift_mm": 25,
+      "steps": 909,
+      "extra_steps": 38,
+      "peak_step": 697,
+      "peak_mm": 25.806588295798267,
+      "lateral_peak_step_mm": -8.016148990685746,
+      "peak_dx_mm": 24.492263793945312,
+      "peak_dy_mm": 11.417865753173828,
+      "recovered_step": 712,
+      "before_place_mm": 8.575608203137985,
+      "before_place_along_mm": -7.723844514512106,
+      "before_place_lat_mm": 3.726027639372628,
+      "before_release_mm": 0.9237103782314804,
+      "max_after_return_mm": 19.243101922402285,
+      "carry_min_dz_mm": 124.4117021560669,
+      "grip_drift_mm": 1.2052142890994093,
+      "pink_motion_mm": 5.390687096216138,
+      "release_step": 803,
+      "lift_step": 483,
+      "final_mm": [
+        -5.5,
+        2.7,
+        92.2
+      ]
+    },
+    "delta_vs_E69": {
+      "steps": 0,
+      "peak_mm": 0.0,
+      "lateral_peak_step_mm": 0.0,
+      "before_place_mm": 0.0,
+      "before_release_mm": 0.0,
+      "grip_drift_mm": 0.0
+    }
+  },
+  {
+    "measured": {
+      "start": 46,
+      "shift_mm": 40,
+      "steps": 871,
+      "extra_steps": 55,
+      "peak_step": 652,
+      "peak_mm": 43.89010263107909,
+      "lateral_peak_step_mm": -7.4496471051101905,
+      "peak_dx_mm": 44.45362091064453,
+      "peak_dy_mm": -2.3903846740722656,
+      "recovered_step": 674,
+      "before_place_mm": 5.799262485537175,
+      "before_place_along_mm": -5.661318986771389,
+      "before_place_lat_mm": -1.2573435116071463,
+      "before_release_mm": 2.0681227944937226,
+      "max_after_return_mm": 19.333514268124574,
+      "carry_min_dz_mm": 127.83318758010864,
+      "grip_drift_mm": 0.9481640487186827,
+      "pink_motion_mm": 5.444438052930404,
+      "release_step": 765,
+      "lift_step": 471,
+      "final_mm": [
+        -7.0,
+        5.8,
+        92.1
+      ]
+    },
+    "delta_vs_E69": {
+      "steps": 0,
+      "peak_mm": 0.0,
+      "lateral_peak_step_mm": 0.0,
+      "before_place_mm": 0.0,
+      "before_release_mm": 0.0,
+      "grip_drift_mm": 0.0
+    }
+  }
+]
