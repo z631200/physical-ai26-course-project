@@ -74,3 +74,5 @@ Notes
 
 - [C3 dataset](../experiment_records/p5/c3/README.md) and [C4 checkpoint verification](../experiment_records/p5/c4/README.md).
 - [C5 official paired outcomes](../experiment_records/p5/c5/README.md) and [C6 approach and replay](../experiment_records/p5/c6/README.md). C6 reuses C5 trajectories. The 200 open-loop predictions use archived demonstration frames and add no evaluation episodes.
+
+- [C7 closed-loop input replay](../experiment_records/p5/c7/README.md) covers 20 new development pairs, 80 stored inputs and 160 predicted chunks. The C5 displacement comparison reuses the archived trajectories.

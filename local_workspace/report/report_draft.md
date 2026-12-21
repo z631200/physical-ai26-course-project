@@ -1,6 +1,6 @@
 <!--
 DRAFT 0.6 (2026-12-21). Entry Level, 15 pages including references and appendices.
-P4 is complete. P5-A (A3 collection, A4 training, A5 evaluation, A6 analysis; E61–E63) is complete. P5-W training and evaluation (E64–E65) are complete. P5-T (E66–E68) is complete. C1 through C6 are complete. B1 has not started. Verify figures, references, contributions and public resource revisions before submission.
+P4 is complete. P5-A (A3 collection, A4 training, A5 evaluation, A6 analysis; E61–E63) is complete. P5-W training and evaluation (E64–E65) are complete. P5-T (E66–E68) is complete. C1 through C7 are complete. B1 has not started. Verify figures, references, contributions and public resource revisions before submission.
 See report/SOURCES.md for the evidence behind each result.
 
 -->
@@ -553,6 +553,15 @@ training observations 60 steps before closure gave both policies a median absolu
 error of one step. These exploratory findings motivate checking horizontal alignment during
 closed-loop descent. One training seed and outcome-defined subsets limit causal claims.
 We retained V5.
+
+**Closed-loop input replay (C7).** In 20 separate development pairs (seed 20261229),
+V5 and C1 lifted 17 and 13 times and succeeded 11 and 13 times, respectively. We replayed
+both policies on each policy's observations after steps 200 and 300. Holding input fixed,
+the median change in horizontal command error at 50 and 100 steps stayed within 0.71 mm
+across the four comparisons. In the five V5-only lifts, median cup displacement from one
+step before to ten steps after closure was 6.6 mm for V5 and 32.0 mm for C1. The corresponding
+14 C5 pairs showed 4.8 and 31.9 mm. These outcome-selected observations cannot establish
+whether displacement caused the missed lift. We kept development episodes separate from C5.
 
 **Cost of strict filtering.** The zero-overshoot rule rejected all 45 V7 attempts. The ACT collection
 rule retains the official checks and records hand overshoot separately. In the formal collection it saved 57 of
